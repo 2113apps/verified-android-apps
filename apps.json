@@ -321,11 +321,11 @@
       "package": "app.pwhs.universalinstaller",
       "page": "https://h5.2113.net/apps/universal-installer.html",
       "category": "System Tools",
-      "version": "2.0.2",
-      "versionCode": 50,
-      "released": "2026-11-24",
-      "size": 8137653,
-      "sha256": "b6bee92c54db7beb8b91ef7555e1c2e7573136afea3835e0606ae6b46d8be3ec",
+      "version": "2.1.0",
+      "versionCode": 51,
+      "released": "2026-11-29",
+      "size": 8269007,
+      "sha256": "eec6e4dddaa484dd1bfea9d7b2e741472775069b407466548c5d975c4cc6355e",
       "signers": [
         "40e1d86c6228809e07857a62edcf72952fea664e715317920150b937ef75f5de"
       ],
@@ -2964,11 +2964,11 @@
       "package": "com.gitlab.mudlej.MjPdfReader",
       "page": "https://h5.2113.net/apps/mj-pdf.html",
       "category": "Reading & Maps",
-      "version": "3.1.0",
-      "versionCode": 2058,
-      "released": "2026-08-16",
-      "size": 8952640,
-      "sha256": "c095c1d339aa58eb9dddca701054419c373957941bd518df50eacca33737a5d2",
+      "version": "3.2.0",
+      "versionCode": 2059,
+      "released": "2026-11-29",
+      "size": 9977996,
+      "sha256": "b0b4bef82be3b553c688e56265823c35ffe191f18463c84ca301af28d9ffdb51",
       "signers": [
         "af92a1a81b45b9d6a5d9f1637fd6be98fd889b48128c009da9afd7ba0fc2f089"
       ],
@@ -2987,7 +2987,7 @@
       "abis": [
         "arm64-v8a"
       ],
-      "permissions": 9,
+      "permissions": 10,
       "trackers": [
         "ACRA"
       ],
@@ -3975,11 +3975,11 @@
       "package": "com.movtery.zalithlauncher.v2",
       "page": "https://h5.2113.net/games/zalith-launcher-2.html",
       "category": "Minecraft Launchers",
-      "version": "2.8.2",
-      "versionCode": 200049,
-      "released": "2026-11-06",
-      "size": 372798571,
-      "sha256": "230d60a3576a20b60a3205a42412b4da9d9f073ca17b08f350b919f39c00d905",
+      "version": "2.9",
+      "versionCode": 200050,
+      "released": "2026-11-29",
+      "size": 367012251,
+      "sha256": "0c7da2fd43cbdac3aaa1a2e2870499cb62c944957ef62137a7b314e57be1d430",
       "signers": [
         "851381b5eb6f169a2da6e323ff674accc835c6fc47b15bbfd7920578e97b0689"
       ],
@@ -3988,7 +3988,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.8.2",
+      "sourceRelease": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9",
       "sourceCode": "https://github.com/ZalithLauncher/ZalithLauncher2",
       "license": "GPL-3.0",
       "minSdk": 26,
@@ -9465,11 +9465,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.6-20261127.2019",
-      "versionCode": 2676333,
-      "released": "2026-11-27",
-      "size": 96128267,
-      "sha256": "5353d863cd806166f9fe25305969886beafdb2c4f80da89f325f6c1e8d5b5e8c",
+      "version": "6.6.7-20261129.1913",
+      "versionCode": 2676502,
+      "released": "2026-11-29",
+      "size": 96151967,
+      "sha256": "f6df7e6cca220cb29e2ab94ad20a669d3b50ba25b953296d4ef8620af056ca59",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -9480,7 +9480,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.6",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.7",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
