@@ -1101,6 +1101,40 @@
       "olderVersions": []
     },
     {
+      "name": "Messages",
+      "package": "com.anindra.messages",
+      "page": "https://h5.2113.net/apps/messages-anindra.html",
+      "category": "Productivity",
+      "version": "1.0.33",
+      "versionCode": 36,
+      "released": "2026-11-20",
+      "size": 8199964,
+      "sha256": "9917b1b172d3a0317538abdb17af06d608049ecd2a4a18d90f0b98db0b4d76ff",
+      "signers": [
+        "cf860ec345a6810230629e24a66adaa58c311ef2dae2d77da02b85d4022bf608"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/an1ndra/Messages",
+      "license": "GPL-3.0-only",
+      "minSdk": 29,
+      "minAndroid": "Android 10",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 21,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "APKUpdater",
       "package": "com.apkupdater.ci",
       "page": "https://h5.2113.net/apps/apkupdater.html",
@@ -1370,7 +1404,7 @@
       ],
       "source": "fdroid",
       "sourceCode": "https://github.com/BlackyHawky/Clock",
-      "license": "Apache-2.0",
+      "license": "GPL-3.0-only",
       "minSdk": 23,
       "minAndroid": "Android 6.0",
       "targetSdk": 37,
@@ -1517,6 +1551,42 @@
         "x86_64"
       ],
       "permissions": 3,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Tuner",
+      "package": "com.bobek.tuner",
+      "page": "https://h5.2113.net/apps/tuner-kr0oked.html",
+      "category": "Media",
+      "version": "1.2.0",
+      "versionCode": 4,
+      "released": "2026-11-25",
+      "size": 2601159,
+      "sha256": "62d38ee6845893b0186a1db9369f177a153931861e63d56c42c224a43fc180ff",
+      "signers": [
+        "4e919c33035921accc1fcf25d40b3d03a304796e766b8b01b9abeaeb0d154f32"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/Kr0oked/Tuner",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 2,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -1922,6 +1992,38 @@
       "olderVersions": []
     },
     {
+      "name": "Square Chess",
+      "package": "com.dataespresso.squarechess",
+      "page": "https://h5.2113.net/games/square-chess.html",
+      "category": "Strategy Games",
+      "version": "1.6.0",
+      "versionCode": 16,
+      "released": "2026-11-25",
+      "size": 5857361,
+      "sha256": "ad758fd986b59ee182b422cf3905a4d731bda678061862efec52818aa94a2d7d",
+      "signers": [
+        "e6302c95f0da65d8f27c80c82d4b82c979af75bbc1ea383547cd079ec178cf44"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/chriotte/square-chess",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "permissions": 1,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "OuterTune",
       "package": "com.dd3boh.outertune",
       "page": "https://h5.2113.net/apps/outertune.html",
@@ -2267,11 +2369,11 @@
       "package": "com.duckduckgo.mobile.android",
       "page": "https://h5.2113.net/apps/duckduckgo.html",
       "category": "Network & Privacy",
-      "version": "5.301.1",
-      "versionCode": 53011000,
-      "released": "2026-11-17",
-      "size": 101488225,
-      "sha256": "1bba66cd9d5628e292c42afe6a131213d6dc8524cb961965ef01c6a107e2b1d5",
+      "version": "5.303.0",
+      "versionCode": 53030000,
+      "released": "2026-11-28",
+      "size": 103513345,
+      "sha256": "1183270e3a11d01a3c1d2f44c7eca8203450784cada4f55f2649d118d1415b08",
       "signers": [
         "f0707d021c0bf3e6f8dcc11ba3f5700425d597dca301a31e210556934ebb1b0a"
       ],
@@ -2305,11 +2407,11 @@
       "package": "com.emanuelef.remote_capture",
       "page": "https://h5.2113.net/apps/pcapdroid.html",
       "category": "Network & Privacy",
-      "version": "2.0.4",
-      "versionCode": 97,
-      "released": "2026-11-25",
-      "size": 17629777,
-      "sha256": "9e9301778f328c6a2ac5b0c41363cc7b293725ef5f6613cc64d3536fc29473d3",
+      "version": "2.0.5",
+      "versionCode": 98,
+      "released": "2026-11-28",
+      "size": 17633873,
+      "sha256": "df09eb93051cdefd461adddfb2fd6966c5ff1f27a707097b3ca8147e2a199baf",
       "signers": [
         "9fdd93b62bcc95e86ff681a401f81653e37626e83369a3e192e060f2a3ca147d"
       ],
@@ -2408,11 +2510,11 @@
       "package": "com.foobnix.pro.pdf.reader",
       "page": "https://h5.2113.net/apps/librera-reader.html",
       "category": "Reading & Maps",
-      "version": "10.1.14-fdroid",
-      "versionCode": 7671,
-      "released": "2026-11-25",
-      "size": 128447843,
-      "sha256": "eba586e4372f519373473942c56492cd8db171ab9f734f98cd49685e2ca4d4d5",
+      "version": "10.2.2-fdroid",
+      "versionCode": 7711,
+      "released": "2026-11-28",
+      "size": 128501203,
+      "sha256": "0de86f3df9c3ff5f6ddd155640b9d8d815853e13cb5e1fd3b9eb2d9ed999da67",
       "signers": [
         "ea0d90df4dde7b9a9e8eaebe2e8aa47ed13f4df9d77aa64bc99c7ed309d2a84d"
       ],
@@ -2828,11 +2930,11 @@
       "package": "com.github.thewierdnut.endless_mobile",
       "page": "https://h5.2113.net/games/endless-sky.html",
       "category": "Adventure & RPG",
-      "version": "0.11.4-63",
-      "versionCode": 63,
-      "released": "2026-11-04",
+      "version": "0.11.4-64",
+      "versionCode": 64,
+      "released": "2026-11-28",
       "size": 93100531,
-      "sha256": "3e9b27d9dc7477f3392064c1027520178080e28025bc78a48628a139367b4b91",
+      "sha256": "77bbf9e465d08cfd73802c2b40b47f343ad4585435c14318659a6ff1141fbe4d",
       "signers": [
         "d94e2a75421d8466ecdbea45a5e7d9c488e5d8ff5caa2695e3527f63032b9df6"
       ],
@@ -3065,6 +3167,36 @@
         "arm64-v8a"
       ],
       "permissions": 10,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Minesweeper",
+      "package": "com.joeld.minesweeper",
+      "page": "https://h5.2113.net/games/minesweeper-joel-dankert.html",
+      "category": "Puzzle & Arcade",
+      "version": "1.6",
+      "versionCode": 7,
+      "released": "2026-08-30",
+      "size": 5536376,
+      "sha256": "46964d6438a76a990f10e1653401067aa4dc5927c3050f13c56d33096742ff24",
+      "signers": [
+        "49175f87f74c2bd9e8a0b0a78d972909438fae56b5ee9cfe47b701202482d630"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v1",
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/JoelDankert/Minesweeper-for-Android",
+      "license": "Apache-2.0",
+      "minSdk": 23,
+      "minAndroid": "Android 6.0",
+      "targetSdk": 36,
+      "abis": [],
+      "permissions": 1,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -4264,11 +4396,11 @@
       "package": "com.rdevzph.fpsmeter",
       "page": "https://h5.2113.net/games/fps-meter.html",
       "category": "Game Tools",
-      "version": "3.8",
-      "versionCode": 30,
-      "released": "2026-11-25",
-      "size": 2029740,
-      "sha256": "fed636c6d5a8cae6f7a91552a88401f8459d29c9ea47f3af3e255cf361a431a1",
+      "version": "4.0",
+      "versionCode": 32,
+      "released": "2026-11-28",
+      "size": 2033836,
+      "sha256": "603c8fbebcf5a05030fd10f4fe6d2e02488324663f418ffddb94cf828c527670",
       "signers": [
         "a7eb48222821c4074908d289c46e9737b0942148a686076b1549da0f6ed48006"
       ],
@@ -4507,11 +4639,11 @@
       "package": "com.shatteredpixel.shatteredpixeldungeon",
       "page": "https://h5.2113.net/games/shattered-pixel-dungeon.html",
       "category": "Adventure & RPG",
-      "version": "4.0.2",
-      "versionCode": 922,
-      "released": "2026-10-12",
-      "size": 30275058,
-      "sha256": "ceef4cdd4beddcb3d85379ac004cb4ab5d918b89dc7366b4ce9c4a3585a5e78e",
+      "version": "4.0.3",
+      "versionCode": 932,
+      "released": "2026-11-28",
+      "size": 30529891,
+      "sha256": "acfdc61aabd69ce02d75b21c5b07eb1519f6a001f1c65b13e876e6ce5ac2961d",
       "signers": [
         "d45f760b89608b4b253a3b160dc2707f1ff4e8dd8ca4d2e8e1b81c2c72d81753"
       ],
@@ -4526,7 +4658,7 @@
       "license": "GPL-3.0-only",
       "minSdk": 21,
       "minAndroid": "Android 5.0",
-      "targetSdk": 36,
+      "targetSdk": 37,
       "abis": [
         "arm64-v8a",
         "armeabi-v7a",
@@ -4669,11 +4801,11 @@
       "package": "com.standardnotes",
       "page": "https://h5.2113.net/apps/standard-notes.html",
       "category": "Productivity",
-      "version": "3.203.2",
-      "versionCode": 3005240,
-      "released": "2026-11-17",
-      "size": 89686677,
-      "sha256": "dcbc1d5b951dc048cf67cc3f33a31c38221387386b0fcdb37c2287b9e608893c",
+      "version": "3.203.3",
+      "versionCode": 3005241,
+      "released": "2026-11-28",
+      "size": 89690773,
+      "sha256": "0faa04ed5357ab7f099f736ed3a0e936aeec0d1f9bf45bf8bdcb17d68a481f65",
       "signers": [
         "f5dee5e6538121146a4050bd4f4cf6ee2ddc4d690addb94544e9a3b20c4cb5a7"
       ],
@@ -5278,11 +5410,11 @@
       "package": "com.unciv.app",
       "page": "https://h5.2113.net/games/unciv.html",
       "category": "Strategy Games",
-      "version": "5.0.2",
-      "versionCode": 1287,
-      "released": "2026-11-25",
+      "version": "5.0.3",
+      "versionCode": 1288,
+      "released": "2026-11-28",
       "size": 27621665,
-      "sha256": "382adf67277c9fd7354e2acb10b2824b10df9d5d53f6988302ce49fc80b98a5b",
+      "sha256": "6424b4ccae496e34500c344fd377d0f724fe1a3e3be6deea4d87c876dcbbfb88",
       "signers": [
         "cd16e386469f23988fc9cdeca01bfefbd0deaed13a4907bce76e91acc9662c68"
       ],
@@ -6099,11 +6231,11 @@
       "package": "de.szalkowski.activitylauncher",
       "page": "https://h5.2113.net/apps/activity-launcher.html",
       "category": "System Tools",
-      "version": "2.4.1",
-      "versionCode": 20406,
-      "released": "2026-07-10",
-      "size": 3401777,
-      "sha256": "d8ab42f6ab5943b380d96dd430e377d49bdc816ac792429ed0ca66768c41b153",
+      "version": "2.5.1",
+      "versionCode": 20502,
+      "released": "2026-11-28",
+      "size": 3644089,
+      "sha256": "6f3b0034f797ea23e1e038a55584c5199fb625d4efcbba078aa511c4630dd5ee",
       "signers": [
         "2015709d519fd686b1e37b334f12082cbafcb9f5126a68a25b172043ebb581de"
       ],
@@ -6120,7 +6252,7 @@
       "minAndroid": "Android 4.1",
       "targetSdk": 37,
       "abis": [],
-      "permissions": 5,
+      "permissions": 7,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -6130,11 +6262,11 @@
       "package": "de.tutao.tutanota",
       "page": "https://h5.2113.net/apps/tuta-mail.html",
       "category": "Productivity",
-      "version": "369.261119.0",
-      "versionCode": 396747,
-      "released": "2026-11-23",
-      "size": 78633485,
-      "sha256": "22f9eea8b439701acfae3bd21fe39b77c1545f3fffcb6596a2ed6f978ae37a4b",
+      "version": "371.261123.0",
+      "versionCode": 396750,
+      "released": "2026-11-28",
+      "size": 78720301,
+      "sha256": "27ec8416f6a6911b3302857a0579a51d7ec8bceaddbb9c24b5763094dafcd7cf",
       "signers": [
         "fc1932e08464aefcae82597dc0fc9d04c08b24aa09d1f950df20ea81234f30cb"
       ],
@@ -6171,11 +6303,11 @@
       "package": "deckers.thibault.aves.libre",
       "page": "https://h5.2113.net/apps/aves.html",
       "category": "Media",
-      "version": "1.15.10",
-      "versionCode": 18402,
-      "released": "2026-11-13",
-      "size": 90833660,
-      "sha256": "9efd7f23cf3d9b4d9155c3aacc2326e3f517774b0c01cb2baf9d4e106649b356",
+      "version": "1.15.12",
+      "versionCode": 18602,
+      "released": "2026-11-28",
+      "size": 90285959,
+      "sha256": "3e505ea99cab40b789b096ae86cd6ed974b096bdabf2ab8d4d27f1e138d0460d",
       "signers": [
         "e4378c86e5df4c401b0c9c4ca800d335c8b0750467eae61386a803089ee9972e"
       ],
@@ -6226,6 +6358,39 @@
         "arm64-v8a"
       ],
       "permissions": 13,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "DNSNet",
+      "package": "dev.clombardo.dnsnet",
+      "page": "https://h5.2113.net/apps/dnsnet.html",
+      "category": "Network & Privacy",
+      "version": "1.3.16",
+      "versionCode": 77,
+      "released": "2026-07-15",
+      "size": 19533295,
+      "sha256": "34e88579c80c3a586f01f619260d2d91737fb39d9bfa575ce63a7bf920cd71b6",
+      "signers": [
+        "d76f6207d8182cdc1ee2dcbfe74db2edf37f36b82d084b017f79fe9f067121e4"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/t895/DNSNet",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ],
+      "permissions": 9,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -6721,11 +6886,11 @@
       "package": "free.rm.skytube.oss",
       "page": "https://h5.2113.net/apps/skytube.html",
       "category": "Media",
-      "version": "3.003",
-      "versionCode": 63,
-      "released": "2026-11-01",
-      "size": 10110515,
-      "sha256": "87519cf2fd08b8d5d0b7b18efc9499cbaefd3345f479d56ce227afc6537d5780",
+      "version": "3.004",
+      "versionCode": 64,
+      "released": "2026-11-28",
+      "size": 10126899,
+      "sha256": "3ddbcff1c12158bf13a6136f454310032eed044abbd25d990e63bda0f7841872",
       "signers": [
         "435adf83d60ff5a9ccdcab9971865dca86f5086f615e83369aa6bbce26f5a830"
       ],
@@ -7102,11 +7267,11 @@
       "package": "io.element.android.x",
       "page": "https://h5.2113.net/apps/element-x.html",
       "category": "Productivity",
-      "version": "26.09.1",
-      "versionCode": 202609012,
-      "released": "2026-09-07",
-      "size": 117664325,
-      "sha256": "ceb076564298cd0aef4688ad79058b55638d196b9beb5ac47ab421d757335bf3",
+      "version": "26.11.1",
+      "versionCode": 202611012,
+      "released": "2026-11-28",
+      "size": 125942450,
+      "sha256": "82a3a0873e392e5a7709e6f1d2989904278051b8eb3da4766bef3210a7de6a60",
       "signers": [
         "6a2fdc3148049ce0d5c6e85010723b83fb207d20c7477f5c22ac53c877e92d47"
       ],
@@ -7127,8 +7292,7 @@
       ],
       "permissions": 22,
       "trackers": [
-        "Sentry",
-        "PostHog"
+        "Sentry"
       ],
       "antiFeatures": [],
       "olderVersions": []
@@ -7268,11 +7432,11 @@
       "package": "io.github.choganhq.chogan",
       "page": "https://h5.2113.net/games/chogan.html",
       "category": "Puzzle & Arcade",
-      "version": "0.37.0",
-      "versionCode": 59,
-      "released": "2026-11-25",
-      "size": 5975155,
-      "sha256": "73eb75f0d9afb35150c3ecf301929b9d104f076ef23d730fb7fe0ab4b8f3b9f9",
+      "version": "0.41.0",
+      "versionCode": 63,
+      "released": "2026-11-28",
+      "size": 6418161,
+      "sha256": "3b946194f247e25fd5f6fdcd3941d0d99a3d2bcd7d5d7bb5bad28655490d58ca",
       "signers": [
         "c3f70a1af8a45558678d1d9b413415d1b0a4c3208835ce78c1f37c4a3a008839"
       ],
@@ -7530,11 +7694,11 @@
       "package": "io.github.sds100.keymapper",
       "page": "https://h5.2113.net/apps/key-mapper.html",
       "category": "System Tools",
-      "version": "4.7.1-foss",
-      "versionCode": 295,
-      "released": "2026-11-23",
-      "size": 15161669,
-      "sha256": "a3b99633082a1efe789cbecbc8797c47df8ff0856972769bb0eea5bce67c5115",
+      "version": "4.7.2-foss",
+      "versionCode": 297,
+      "released": "2026-11-28",
+      "size": 15165765,
+      "sha256": "b22a5e887d90ded1662acc01b7646ce4a9b9a122e48cbca1a15b278407cc9c64",
       "signers": [
         "f4d753302710c9a7a40885c891aebdb1a0f275122fdcdb7c2f45a202b213f373"
       ],
@@ -7812,11 +7976,11 @@
       "package": "jp.nonbili.noutube",
       "page": "https://h5.2113.net/apps/noutube.html",
       "category": "Media",
-      "version": "0.7.10",
-      "versionCode": 9004,
-      "released": "2026-11-20",
-      "size": 56589886,
-      "sha256": "8af2bf216dc293bd76a36efee7aa3e2a3b6638ba452c64f39e15e5c81e76b015",
+      "version": "0.7.11",
+      "versionCode": 9104,
+      "released": "2026-11-28",
+      "size": 56950334,
+      "sha256": "204105bb4d9e6ef0d2baa4d7d63f78f04f682947202fdd581ae830aff93b34e9",
       "signers": [
         "75807654fe0a952397951e5068be3abafc54704d3c49522951f10497a2c91555"
       ],
@@ -10198,6 +10362,39 @@
       "olderVersions": []
     },
     {
+      "name": "PeerTube",
+      "package": "org.framasoft.peertube",
+      "page": "https://h5.2113.net/apps/peertube.html",
+      "category": "Media",
+      "version": "2.3.0",
+      "versionCode": 3702,
+      "released": "2026-09-26",
+      "size": 50423287,
+      "sha256": "ce5461a4968b9d2e7ca1649cf6d98c00a717ea714e8fa17ad8cfd567642126f5",
+      "signers": [
+        "c3c605c9387aa2d6fd0170fbe39636dc83845ac4e655b4e822fdbd349b0293db"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://framagit.org/framasoft/peertube/mobile-application",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "permissions": 10,
+      "trackers": [
+        "Sentry"
+      ],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "FreeMiner",
       "package": "org.freeminer.freeminer",
       "page": "https://h5.2113.net/games/freeminer.html",
@@ -10647,11 +10844,11 @@
       "package": "org.moire.opensudoku",
       "page": "https://h5.2113.net/games/open-sudoku.html",
       "category": "Puzzle & Arcade",
-      "version": "4.11.3",
-      "versionCode": 20261008,
-      "released": "2026-10-12",
-      "size": 19398348,
-      "sha256": "ac4c6c8d0bc9058c1cc8d8f4570dc51977b3bc51577a82a12b94e6ec7714b9f0",
+      "version": "5.0.0",
+      "versionCode": 20261110,
+      "released": "2026-11-28",
+      "size": 17783678,
+      "sha256": "05dc38acbaae0e0fe354596a60ee4add732fba84f2bc7f92e64f7007296ce596",
       "signers": [
         "a54ce29ebb02fcb9b478620572f7c4dd39b903736fe6199687471ba729f4613a"
       ],
@@ -11176,11 +11373,11 @@
       "package": "org.scummvm.scummvm",
       "page": "https://h5.2113.net/games/scummvm.html",
       "category": "Adventure & RPG",
-      "version": "2026.3.0",
-      "versionCode": 26030002,
-      "released": "2026-06-21",
-      "size": 129838851,
-      "sha256": "26e25a59496eb94a4dc76f282bb3234d6d36f7f393c3e699e0a62e1a5c3e412b",
+      "version": "2026.4.1",
+      "versionCode": 26041002,
+      "released": "2026-11-28",
+      "size": 129307009,
+      "sha256": "56957441024564d1e0f79600c5cd01e4f3e0dc6e55818895ab4bb6abb9ae116f",
       "signers": [
         "c59c0677e9835b720812c08ccec8d4c65c4b4718ffc9109a8d9d058d7223f995"
       ],
@@ -11195,11 +11392,11 @@
       "license": "GPL-3.0-or-later",
       "minSdk": 16,
       "minAndroid": "Android 4.1",
-      "targetSdk": 36,
+      "targetSdk": 37,
       "abis": [
         "arm64-v8a"
       ],
-      "permissions": 5,
+      "permissions": 6,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -11237,6 +11434,40 @@
       "trackers": [
         "Google CrashLytics"
       ],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Alpha Remote",
+      "package": "org.staacks.alpharemote",
+      "page": "https://h5.2113.net/apps/alpha-remote.html",
+      "category": "System Tools",
+      "version": "1.4",
+      "versionCode": 10400,
+      "released": "2026-10-01",
+      "size": 15883468,
+      "sha256": "a07e320be25f87d058efd214dcc32c4efe794f0eb41aa70f2bb2de268d5d3e44",
+      "signers": [
+        "c9c9294a9bfbba5456013dd090df0057daec2cf6a07d65f960aa611ef903b54f"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/Staacks/alpharemote",
+      "license": "GPL-3.0-only",
+      "minSdk": 31,
+      "minAndroid": "Android 12",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 8,
+      "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
     },
@@ -11668,9 +11899,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-11-28",
-      "size": 29826399,
-      "sha256": "82f2bf1a3efd2fe571a24ea300534797554afa7b3d1b543a6cfd89584d8d1254",
+      "released": "2026-11-29",
+      "size": 29838287,
+      "sha256": "2eb6b0d254b2580d0366972e216ee213002813b9c31b81467b26a9db386dc3c7",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
@@ -12054,11 +12285,11 @@
       "package": "rs.ruffle",
       "page": "https://h5.2113.net/games/ruffle.html",
       "category": "PC Emulators",
-      "version": "0.261116",
-      "versionCode": 2611162,
-      "released": "2026-11-20",
-      "size": 33085563,
-      "sha256": "a4c25d1aad34d329e8e0fea6c7b4835d3f5162a37f45a90a63acfc3b58a35e3b",
+      "version": "0.261123",
+      "versionCode": 2611232,
+      "released": "2026-11-28",
+      "size": 34276201,
+      "sha256": "bccf6b7d5af866be4e85c7c2c9db9d4c88164bbc8f0dbe12e86f46ca7c048152",
       "signers": [
         "294d74ce86d1f72038f9c4530dd2776b547f47272ca761805f996b088c626fc6"
       ],

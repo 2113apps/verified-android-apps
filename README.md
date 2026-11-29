@@ -2,7 +2,7 @@
 
 Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https://h5.2113.net/). Every file is the release the developer published, or F-Droid’s build of it, unchanged. Before it goes up, its signing key is checked; wherever a hash is published, in the signed repository index, on the project’s GitHub release or on the developer’s website, the file must match it; and its code is scanned for trackers. Each entry links to the app’s page, which lists the file’s SHA-256, the signer’s fingerprint, the permissions and the CPU types. [How the checks work](https://h5.2113.net/how-we-check.html).
 
-353 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
+360 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
 
 ## Contents
 
@@ -11,19 +11,19 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Guides](#guides)
 - [Root & Mods](#root--mods) (13)
 - [Customization](#customization) (14)
-- [Network & Privacy](#network--privacy) (51)
-- [Media](#media) (51)
-- [System Tools](#system-tools) (67)
+- [Network & Privacy](#network--privacy) (52)
+- [Media](#media) (53)
+- [System Tools](#system-tools) (68)
 - [Cloud & Self-Hosted](#cloud--self-hosted) (7)
-- [Productivity](#productivity) (51)
+- [Productivity](#productivity) (52)
 - [Reading & Maps](#reading--maps) (14)
-- [Games: Strategy Games](#games-strategy-games) (13)
+- [Games: Strategy Games](#games-strategy-games) (14)
 - [Games: Sandbox Games](#games-sandbox-games) (3)
 - [Games: Adventure & RPG](#games-adventure--rpg) (14)
 - [Games: Simulation Games](#games-simulation-games) (4)
 - [Games: Racing Games](#games-racing-games) (2)
 - [Games: Educational Games](#games-educational-games) (1)
-- [Games: Puzzle & Arcade](#games-puzzle--arcade) (26)
+- [Games: Puzzle & Arcade](#games-puzzle--arcade) (27)
 - [Games: Game Tools](#games-game-tools) (1)
 - [Games: PC Emulators](#games-pc-emulators) (3)
 - [Games: Minecraft Launchers](#games-minecraft-launchers) (4)
@@ -151,6 +151,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 10+ · 64-bit ARM phone · no known trackers found · MPL-2.0 · [source](https://github.com/brave/brave-browser)
 - **[Clash Meta for Android](https://h5.2113.net/apps/clash-meta-for-android.html)**: Run a Mihomo/Clash.Meta profile through Android’s VPN interface, route traffic by domain, IP, process or app, and update remote providers. You must bring a server or subscription.  
   A compatible profile, server or subscription · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/MetaCubeX/ClashMetaForAndroid)
+- **[DNSNet](https://h5.2113.net/apps/dnsnet.html)**: Filter DNS requests on the phone with downloaded host lists and exceptions, choose which apps bypass the filter, or send DNS through custom servers including DNS-over-HTTP/3.  
+  Android 7.0+ · one VPN slot · internet · no known trackers found · GPL-3.0-or-later · [source](https://github.com/t895/DNSNet)
 - **[DuckDuckGo](https://h5.2113.net/apps/duckduckgo.html)**: DuckDuckGo’s web browser for Android: its private search, tracker blocking, a Fire Button that clears your data, and optional tracker blocking for your other apps.  
   Android 9+ · no known trackers found · Apache-2.0 · [source](https://github.com/duckduckgo/Android)
 - **[Ente Auth](https://h5.2113.net/apps/ente-auth.html)**: An open-source authenticator for two-factor codes. Use it offline with no account, or with an Ente account so the codes sync, end-to-end encrypted, to your other phones, computers and the web.  
@@ -312,6 +314,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 10+ · no known trackers found · GPL-3.0-only · [source](https://github.com/NoneBaiano/OpenRecorder)
 - **[OuterTune](https://h5.2113.net/apps/outertune.html)**: A Material 3 music player that combines YouTube Music with your own music files. The version here is the last one with YouTube Music, which its maintainers no longer develop.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/OuterTune/OuterTune)
+- **[PeerTube](https://h5.2113.net/apps/peertube.html)**: Browse and watch videos across the PeerTube federation, follow channels on your chosen instance, save videos offline and manage uploads from the official Framasoft app.  
+  Android 7.0+ · internet · account optional · tracker code found: Sentry · GPL-3.0-or-later · [source](https://framagit.org/framasoft/peertube/mobile-application)
 - **[Photo Editor](https://h5.2113.net/apps/photo-editor.html)**: Open or take a photo, draw over it, place text, emoji and stickers, apply color effects, undo changes and save the result in the sample app for the PhotoEditor library.  
   Android 5.0+ · network for stickers and UI font · no known trackers found · MIT · [source](https://github.com/burhanrashid52/PhotoEditor)
 - **[PhotonCamera](https://h5.2113.net/apps/photoncamera.html)**: An experimental camera that captures raw frames and stacks them for HDR, with manual controls.  
@@ -338,6 +342,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 7.0+ · no known trackers found · BSD-4-Clause · [source](https://github.com/KRTirtho/spotube)
 - **[Tubular](https://h5.2113.net/apps/tubular.html)**: A fork of NewPipe that adds SponsorBlock and Return YouTube Dislike. Its developer has discontinued it, so this final version won’t receive fixes when YouTube changes.  
   No root · no Google account · tracker code found: ACRA · GPL-3.0-only · [source](https://github.com/polymorphicshade/Tubular)
+- **[Tuner](https://h5.2113.net/apps/tuner-kr0oked.html)**: Use the phone's microphone to identify a played note, see its measured frequency and distance in cents, and adjust concert pitch from 410 to 480 Hz.  
+  Android 7.0+ · microphone · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kr0oked/Tuner)
 - **[Tux Paint](https://h5.2113.net/apps/tux-paint.html)**: The children’s drawing program used in schools around the world, with nearly a thousand stamps, colouring-book pages, sound effects and dozens of Magic tools. No ads, no purchases, no internet.  
   Android 5.0+ · 64-bit ARM · no known trackers found · GPL-2.0-or-later · [source](https://github.com/tux4kids/Tuxpaint-Android)
 - **[VIVI Music](https://h5.2113.net/apps/vivi.html)**: A YouTube Music client that puts its effort into looks: colors that follow the album art, animated backdrops, karaoke-style lyrics, plus downloads and Android Auto.  
@@ -357,6 +363,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 4.1+ · no known trackers found · ISC · [source](https://github.com/butzist/ActivityLauncher)
 - **[Activity Manager](https://h5.2113.net/apps/activity-manager.html)**: Inspect every activity an installed app declares, launch exported screens, build custom intents and use root or Shizuku when a non-exported screen really is required.  
   Android 6.0+ · root or Shizuku 7.0+ for restricted screens · no known trackers found · Apache-2.0 · [source](https://github.com/sdex/ActivityManager)
+- **[Alpha Remote](https://h5.2113.net/apps/alpha-remote.html)**: Turn an Android phone into a Bluetooth remote for compatible Sony Alpha cameras, with controls in the app and notification area plus interval, bulb and focus-bracketing sequences.  
+  Android 12+ · Bluetooth · compatible Sony camera · no known trackers found · GPL-3.0-only · [source](https://github.com/Staacks/alpharemote)
 - **[Amaze File Manager](https://h5.2113.net/apps/amaze-file-manager.html)**: An open-source Material Design file manager with tabs, a root explorer, AES file encryption, an app manager that backs up APKs, network shares and a built-in FTP server.  
   No root needed · Android 6.0+ · tracker code found: ACRA · GPL-3.0-only · [source](https://github.com/TeamAmaze/AmazeFileManager)
 - **[Androoster](https://h5.2113.net/apps/androoster.html)**: A toolbox of on/off root tweaks for CPU, memory, kernel, I/O and network settings.  
@@ -514,7 +522,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Briar](https://h5.2113.net/apps/briar.html)**: A messenger without a central server: messages travel directly between phones, over Tor when there is internet, or over the same Wi-Fi network, Bluetooth or a USB stick when there isn’t.  
   No root · Android 5.0+ · no phone number · no known trackers found · GPL-3.0-or-later · [source](https://code.briarproject.org/briar/briar)
 - **[Clock](https://h5.2113.net/apps/clock.html)**: Set alarms for a date or time zone, dismiss them with buttons, motion or a math task, and keep timers, a stopwatch, world clocks and widgets in one offline app.  
-  Android 6.0+ · notification, battery and full-screen access · no known trackers found · Apache-2.0 · [source](https://github.com/BlackyHawky/Clock)
+  Android 6.0+ · notification, battery and full-screen access · no known trackers found · GPL-3.0-only · [source](https://github.com/BlackyHawky/Clock)
 - **[Conversations](https://h5.2113.net/apps/conversations.html)**: A messenger for the open XMPP network, also known as Jabber: pick any server, or run your own, then chat, call and share files with end-to-end encryption switched on by default.  
   No root · Android 6.0+ · an XMPP account · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/iNPUTmice/Conversations)
 - **[Delta Chat](https://h5.2113.net/apps/delta-chat.html)**: Message through interoperable chatmail relays without a phone number, scan an invite QR code to add contacts, and run small WebXDC apps inside chats.  
@@ -522,7 +530,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Easy Notes](https://h5.2113.net/apps/easy-notes.html)**: Keep Markdown notes, pictures and home-screen widgets on the phone, with search, themes, an app lock and a separate encrypted vault—without an account or built-in sync.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kin69/EasyNotes)
 - **[Element X](https://h5.2113.net/apps/element-x.html)**: The new app from Element for Matrix, the open network for encrypted chat. It replaces Element Classic, which Element is retiring at the end of 2026.  
-  Android 7.0+ · 64-bit ARM · a Matrix account · tracker code found: Sentry, PostHog · AGPL-3.0-or-later · [source](https://github.com/element-hq/element-x-android)
+  Android 7.0+ · 64-bit ARM · a Matrix account · tracker code found: Sentry · AGPL-3.0-or-later · [source](https://github.com/element-hq/element-x-android)
 - **[Etar](https://h5.2113.net/apps/etar.html)**: A calendar app that shows whatever calendars your phone already has, Google, CalDAV or offline ones kept only on the phone, in month, week, day and agenda views, without ever going online itself.  
   No root · Android 6.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Etar-Group/Etar-Calendar)
 - **[FairEmail](https://h5.2113.net/apps/fairemail.html)**: A full email app for any IMAP or POP3 account, including Gmail and Outlook, that asks before loading images or opening links and supports PGP and S/MIME. This is the developer’s GitHub build.  
@@ -563,6 +571,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 9+ · no account · no known trackers found · GPL-3.0-only · [source](https://github.com/iSoron/uhabits)
 - **[Markor](https://h5.2113.net/apps/markor.html)**: Write notes, lists and documents as plain files in a folder of your own: Markdown with a live preview, todo.txt task lists, quick notes and formats from CSV to YAML, with no account.  
   No root · Android 5.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/gsantner/markor)
+- **[Messages](https://h5.2113.net/apps/messages-anindra.html)**: Replace the system texting app with an offline SMS and MMS client that supports two SIMs, scheduled and delayed sending, voice messages, local encrypted backups and biometric message locks.  
+  Android 10+ · SMS phone · default SMS role · no known trackers found · GPL-3.0-only · [source](https://github.com/an1ndra/Messages)
 - **[Molly](https://h5.2113.net/apps/molly.html)**: A hardened version of Signal that uses Signal’s servers, so you chat with your Signal contacts as usual, and adds a passphrase that encrypts the app’s data and a memory wipe when it locks.  
   No root · Android 8.1+ · a phone number · no known trackers found · AGPL-3.0 · [source](https://github.com/mollyim/mollyim-android)
 - **[Nekogram](https://h5.2113.net/apps/nekogram.html)**: Telegram with a few more switches: hide parts of the interface you don’t use, translate messages and whole chats with the engine you choose, and see details such as chat IDs. Uses your account.  
@@ -661,6 +671,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 5.0+ · no account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Anuken/Mindustry)
 - **[Mobile Maia](https://h5.2113.net/games/mobile-maia.html)**: Play chess against an engine that plays like a person at your level rather than like a perfect machine, then review the game with Stockfish, all offline. Mobile Maia brings Maia-3 to Android.  
   No root · Android 7.0+ · no account or internet · no known trackers found · AGPL-3.0-only · [source](https://github.com/Dash1971/maia-chess-android)
+- **[Square Chess](https://h5.2113.net/games/square-chess.html)**: Play or study chess offline on an ordinary phone, square-screen device or e-ink tablet, using touch or typed notation and a locally bundled engine and puzzle set.  
+  Android 8.0+ · ARM device · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/chriotte/square-chess)
 - **[The Battle for Wesnoth](https://h5.2113.net/games/wesnoth.html)**: Lead fantasy armies through story campaigns or online battles, turn by turn on a hex map. On Android, only the 1.19 development branch exists, and the project calls it an alpha.  
   Android 6.0+ · ARM64 · manual data ZIP currently required · no known trackers found · GPL-2.0-or-later · [source](https://github.com/wesnoth/wesnoth)
 - **[Unciv](https://h5.2113.net/games/unciv.html)**: Found cities, research technologies and grow an empire turn by turn, against the computer or friends. Small, free and open source, with mods; this is F-Droid’s build.  
@@ -763,6 +775,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/kaajjo/LibreSudoku)
 - **[Minesweeper](https://h5.2113.net/games/minesweeper.html)**: This is john-athan’s open-source Minesweeper project: classic mine clearing plus timed Medium and memory-heavy Hard modes, custom boards, flag controls and local records.  
   Android 5.0+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/john-athan/minesweeper)
+- **[Minesweeper](https://h5.2113.net/games/minesweeper-joel-dankert.html)**: Play classic or custom minefields with adjustable controls, saved games and score history, or ask the generator for a board its built-in solver can finish without guessing.  
+  Android 6.0+ · offline · no known trackers found · Apache-2.0 · [source](https://github.com/JoelDankert/Minesweeper-for-Android)
 - **[Open Patience](https://h5.2113.net/games/open-patience.html)**: Klondike and FreeCell solitaire without ads or tracking: undo and redo, a one-tap finish once a game can be completed, and a list of your fastest wins, in an app that asks for no permissions.  
   No root · Android 7.0+ · 64-bit ARM · no known trackers found · AGPL-3.0-only · [source](https://github.com/d-rk/open-patience)
 - **[Open Sudoku](https://h5.2113.net/games/open-sudoku.html)**: Ninety built-in Sudoku puzzles in three difficulties, with pencil marks, undo, step-by-step hints and puzzle folders. It needs no internet permission.  
