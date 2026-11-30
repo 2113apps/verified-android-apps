@@ -1556,6 +1556,42 @@
       "olderVersions": []
     },
     {
+      "name": "Metronome",
+      "package": "com.bobek.metronome",
+      "page": "https://h5.2113.net/apps/metronome-kr0oked.html",
+      "category": "Media",
+      "version": "2.3.0",
+      "versionCode": 29,
+      "released": "2026-11-25",
+      "size": 3420593,
+      "sha256": "8cefdd69306f77f42be7b5e69775665d99387436fbc1091cf7774fb643973e43",
+      "signers": [
+        "1eb71ffecf6433b908954eec5cb7d6aec257228ab4ecb556e191db5a84a95689"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/Kr0oked/Metronome",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 5,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Tuner",
       "package": "com.bobek.tuner",
       "page": "https://h5.2113.net/apps/tuner-kr0oked.html",
@@ -5688,6 +5724,37 @@
       "olderVersions": []
     },
     {
+      "name": "NotePad",
+      "package": "com.xmission.trevin.android.notes",
+      "page": "https://h5.2113.net/apps/notepad-trevin.html",
+      "category": "Productivity",
+      "version": "1.7.3",
+      "versionCode": 1070301,
+      "released": "2026-07-19",
+      "size": 1566131,
+      "sha256": "d4f8a97e84b394ec132eb3027e2a61584b3cd0b86326dc071823847654385fbd",
+      "signers": [
+        "9d97e5168157c077d8aed502a127868d69b9d1888b711bc814a3c736a5c9d6fa"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/Typraeurion/Android-NotePad",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 21,
+      "minAndroid": "Android 5.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 7,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "WG Tunnel",
       "package": "com.zaneschepke.wireguardautotunnel",
       "page": "https://h5.2113.net/apps/wg-tunnel.html",
@@ -5876,6 +5943,36 @@
       "targetSdk": 36,
       "abis": [],
       "permissions": 0,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Chip Defense",
+      "package": "de.chadenas.cpudefense",
+      "page": "https://h5.2113.net/games/chip-defense.html",
+      "category": "Strategy Games",
+      "version": "1.66",
+      "versionCode": 66,
+      "released": "2026-11-20",
+      "size": 15816101,
+      "sha256": "b19145529ee50961e2a43951cec142e4263bd1109c1109efb65f399b1719faf6",
+      "signers": [
+        "16d325320ba0d80f98724000116e72d5d5d4a40ffc3236dd3180aa0a834dd8f9"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v1",
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/ochadenas/cpudefense",
+      "license": "MIT",
+      "minSdk": 23,
+      "minAndroid": "Android 6.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 1,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -6119,6 +6216,42 @@
         "x86_64"
       ],
       "permissions": 10,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "phyphox",
+      "package": "de.rwth_aachen.phyphox",
+      "page": "https://h5.2113.net/apps/phyphox.html",
+      "category": "System Tools",
+      "version": "1.2.1",
+      "versionCode": 1020105,
+      "released": "2026-09-11",
+      "size": 11496542,
+      "sha256": "a73edd3c770a771889ec74bc8ee56d9795ef93504ec63a69964c850c36e16a33",
+      "signers": [
+        "de2141760030164a6e2b155f91843b91f060cb16644809542addbb04cac2f30c"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/phyphox/phyphox-android",
+      "license": "GPL-3.0-only",
+      "minSdk": 21,
+      "minAndroid": "Android 5.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 19,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -6819,6 +6952,37 @@
       "olderVersions": []
     },
     {
+      "name": "Echo",
+      "package": "eu.mrogalski.saidit",
+      "page": "https://h5.2113.net/apps/echo-mafik.html",
+      "category": "Media",
+      "version": "2.0.0",
+      "versionCode": 15,
+      "released": "2025-06-11",
+      "size": 1763057,
+      "sha256": "ac64cfcfd8ddc626e4e958011ab748f7d24a0e07411223d832fa28da319a8bd1",
+      "signers": [
+        "cccdbf794b502d7fb908891ca1d607671750bea3f5061c3030a6a7d2d9411a51"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/mafik/echo",
+      "license": "GPL-3.0-only",
+      "minSdk": 30,
+      "minAndroid": "Android 11",
+      "targetSdk": 34,
+      "abis": [],
+      "permissions": 7,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Conversations",
       "package": "eu.siacs.conversations",
       "page": "https://h5.2113.net/apps/conversations.html",
@@ -7399,6 +7563,40 @@
       "olderVersions": []
     },
     {
+      "name": "Oubliettes",
+      "package": "io.github.all3f0r1.oubliettes",
+      "page": "https://h5.2113.net/games/oubliettes.html",
+      "category": "Puzzle & Arcade",
+      "version": "0.10",
+      "versionCode": 16,
+      "released": "2026-11-28",
+      "size": 2288386,
+      "sha256": "8fb3c8b7b11c85803a807d5c730d8b05abbc2925c1cade5922c96d9fc438a93d",
+      "signers": [
+        "0091bd59aefaeff4a4f75fb25ecd2866ea80c812036ba39288fa5abb7feedb68"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/all3f0r1/oubliettes",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 1,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "HideMockLocation",
       "package": "io.github.auag0.hidemocklocation",
       "page": "https://h5.2113.net/apps/hidemocklocation.html",
@@ -7725,6 +7923,35 @@
       "antiFeatures": [
         "Ads"
       ],
+      "olderVersions": []
+    },
+    {
+      "name": "Traditional T9",
+      "package": "io.github.sspanak.tt9",
+      "page": "https://h5.2113.net/apps/traditional-t9.html",
+      "category": "Productivity",
+      "version": "63.0",
+      "versionCode": 1607,
+      "released": "2026-07-18",
+      "size": 2744126,
+      "sha256": "c78aa70a18c6c0aa5d134d24fb0565b7124e18f1774c7564f546e0a51027f64f",
+      "signers": [
+        "57f09ab8dcfedbb63fa309362fedbbb0d8026cada8b2dc78ff00057f98c6020b"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/sspanak/tt9",
+      "license": "Apache-2.0",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 5,
+      "trackers": [],
+      "antiFeatures": [],
       "olderVersions": []
     },
     {
@@ -8082,11 +8309,11 @@
       "package": "keepass2android.keepass2android",
       "page": "https://h5.2113.net/apps/keepass2android.html",
       "category": "Network & Privacy",
-      "version": "1.15-r6",
-      "versionCode": 254,
-      "released": "2026-10-15",
-      "size": 73146574,
-      "sha256": "c43668f11ef3f031437a7448e539770c597341cd99e9cebba5445197ab511145",
+      "version": "1.16-r2",
+      "versionCode": 257,
+      "released": "2026-11-30",
+      "size": 88604088,
+      "sha256": "3d21a81898b811df07363b6310cb2f0e6ebffa04918b22ddffc88e27b366643a",
       "signers": [
         "0bf8056d3a394ed7c77173c4b42c800565b4f0a42977569cf3472c271c562939"
       ],
@@ -8097,7 +8324,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/PhilippC/keepass2android/releases/tag/v1.15-r6",
+      "sourceRelease": "https://github.com/PhilippC/keepass2android/releases/tag/v1.16-r2",
       "sourceCode": "https://github.com/PhilippC/keepass2android",
       "license": "GPL-3.0",
       "minSdk": 21,
@@ -8109,7 +8336,7 @@
         "x86",
         "x86_64"
       ],
-      "permissions": 20,
+      "permissions": 21,
       "trackers": [
         "OpenTelemetry (OpenCensus, OpenTracing)"
       ],
@@ -9465,11 +9692,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.7-20261129.1913",
-      "versionCode": 2676502,
+      "version": "6.6.8-20261129.2225",
+      "versionCode": 2676514,
       "released": "2026-11-29",
-      "size": 96151967,
-      "sha256": "f6df7e6cca220cb29e2ab94ad20a669d3b50ba25b953296d4ef8620af056ca59",
+      "size": 96153530,
+      "sha256": "851680ee2c15fe13a8212798d8d2b5f248001e6491e8d8b0dc6245169c51b6a3",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -9480,7 +9707,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.7",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.8",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
@@ -11620,11 +11847,11 @@
       "package": "org.telegram.messenger.web",
       "page": "https://h5.2113.net/apps/telegram.html",
       "category": "Productivity",
-      "version": "13.3.1",
-      "versionCode": 73469,
-      "released": "2026-11-21",
-      "size": 81653599,
-      "sha256": "402d44cdf7b73bc93fde403e11b43e0b469e290ae168055067eb8a7c1629b394",
+      "version": "13.4.0",
+      "versionCode": 73719,
+      "released": "2026-11-30",
+      "size": 95223850,
+      "sha256": "87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
       "signers": [
         "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
       ],
@@ -11899,9 +12126,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-11-29",
-      "size": 29838287,
-      "sha256": "2eb6b0d254b2580d0366972e216ee213002813b9c31b81467b26a9db386dc3c7",
+      "released": "2026-11-30",
+      "size": 29831819,
+      "sha256": "1d2fe3f4b159b7f11ed43ce86c2fd0ae9464d60b0d74ba4c627b97e9bcb564fc",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
