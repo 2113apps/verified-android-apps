@@ -2168,11 +2168,11 @@
       "package": "com.dessalines.thumbkey",
       "page": "https://h5.2113.net/apps/thumb-key.html",
       "category": "Productivity",
-      "version": "5.1.22",
-      "versionCode": 192,
-      "released": "2026-11-17",
-      "size": 9554559,
-      "sha256": "136028d484e09d5e0f0eee52b653c4bdd26ec7bb06fd0b9d8af9a75be6427dda",
+      "version": "6.0.0",
+      "versionCode": 193,
+      "released": "2026-12-04",
+      "size": 9841800,
+      "sha256": "65a364b32b53fa9d7d0efc822714fe3d28af8f4ddf7c68f51268926972a184ca",
       "signers": [
         "ea7195cfce638ae6b1a8002ddc0d4863366095ea5b8d95c1cd5e25db0fe2e7c3"
       ],
@@ -3905,11 +3905,11 @@
       "package": "com.metrolist.music",
       "page": "https://h5.2113.net/apps/metrolist.html",
       "category": "Media",
-      "version": "14.0.1",
-      "versionCode": 155,
-      "released": "2026-11-19",
-      "size": 13461114,
-      "sha256": "b19178163a6f76166b1f7779b8d84533285591aaed170ddc20dee2d2ffe07599",
+      "version": "14.1.0",
+      "versionCode": 156,
+      "released": "2026-12-04",
+      "size": 14013471,
+      "sha256": "9887e8ec4f02d26ed65a4ee72ce205bb3558862d657f49152e44140b9704e7b3",
       "signers": [
         "e32c4f2efd7ee9548faee22e45a60425f7728a55a610fd5e8ab9364f74b7bcc9"
       ],
@@ -3929,7 +3929,7 @@
         "x86",
         "x86_64"
       ],
-      "permissions": 19,
+      "permissions": 24,
       "trackers": [],
       "antiFeatures": [
         "NonFreeNet"
@@ -5759,11 +5759,11 @@
       "package": "com.zaneschepke.wireguardautotunnel",
       "page": "https://h5.2113.net/apps/wg-tunnel.html",
       "category": "Network & Privacy",
-      "version": "5.10.0",
-      "versionCode": 51000,
-      "released": "2026-12-01",
-      "size": 18959649,
-      "sha256": "11ea45908f16d99e28b6ff5d2b83245ec353885b1c9e5c849cbfc86df83a8566",
+      "version": "5.10.1",
+      "versionCode": 51001,
+      "released": "2026-12-04",
+      "size": 18992341,
+      "sha256": "38c1bb1e185b4fecb7b0260a8b452d8f929e97fda50efeed3c1ff8bf980e61ef",
       "signers": [
         "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80"
       ],
@@ -5780,7 +5780,7 @@
       "abis": [
         "arm64-v8a"
       ],
-      "permissions": 21,
+      "permissions": 19,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -7189,11 +7189,11 @@
       "package": "im.molly.app",
       "page": "https://h5.2113.net/apps/molly.html",
       "category": "Productivity",
-      "version": "8.34.2-1",
-      "versionCode": 177501,
-      "released": "2026-11-21",
-      "size": 95689412,
-      "sha256": "9896f4f6494b74a49ccb33cb9d795c53391b0aafcd58a1674b784951d47e61d4",
+      "version": "8.37.3-2",
+      "versionCode": 178602,
+      "released": "2026-12-04",
+      "size": 96694278,
+      "sha256": "eb39828b85534d726035b3dd456ae50880a342307d0b7408dbbd5185e7bcaa6c",
       "signers": [
         "6aa80fdf4a8cc13737cfb434fc0cde486f09cf8fcda21a67bea5ee1ca2700886"
       ],
@@ -7204,7 +7204,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/mollyim/mollyim-android/releases/tag/v8.34.2-1",
+      "sourceRelease": "https://github.com/mollyim/mollyim-android/releases/tag/v8.37.3-2",
       "sourceCode": "https://github.com/mollyim/mollyim-android",
       "license": "AGPL-3.0",
       "minSdk": 27,
@@ -7215,7 +7215,7 @@
         "armeabi-v7a",
         "x86_64"
       ],
-      "permissions": 73,
+      "permissions": 75,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -10662,11 +10662,11 @@
       "package": "org.ironfoxoss.ironfox",
       "page": "https://h5.2113.net/apps/ironfox.html",
       "category": "Network & Privacy",
-      "version": "161.0",
-      "versionCode": 2016198706,
-      "released": "2026-11-27",
-      "size": 170465318,
-      "sha256": "cc9194430c33c3f68ca932cf462d1eec6dac3229394737d7428b170dc39bdc1b",
+      "version": "161.0.1",
+      "versionCode": 2016199970,
+      "released": "2026-12-03",
+      "size": 170477606,
+      "sha256": "ef18fbbb284040c6714c05967128ef23ab4afeb37d28c3cb8508d8327285c82a",
       "signers": [
         "c5e291b5a571f9c8cd9a9799c2c94e02ec9703948893f2ca756d67b94204f904"
       ],
@@ -11846,11 +11846,11 @@
       "package": "org.telegram.messenger.web",
       "page": "https://h5.2113.net/apps/telegram.html",
       "category": "Productivity",
-      "version": "13.4.3",
-      "versionCode": 74039,
-      "released": "2026-12-03",
-      "size": 97301983,
-      "sha256": "47b9e566892ce70e25002c64012400d80d088a8e857fb4a59f7e71e101a012e9",
+      "version": "13.4.4",
+      "versionCode": 74079,
+      "released": "2026-12-04",
+      "size": 97182023,
+      "sha256": "3c4639d6ab9b0d7ef77131b0a6a1541a3629ce33a9cc92701209a157cc99d7b9",
       "signers": [
         "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
       ],
@@ -11953,11 +11953,11 @@
       "package": "org.torproject.android",
       "page": "https://h5.2113.net/apps/orbot.html",
       "category": "Network & Privacy",
-      "version": "17.9.9-RC-1-tor-0.4.9.17.1",
-      "versionCode": 1799300102,
-      "released": "2026-11-24",
-      "size": 36116041,
-      "sha256": "0be6755b96658cac80dc2ce28c5d91d25ab60cd7b770c0ce13f112d422e724c1",
+      "version": "17.9.9-RC-2-tor-0.4.9.18.1",
+      "versionCode": 1799300202,
+      "released": "2026-12-04",
+      "size": 26860467,
+      "sha256": "4d372ff20184a1d447ca171e0afb9faf67f4a481a5c955a11e319edc4bdf04a4",
       "signers": [
         "a454b87a1847a89ed7f5e70fba6bba96f3ef29c26e0981204fe347bf231dfd5b"
       ],
@@ -11966,7 +11966,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/guardianproject/orbot-android/releases/tag/17.9.9-RC-1-tor-0.4.9.17.1",
+      "sourceRelease": "https://github.com/guardianproject/orbot-android/releases/tag/17.9.9-RC-2-tor-0.4.9.18.1",
       "sourceCode": "https://github.com/guardianproject/orbot-android",
       "license": "BSD-3-Clause",
       "minSdk": 24,
@@ -12125,9 +12125,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-03",
-      "size": 29969827,
-      "sha256": "08d35c4224255984b239b9d87a8818f2e7561ab2bed5093e50ee07193db348bf",
+      "released": "2026-12-04",
+      "size": 29965627,
+      "sha256": "a09f1ea70b87e5806097d5904fe769437e94aff7586be97b94b3ceb9af07c89a",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
