@@ -5749,11 +5749,11 @@
       "package": "com.vivi.vivimusic",
       "page": "https://h5.2113.net/apps/vivi.html",
       "category": "Media",
-      "version": "7.0.3",
-      "versionCode": 82,
-      "released": "2026-11-23",
-      "size": 13357999,
-      "sha256": "94f4f09a046ac29d05dd67afbde4a4a6108ac8feb32c851c69fc712ec6e01f00",
+      "version": "7.0.4",
+      "versionCode": 83,
+      "released": "2026-12-06",
+      "size": 12692384,
+      "sha256": "9c82b6e3d1050a54e245a06c6388dbe24b5465864c21d54bb5e7d8eddae68992",
       "signers": [
         "e0581bab0b930b179396e13008aa08509cdcd1ee38f7ae54102fc3cf93256a9d"
       ],
@@ -5924,11 +5924,11 @@
       "package": "com.zaneschepke.wireguardautotunnel",
       "page": "https://h5.2113.net/apps/wg-tunnel.html",
       "category": "Network & Privacy",
-      "version": "5.10.1",
-      "versionCode": 51001,
-      "released": "2026-12-04",
-      "size": 18992341,
-      "sha256": "38c1bb1e185b4fecb7b0260a8b452d8f929e97fda50efeed3c1ff8bf980e61ef",
+      "version": "5.11.0",
+      "versionCode": 51100,
+      "released": "2026-12-06",
+      "size": 19064957,
+      "sha256": "e470e4458e2b653cb61433766b3cf7b1602e870d944e1a06b811d8db0392ed3e",
       "signers": [
         "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80"
       ],
@@ -6347,11 +6347,11 @@
       "package": "de.mm20.launcher2.release",
       "page": "https://h5.2113.net/apps/kvaesitso.html",
       "category": "Customization",
-      "version": "1.41.0",
-      "versionCode": 2026091500,
-      "released": "2026-09-15",
-      "size": 13936180,
-      "sha256": "55e4a287f1198be22f040c2ad1443f5861b58b1d1394d7377221f1ad4448b810",
+      "version": "1.42.0",
+      "versionCode": 2026120600,
+      "released": "2026-12-06",
+      "size": 14135283,
+      "sha256": "8f4503f066e287d19df57b5cf73bc5d92dedd0a4379ea6fe7b6c467beffcd957",
       "signers": [
         "bf65bbd617997397800d02e0ac2e45cee153151518545c23ef66b3cb2cfdf7bc"
       ],
@@ -6364,14 +6364,14 @@
       "license": "GPL-3.0-or-later",
       "minSdk": 26,
       "minAndroid": "Android 8.0",
-      "targetSdk": 36,
+      "targetSdk": 37,
       "abis": [
         "arm64-v8a",
         "armeabi-v7a",
         "x86",
         "x86_64"
       ],
-      "permissions": 29,
+      "permissions": 31,
       "trackers": [],
       "antiFeatures": [
         "NonFreeDep",
@@ -9917,11 +9917,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.9-20261130.1943",
-      "versionCode": 2676590,
-      "released": "2026-11-30",
-      "size": 96215109,
-      "sha256": "f87c72c3d98e7e677186609d73f0b69aa142e5d96c8621c52ebc34ae38f88433",
+      "version": "6.6.10-20261206.1838",
+      "versionCode": 2677105,
+      "released": "2026-12-06",
+      "size": 94784875,
+      "sha256": "5499a8fa62d5a9292e7ecc56973f952e21a73e2a3f91e5c5edc5965dae7fee54",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -9932,7 +9932,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.9",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.10",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
