@@ -1965,6 +1965,37 @@
       "olderVersions": []
     },
     {
+      "name": "OpenCalc",
+      "package": "com.darkempire78.opencalculator",
+      "page": "https://h5.2113.net/apps/opencalc.html",
+      "category": "Productivity",
+      "version": "3.2.0",
+      "versionCode": 53,
+      "released": "2025-04-17",
+      "size": 2359134,
+      "sha256": "2642613868a8a80f0ce963a4863bc153e7281b97b3bbdf36ca92a99dded7134a",
+      "signers": [
+        "8c665588447d26aeb150e7f3fdc8417c0f44bfe30bc165dafd4c6176055dc54d"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/clementwzk/OpenCalc",
+      "license": "GPL-3.0-only",
+      "minSdk": 21,
+      "minAndroid": "Android 5.0",
+      "targetSdk": 34,
+      "abis": [],
+      "permissions": 4,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Mousedroid",
       "package": "com.darusc.mousedroid",
       "page": "https://h5.2113.net/apps/mousedroid.html",
@@ -3176,6 +3207,42 @@
       "olderVersions": []
     },
     {
+      "name": "WaveUp",
+      "package": "com.jarsilio.android.waveup",
+      "page": "https://h5.2113.net/apps/waveup.html",
+      "category": "System Tools",
+      "version": "3.2.40",
+      "versionCode": 145,
+      "released": "2026-10-01",
+      "size": 4873773,
+      "sha256": "fa0b281c36cd66e7f0844402b5ce2d02d72b2f0160fd2a013c6ce68449d99e1a",
+      "signers": [
+        "76ba3aa3786041f0f2648f287821f1055c071eaee07aa4cf7b62114359ff485a"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://gitlab.com/juanitobananas/wave-up/tree/HEAD",
+      "license": "GPL-3.0-only",
+      "minSdk": 23,
+      "minAndroid": "Android 6.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 16,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Gyawun Music",
       "package": "com.jhelum.gyawun",
       "page": "https://h5.2113.net/apps/gyawun-music.html",
@@ -3483,6 +3550,42 @@
         "x86_64"
       ],
       "permissions": 9,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Trail Sense",
+      "package": "com.kylecorry.trail_sense",
+      "page": "https://h5.2113.net/apps/trail-sense.html",
+      "category": "Reading & Maps",
+      "version": "8.3.0",
+      "versionCode": 149,
+      "released": "2026-11-28",
+      "size": 13592744,
+      "sha256": "5bda9d750656379b5c7aacfd2b2cc060233f4bf8e0c7122c7bfdcf37c3ba93d5",
+      "signers": [
+        "afa319dce22c6a8fb3e4d852a2c0df6c07cf995dab2f78331e4bc5b5dd48bfaf"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/kylecorry31/Trail-Sense",
+      "license": "MIT",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 17,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -3937,6 +4040,37 @@
       "olderVersions": []
     },
     {
+      "name": "Birday",
+      "package": "com.minar.birday",
+      "page": "https://h5.2113.net/apps/birday.html",
+      "category": "Productivity",
+      "version": "5.0.0",
+      "versionCode": 39,
+      "released": "2026-10-14",
+      "size": 7205358,
+      "sha256": "7de628399c7ec0d650e727dce4819c18c9d740e38603237ce65e6bddfdd1dc5f",
+      "signers": [
+        "ab4e35a033adc5a1537a5ccb6f1f017c3dc534a74a2ad9a8b2ff1859850a0050"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/m-i-n-a-r/birday",
+      "license": "GPL-3.0-only",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 13,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Permission Manager X",
       "package": "com.mirfatif.permissionmanagerx",
       "page": "https://h5.2113.net/apps/permission-manager-x.html",
@@ -4011,11 +4145,11 @@
       "package": "com.movtery.zalithlauncher.v2",
       "page": "https://h5.2113.net/games/zalith-launcher-2.html",
       "category": "Minecraft Launchers",
-      "version": "2.9.1",
-      "versionCode": 200051,
-      "released": "2026-12-05",
-      "size": 367203011,
-      "sha256": "afa4952c7f055a0dbeba55e730937e15f04b4e0e25a603e661336a1b76187aa3",
+      "version": "2.9.2",
+      "versionCode": 200052,
+      "released": "2026-12-06",
+      "size": 367232483,
+      "sha256": "65a4453a3a75110e27476807f8cf3710ec304afaf49e94aff1d967020ff0a6a9",
       "signers": [
         "851381b5eb6f169a2da6e323ff674accc835c6fc47b15bbfd7920578e97b0689"
       ],
@@ -4024,7 +4158,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9.1",
+      "sourceRelease": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9.2",
       "sourceCode": "https://github.com/ZalithLauncher/ZalithLauncher2",
       "license": "GPL-3.0",
       "minSdk": 26,
@@ -4666,6 +4800,37 @@
         "arm64-v8a"
       ],
       "permissions": 5,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Lexica",
+      "package": "com.serwylo.lexica",
+      "page": "https://h5.2113.net/games/lexica.html",
+      "category": "Puzzle & Arcade",
+      "version": "3.13.1",
+      "versionCode": 30018,
+      "released": "2024-07-30",
+      "size": 14282556,
+      "sha256": "255d26352ab1247c42736402af15e3ad4ec33951ac385817666a67dcc5c0f858",
+      "signers": [
+        "c82e0f64ca38b88c8a6e6a459183f8b831eb3eaffe033dbda13852331d57542f"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/lexica/lexica",
+      "license": "GPL-3.0-only",
+      "minSdk": 18,
+      "minAndroid": "Android 4.3",
+      "targetSdk": 34,
+      "abis": [],
+      "permissions": 0,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -6009,6 +6174,35 @@
         "x86_64"
       ],
       "permissions": 11,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "OpenTracks",
+      "package": "de.dennisguse.opentracks.playstore",
+      "page": "https://h5.2113.net/apps/opentracks.html",
+      "category": "Reading & Maps",
+      "version": "v4.29.0",
+      "versionCode": 6766,
+      "released": "2026-10-02",
+      "size": 10805638,
+      "sha256": "dfaa346259f19839a97bdf8a1f434c5cfa49a8477231c634fc195abfad4c64dd",
+      "signers": [
+        "872c784563773b3d769ec34ceac4e38f1a2f15ef8ed44a61214c6d9d11c88a9b"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://codeberg.org/OpenTracksApp/OpenTracks",
+      "license": "Apache-2.0",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 20,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -8101,11 +8295,11 @@
       "package": "io.openrct2",
       "page": "https://h5.2113.net/games/openrct2.html",
       "category": "Simulation Games",
-      "version": "0.5.7",
-      "versionCode": 27,
-      "released": "2026-11-01",
-      "size": 217172013,
-      "sha256": "3cc3b3078a120ae5a65b259c21bc989765a7008883f3298604976c607032cb0d",
+      "version": "0.5.8",
+      "versionCode": 28,
+      "released": "2026-12-06",
+      "size": 218186890,
+      "sha256": "1221fb71b4cd0c81bff8292278b5ced17bb1a9db360261f2314dfef96c6c66ef",
       "signers": [
         "f22b57042c6d4114b40ce559216ac049cdae9b34b830f7b0f018bca090ef99a9"
       ],
@@ -8114,7 +8308,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.7",
+      "sourceRelease": "https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.8",
       "sourceCode": "https://github.com/OpenRCT2/OpenRCT2",
       "license": "GPL-3.0",
       "minSdk": 24,
@@ -9291,6 +9485,37 @@
       "targetSdk": 34,
       "abis": [],
       "permissions": 13,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Tessel",
+      "package": "net.vantulder.tessel",
+      "page": "https://h5.2113.net/games/tessel.html",
+      "category": "Puzzle & Arcade",
+      "version": "1.0.24",
+      "versionCode": 10024,
+      "released": "2026-11-30",
+      "size": 3560779,
+      "sha256": "72799d4dbfb344022ec8b02c09dd03b6c4fec36e5f0bd3b691f25ed69a01d18c",
+      "signers": [
+        "e505799c9beec31b95a9ff1c3d650b0812260cc1401c7b260ac5f37cd8a9abe4"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/gvtulder/tessel",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 36,
+      "abis": [],
+      "permissions": 0,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -12125,9 +12350,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-05",
-      "size": 29998263,
-      "sha256": "b99fb276eb8c70ec83ba77227360a27669481c19557d78d9596c831e5ff908aa",
+      "released": "2026-12-06",
+      "size": 30012183,
+      "sha256": "ef5eb924751589cbc96f972fbeaf4fda10e6fd7f8245aa916576dfa5d9b14bc0",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],

@@ -2,7 +2,7 @@
 
 Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https://h5.2113.net/). Every file is the release the developer published, or F-Droid’s build of it, unchanged. Before it goes up, its signing key is checked; wherever a hash is published, in the signed repository index, on the project’s GitHub release or on the developer’s website, the file must match it; and its code is scanned for trackers. Each entry links to the app’s page, which lists the file’s SHA-256, the signer’s fingerprint, the permissions and the CPU types. [How the checks work](https://h5.2113.net/how-we-check.html).
 
-367 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
+374 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
 
 ## Contents
 
@@ -13,17 +13,17 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Customization](#customization) (14)
 - [Network & Privacy](#network--privacy) (52)
 - [Media](#media) (55)
-- [System Tools](#system-tools) (69)
+- [System Tools](#system-tools) (70)
 - [Cloud & Self-Hosted](#cloud--self-hosted) (7)
-- [Productivity](#productivity) (54)
-- [Reading & Maps](#reading--maps) (14)
+- [Productivity](#productivity) (56)
+- [Reading & Maps](#reading--maps) (16)
 - [Games: Strategy Games](#games-strategy-games) (15)
 - [Games: Sandbox Games](#games-sandbox-games) (3)
 - [Games: Adventure & RPG](#games-adventure--rpg) (14)
 - [Games: Simulation Games](#games-simulation-games) (4)
 - [Games: Racing Games](#games-racing-games) (2)
 - [Games: Educational Games](#games-educational-games) (1)
-- [Games: Puzzle & Arcade](#games-puzzle--arcade) (28)
+- [Games: Puzzle & Arcade](#games-puzzle--arcade) (30)
 - [Games: Game Tools](#games-game-tools) (1)
 - [Games: PC Emulators](#games-pc-emulators) (3)
 - [Games: Minecraft Launchers](#games-minecraft-launchers) (4)
@@ -264,8 +264,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 7.0+ · 64-bit ARM · no known trackers found · BSD-3-Clause · [source](https://github.com/deckerst/aves)
 - **[Bloomee](https://h5.2113.net/apps/bloomee.html)**: A music player that plays your local files and online streams side by side. Its online sources come from a plugin system, and it adds synced lyrics, an equalizer and Last.fm scrobbling.  
   No root · 64-bit phone · no known trackers found · GPL-2.0-only · [source](https://github.com/HemantKArya/BloomeeTunes)
-- **[Echo](https://h5.2113.net/apps/echo-mafik.html)**: Start listening before an event, then save the recent seconds that you need. Echo buffers audio in memory and writes a WAV file when you save.  
-  Android 11+ · microphone · All files access · no known trackers found · GPL-3.0-only · [source](https://github.com/mafik/echo)
+- **[Echo](https://h5.2113.net/apps/echo-mafik.html)**: Start listening before an event, then save the recent audio that you need. Echo holds the buffer in memory and can save an Opus or WAV file.  
+  Android 11+ · microphone · no known trackers found · GPL-3.0-only · [source](https://github.com/mafik/echo)
 - **[Flow](https://h5.2113.net/apps/flow.html)**: Watch YouTube and play music from it without signing in, with recommendations worked out on your phone. An unofficial, open-source client; it isn't made by or connected with YouTube.  
   Android 8.0+ · 64-bit ARM · no known trackers found · GPL-3.0-only · [source](https://github.com/Flow-Tube/Flow)
 - **[Fossify Gallery](https://h5.2113.net/apps/fossify-gallery.html)**: A photo and video gallery that stays offline: browse, edit, hide and lock your pictures, restore deleted ones from a recycle bin, and strip location data before you share.  
@@ -499,6 +499,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · Shizuku or root optional · no known trackers found · GPL-3.0-only · [source](https://github.com/pass-with-high-score/universal-installer)
 - **[USB HID Client](https://h5.2113.net/apps/usb-hid-client.html)**: Makes your phone act as a real USB keyboard and mouse, with no software on the computer, even in BIOS.  
   Root (Magisk or KernelSU) · no known trackers found · GPL-3.0-only · [source](https://github.com/Arian04/android-hid-client)
+- **[WaveUp](https://h5.2113.net/apps/waveup.html)**: Wake the screen by waving over the proximity sensor or taking the phone out of a pocket. Cover-to-lock is a separate setting.  
+  Android 6.0+ · proximity sensor · no known trackers found · GPL-3.0-only · [source](https://gitlab.com/juanitobananas/wave-up/tree/HEAD)
 
 ## Cloud & Self-Hosted
 
@@ -523,6 +525,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · AnkiWeb account optional · tracker code found: ACRA · AGPL-3.0-or-later · [source](https://github.com/ankidroid/Anki-Android)
 - **[AnySoftKeyboard](https://h5.2113.net/apps/anysoftkeyboard.html)**: An open-source on-screen keyboard that you can shape to your liking: word suggestions and next-word prediction, gesture typing, themes, and extra languages as separate packs.  
   No root · Android 6.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/AnySoftKeyboard/AnySoftKeyboard)
+- **[Birday](https://h5.2113.net/apps/birday.html)**: Keep a separate list of birthdays and recurring events, with advance reminders, widgets and an optional contacts or calendar import.  
+  Android 8.0+ · allow notifications for alerts · no known trackers found · GPL-3.0-only · [source](https://github.com/m-i-n-a-r/birday)
 - **[Breezy Weather](https://h5.2113.net/apps/breezy-weather.html)**: A weather app that lets you choose the source: forecasts from more than 50 weather services, with rain in the next hour, severe weather alerts, air quality, pollen and widgets.  
   No root · Android 6.0+ · no known trackers found · LGPL-3.0-only · [source](https://github.com/breezy-weather/breezy-weather)
 - **[Briar](https://h5.2113.net/apps/briar.html)**: A messenger without a central server: messages travel directly between phones, over Tor when there is internet, or over the same Wi-Fi network, Bluetooth or a USB stick when there isn’t.  
@@ -589,6 +593,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · internet once for each language model · no known trackers found · Apache-2.0 · [source](https://github.com/SubhamTyagi/android-ocr)
 - **[Offline Translator](https://h5.2113.net/apps/offline-translator.html)**: Download language packs once, then translate text, photos and documents without sending their contents to a translation server. OCR, dictionaries and transliteration also run on the phone.  
   Android 6.0+ · 64-bit ARM · internet once for language packs · no known trackers found · GPL-3.0-or-later · [source](https://github.com/DavidVentura/offline-translator)
+- **[OpenCalc](https://h5.2113.net/apps/opencalc.html)**: A calculator with a scientific keypad, degree and radian modes, a local calculation history and an Android Quick Settings entry.  
+  Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/clementwzk/OpenCalc)
 - **[OSS Document Scanner](https://h5.2113.net/apps/oss-document-scanner.html)**: Turn photos into cropped, filtered documents, recognise text locally, and export searchable PDFs without sending every scan through a document-scanning service.  
   Android 7.0+ · 64-bit ARM device · camera optional · no known trackers found · MIT · [source](https://github.com/ossappscollective/OSS-DocumentScanner)
 - **[QUIK](https://h5.2113.net/apps/quik-sms.html)**: The continuation of QKSMS, the popular open-source texting app that stopped in 2023: SMS and MMS with scheduled and delayed sending, blocking, voice messages and backups, and no internet access.  
@@ -650,12 +656,16 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · 64-bit ARM device · tracker code found: ACRA · GPL-3.0-or-later · [source](https://gitlab.com/mudlej_android/mj_pdf_reader)
 - **[MuPDF viewer](https://h5.2113.net/apps/mupdf-viewer.html)**: Artifex’s own Android viewer for its MuPDF engine: it opens PDF, XPS, EPUB, MOBI, FB2 and CBZ comic files for reading, with search and a table of contents, and does little else.  
   No root · Android 5.0+ · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/ArtifexSoftware/mupdf-android-viewer)
+- **[OpenTracks](https://h5.2113.net/apps/opentracks.html)**: Keep a local activity log using GPS or supported Bluetooth sensors. OpenTracks exports the record for another tool to display or analyse.  
+  Android 8.0+ · location for GPS · no known trackers found · Apache-2.0 · [source](https://codeberg.org/OpenTracksApp/OpenTracks)
 - **[Organic Maps](https://h5.2113.net/apps/organic-maps.html)**: Offline maps from OpenStreetMap with turn-by-turn navigation for driving, cycling and walking, hiking routes, contour lines and Wikipedia articles, all usable offline once downloaded.  
   No root · Android 5.0+ · maps downloaded once · no known trackers found · Apache-2.0 · [source](https://github.com/organicmaps/organicmaps)
 - **[OsmAnd~](https://h5.2113.net/apps/osmand.html)**: Offline maps and turn-by-turn navigation based on OpenStreetMap, for driving, cycling, hiking and boating. This is OsmAnd~, the build F-Droid makes from the source code.  
   No root · 64-bit phone · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/osmandapp/Osmand)
 - **[Quran for Android](https://h5.2113.net/apps/quran-for-android.html)**: A Madani-page Quran reader with ayah-level audio, translations, tafsir, search and tagged bookmarks. Download what you need, then keep reading and listening offline.  
   Android 7.0+ · internet for content downloads · no known trackers found · GPL-3.0-only · [source](https://github.com/quran/quran_android)
+- **[Trail Sense](https://h5.2113.net/apps/trail-sense.html)**: Mark waypoints, follow a saved path and read the phone’s sensors on a hike. Trail Sense works offline and several tools depend on the hardware in your phone.  
+  Android 7.0+ · location for navigation · no known trackers found · MIT · [source](https://github.com/kylecorry31/Trail-Sense)
 - **[Wikipedia](https://h5.2113.net/apps/wikipedia.html)**: The Wikimedia Foundation’s own Wikipedia app: search and read articles, save them for reading offline, and edit. This copy is F-Droid’s build, without Google’s services.  
   Android 7.0+ · account optional · no known trackers found · Apache-2.0 · [source](https://github.com/wikimedia/apps-android-wikipedia)
 
@@ -783,6 +793,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 5.0+ · internet for Wiktionary definitions · no known trackers found · GPL-3.0-or-later · [source](https://github.com/billthefarmer/crossword)
 - **[Gauguin](https://h5.2113.net/games/gauguin.html)**: A Sudoku-like puzzle where every group of cells must reach its target by adding, subtracting, multiplying or dividing. Endless grids from 3×3 to 11×11, with no ads and no internet.  
   Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/meikpiep/gauguin)
+- **[Lexica](https://h5.2113.net/games/lexica.html)**: Trace words across a board of letters against a timer. Change board size, dictionary or scoring rules, or send a challenge through another app.  
+  Android 4.3+ · no known trackers found · GPL-3.0-only · [source](https://github.com/lexica/lexica)
 - **[LibreSudoku](https://h5.2113.net/games/libresudoku.html)**: Classic and Killer Sudoku in three sizes and four difficulties, generated on your phone, with notes, hints, statistics and your own puzzle collections. Free, ad-free and offline.  
   Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/kaajjo/LibreSudoku)
 - **[Minesweeper](https://h5.2113.net/games/minesweeper.html)**: This is john-athan’s open-source Minesweeper project: classic mine clearing plus timed Medium and memory-heavy Hard modes, custom boards, flag controls and local records.  
@@ -809,6 +821,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · 64-bit ARM · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/likhithpraveenk/sudoku)
 - **[SuperTux](https://h5.2113.net/games/supertux.html)**: Run, jump and stomp through snowy and forest worlds as Tux on his way to rescue Penny. A complete game made by volunteers, with no ads; this is the team’s own Android build.  
   Android 9+ · 64-bit ARM · no account · no known trackers found · GPL-3.0 · [source](https://github.com/SuperTux/supertux)
+- **[Tessel](https://h5.2113.net/games/tessel.html)**: Place coloured tiles with matching edges. Start with a familiar grid or change its geometry, colour matching and scoring in a custom game.  
+  Android 7.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/gvtulder/tessel)
 - **[Tile Match](https://h5.2113.net/games/tile-match.html)**: Tap matching tiles into a seven-slot bar and clear them in sets of three before the bar fills, entirely offline and without advertising.  
   Android 7.0+ · no account or internet · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/infrared-developer/tile-match)
 - **[Vector Pinball](https://h5.2113.net/games/vector-pinball.html)**: Pinball drawn with lines and circles, where the physics matter more than the graphics: nine tables, multiball, local high scores, and not a single permission requested.  
