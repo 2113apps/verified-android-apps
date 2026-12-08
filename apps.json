@@ -7471,11 +7471,11 @@
       "package": "git.artdeell.mjlaunch",
       "page": "https://h5.2113.net/games/mojolauncher.html",
       "category": "Minecraft Launchers",
-      "version": "justicia-20261028-[f6c5ae4]-v3_openjdk",
-      "versionCode": 542,
-      "released": "2026-10-28",
-      "size": 91182370,
-      "sha256": "cd0c5e7458ee85a2c020a7d6138ca800771ebe76cdf5e43f2232b3fcf00a2b16",
+      "version": "justicia-20261206-[a75d895]-v3_openjdk",
+      "versionCode": 599,
+      "released": "2026-12-08",
+      "size": 92025005,
+      "sha256": "ce0eddcff81766fc305b29a08f402b0c8eccf62eee9fdebd2bc5afbcae1881b5",
       "signers": [
         "2937fb5a2216a788ba44f769eb5fee01c902f92dbf68069d44f9ca0ace087091"
       ],
@@ -7485,7 +7485,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/MojoLauncher/MojoLauncher/releases/tag/justicia-h1",
+      "sourceRelease": "https://github.com/MojoLauncher/MojoLauncher/releases/tag/justicia-h2",
       "sourceCode": "https://github.com/MojoLauncher/MojoLauncher",
       "license": "LGPL-3.0",
       "minSdk": 21,
