@@ -8,11 +8,11 @@
       "package": "app.accrescent.client",
       "page": "https://h5.2113.net/apps/accrescent.html",
       "category": "System Tools",
-      "version": "0.29.1",
-      "versionCode": 57,
-      "released": "2026-11-04",
-      "size": 7574636,
-      "sha256": "1c86c5af1e247eefbe6d5ee6d1114b1aa1d76f23c03ac00cc435e89c95cb947e",
+      "version": "0.30.0",
+      "versionCode": 58,
+      "released": "2026-12-08",
+      "size": 7689056,
+      "sha256": "e7754c962c223b3126f06304c41d942742e68093fc86e47a96ad8a6cc7f5f507",
       "signers": [
         "067a40c4193aad51ac87f9ddfdebb15e24a1850babfa4821c28c5c25c3fdc071"
       ],
@@ -21,7 +21,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/accrescent/accrescent/releases/tag/0.29.1",
+      "sourceRelease": "https://github.com/accrescent/accrescent/releases/tag/0.30.0",
       "sourceCode": "https://github.com/accrescent/accrescent",
       "license": "Apache-2.0",
       "minSdk": 29,
@@ -1763,6 +1763,37 @@
       "olderVersions": []
     },
     {
+      "name": "Flowit",
+      "package": "com.bytehamster.flowitgame",
+      "page": "https://h5.2113.net/games/flowit.html",
+      "category": "Puzzle & Arcade",
+      "version": "4.4",
+      "versionCode": 404,
+      "released": "2026-10-12",
+      "size": 3718136,
+      "sha256": "4b1375d066534ab6a08d36dd6661d556ee5812f9a363df78631471da821ef132",
+      "signers": [
+        "ec75cbcb2074ada717253d766515d768a11c2477976b294c53c5b6ea7eadb585"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/Flowit-Game/Flowit",
+      "license": "GPL-3.0-only",
+      "minSdk": 14,
+      "minAndroid": "Android 4.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 0,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "RustDesk",
       "package": "com.carriez.flutter_hbb",
       "page": "https://h5.2113.net/apps/rustdesk.html",
@@ -1962,6 +1993,37 @@
       "antiFeatures": [
         "NonFreeNet"
       ],
+      "olderVersions": []
+    },
+    {
+      "name": "FlashDim",
+      "package": "com.cyb3rko.flashdim",
+      "page": "https://h5.2113.net/apps/flashdim.html",
+      "category": "System Tools",
+      "version": "2.5.3",
+      "versionCode": 35,
+      "released": "2026-08-30",
+      "size": 2369629,
+      "sha256": "d83d8e5fb29b09edb45a657a0abcdd9630ad1e048f29be439958f86236569b33",
+      "signers": [
+        "09bd745e8fb3fa44588c7d092006a06dda88015a73dc62650f4e820aa1938a76"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/cyb3rko/flashdim",
+      "license": "Apache-2.0",
+      "minSdk": 33,
+      "minAndroid": "Android 13",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 3,
+      "trackers": [],
+      "antiFeatures": [],
       "olderVersions": []
     },
     {
@@ -2753,11 +2815,11 @@
       "package": "com.github.catfriend1.syncthingfork",
       "page": "https://h5.2113.net/apps/syncthing-fork.html",
       "category": "Cloud & Self-Hosted",
-      "version": "2.1.7.1",
-      "versionCode": 2010701,
-      "released": "2026-11-24",
-      "size": 61999838,
-      "sha256": "20fb0c3b81d0c583b97023289a104326504f969caab3ab4308cbe7590d052b3e",
+      "version": "2.2.0.0",
+      "versionCode": 2020000,
+      "released": "2026-12-08",
+      "size": 63417054,
+      "sha256": "d61f768a3743f4be9e8cf3be034b130ba64ed211d52f4a9bc4a157dcd3c8a69b",
       "signers": [
         "d374b8de5057013143c7d1515a015598c2df403be8160cae01a58c227e6e86aa"
       ],
@@ -2768,7 +2830,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.1.7.1",
+      "sourceRelease": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.0",
       "sourceCode": "https://github.com/researchxxl/syncthing-android",
       "license": "MPL-2.0",
       "minSdk": 23,
@@ -3868,6 +3930,37 @@
       "olderVersions": []
     },
     {
+      "name": "Material Notes",
+      "package": "com.maelchiotti.localmaterialnotes",
+      "page": "https://h5.2113.net/apps/material-notes.html",
+      "category": "Productivity",
+      "version": "2.3.0",
+      "versionCode": 392,
+      "released": "2026-11-20",
+      "size": 21838455,
+      "sha256": "c33d4f64cb9abd25a056a74a213c0f86a2108b80efb81eb6fec9fe9fe1f36021",
+      "signers": [
+        "21ac3d89d9ab7a3483d9261ab7f8fdf688d3703abac11099ce09bf26094b4337"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/maelchiotti/LocalMaterialNotes",
+      "license": "AGPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "permissions": 3,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "InnerTune",
       "package": "com.malopieds.innertune",
       "page": "https://h5.2113.net/apps/innertune.html",
@@ -4454,6 +4547,42 @@
       "olderVersions": []
     },
     {
+      "name": "Quiet Grid",
+      "package": "com.quietgrid.app",
+      "page": "https://h5.2113.net/games/quiet-grid.html",
+      "category": "Puzzle & Arcade",
+      "version": "1.16.0",
+      "versionCode": 46,
+      "released": "2026-12-07",
+      "size": 17880788,
+      "sha256": "2696a7383acf154f61631b4b8e8e062f4df536e8e0d24981a44657ff7a05d447",
+      "signers": [
+        "8344abd15a2c4bfd7680b53a4fb01192949f7c9ecbe612cdbf9d83ba0f77fe5f"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/lendl/quiet-grid",
+      "license": "GPL-3.0-only",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 4,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Quran for Android",
       "package": "com.quran.labs.androidquran",
       "page": "https://h5.2113.net/apps/quran-for-android.html",
@@ -4557,6 +4686,35 @@
         "x86_64"
       ],
       "permissions": 6,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Simple Time Tracker",
+      "package": "com.razeeman.util.simpletimetracker",
+      "page": "https://h5.2113.net/apps/simple-time-tracker.html",
+      "category": "Productivity",
+      "version": "1.62",
+      "versionCode": 157,
+      "released": "2026-12-02",
+      "size": 18443946,
+      "sha256": "89330e8372d24402ce8db45c9a225c80069f9b95e7c4859088765fd07edbf836",
+      "signers": [
+        "9f2241eaf78be6b8415f2db424ef99c9745576fe07b0e58b08c922289a3633e4"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/Razeeman/Android-SimpleTimeTracker",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 36,
+      "abis": [],
+      "permissions": 4,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -6377,6 +6535,42 @@
         "NonFreeDep",
         "NonFreeNet"
       ],
+      "olderVersions": []
+    },
+    {
+      "name": "Tuner",
+      "package": "de.moekadu.tuner",
+      "page": "https://h5.2113.net/apps/tuner.html",
+      "category": "Media",
+      "version": "9.2.0",
+      "versionCode": 50,
+      "released": "2026-10-15",
+      "size": 3205921,
+      "sha256": "3ba7da9486fb8ea5860057d430877e7e0b12fd46ed4927dcfd3d96d8ea5265c5",
+      "signers": [
+        "d1ac7f2ff89e6dc1a1049d6eea22eda05a0d91dc4c973cd6b5d7c698d95a9b02"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://codeberg.org/thetwom/Tuner",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 2,
+      "trackers": [],
+      "antiFeatures": [],
       "olderVersions": []
     },
     {
@@ -9917,11 +10111,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.10-20261206.1838",
-      "versionCode": 2677105,
-      "released": "2026-12-06",
-      "size": 94784875,
-      "sha256": "5499a8fa62d5a9292e7ecc56973f952e21a73e2a3f91e5c5edc5965dae7fee54",
+      "version": "6.6.11-20261207.2233",
+      "versionCode": 2677205,
+      "released": "2026-12-07",
+      "size": 94787615,
+      "sha256": "d1725ff894c85284867e984cb1a905434c46297c7bc4fb429f78a613149e2208",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -9932,7 +10126,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.10",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.11",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
@@ -10223,6 +10417,39 @@
       "antiFeatures": [
         "TetheredNet"
       ],
+      "olderVersions": []
+    },
+    {
+      "name": "FairScan",
+      "package": "org.fairscan.app",
+      "page": "https://h5.2113.net/apps/fairscan.html",
+      "category": "Productivity",
+      "version": "2.5.0",
+      "versionCode": 102,
+      "released": "2026-11-30",
+      "size": 46910069,
+      "sha256": "94895119614d3b6fdc078226f0101dee7535b33909106a67934b0b615cd6101a",
+      "signers": [
+        "446122fc28b644d30b73894134342d2f206b61d96998bd9aff5e881f8e9d96ba"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/pynicolas/FairScan",
+      "license": "GPL-3.0-only",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "permissions": 4,
+      "trackers": [],
+      "antiFeatures": [],
       "olderVersions": []
     },
     {
@@ -12350,9 +12577,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-07",
-      "size": 30029439,
-      "sha256": "e91c91b0ef3e4ff69fafaf4a2139505977f3c5de37d49e5c7da311aa8d1804be",
+      "released": "2026-12-08",
+      "size": 30004211,
+      "sha256": "27d4e52b6baca362ff550306858a548fbd7d20eb59f0a78cda24173d1e48e514",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],

@@ -2,7 +2,7 @@
 
 Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https://h5.2113.net/). Every file is the release the developer published, or F-Droid’s build of it, unchanged. Before it goes up, its signing key is checked; wherever a hash is published, in the signed repository index, on the project’s GitHub release or on the developer’s website, the file must match it; and its code is scanned for trackers. Each entry links to the app’s page, which lists the file’s SHA-256, the signer’s fingerprint, the permissions and the CPU types. [How the checks work](https://h5.2113.net/how-we-check.html).
 
-374 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
+381 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
 
 ## Contents
 
@@ -12,10 +12,10 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Root & Mods](#root--mods) (13)
 - [Customization](#customization) (14)
 - [Network & Privacy](#network--privacy) (52)
-- [Media](#media) (55)
-- [System Tools](#system-tools) (70)
+- [Media](#media) (56)
+- [System Tools](#system-tools) (71)
 - [Cloud & Self-Hosted](#cloud--self-hosted) (7)
-- [Productivity](#productivity) (56)
+- [Productivity](#productivity) (59)
 - [Reading & Maps](#reading--maps) (16)
 - [Games: Strategy Games](#games-strategy-games) (15)
 - [Games: Sandbox Games](#games-sandbox-games) (3)
@@ -23,7 +23,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Games: Simulation Games](#games-simulation-games) (4)
 - [Games: Racing Games](#games-racing-games) (2)
 - [Games: Educational Games](#games-educational-games) (1)
-- [Games: Puzzle & Arcade](#games-puzzle--arcade) (30)
+- [Games: Puzzle & Arcade](#games-puzzle--arcade) (32)
 - [Games: Game Tools](#games-game-tools) (1)
 - [Games: PC Emulators](#games-pc-emulators) (3)
 - [Games: Minecraft Launchers](#games-minecraft-launchers) (4)
@@ -348,6 +348,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · no Google account · tracker code found: ACRA · GPL-3.0-only · [source](https://github.com/polymorphicshade/Tubular)
 - **[Tuner](https://h5.2113.net/apps/tuner-kr0oked.html)**: Use the phone's microphone to identify a played note, see its measured frequency and distance in cents, and adjust concert pitch from 410 to 480 Hz.  
   Android 7.0+ · microphone · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kr0oked/Tuner)
+- **[Tuner](https://h5.2113.net/apps/tuner.html)**: Tune with the microphone, watch the pitch trace, and choose the note system that fits your instrument.  
+  Android 7.0+ · microphone · no known trackers found · GPL-3.0-or-later · [source](https://codeberg.org/thetwom/Tuner)
 - **[Tux Paint](https://h5.2113.net/apps/tux-paint.html)**: The children’s drawing program used in schools around the world, with nearly a thousand stamps, colouring-book pages, sound effects and dozens of Magic tools. No ads, no purchases, no internet.  
   Android 5.0+ · 64-bit ARM · no known trackers found · GPL-2.0-or-later · [source](https://github.com/tux4kids/Tuxpaint-Android)
 - **[VIVI Music](https://h5.2113.net/apps/vivi.html)**: A YouTube Music client that puts its effort into looks: colors that follow the album art, animated backdrops, karaoke-style lyrics, plus downloads and Android Auto.  
@@ -415,6 +417,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 5.0+ · internet · install unknown apps access · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Tobi823/ffupdater)
 - **[Files](https://h5.2113.net/apps/files-shortcut.html)**: Put Android’s built-in file browser in your launcher. This 0.2 MB shortcut opens DocumentsUI in browsing mode; it is not another file manager and never reads your files itself.  
   Android 8.0+ · a working system DocumentsUI app · no known trackers found · Apache-2.0 · [source](https://github.com/surf5726/documentsui-shortcut)
+- **[FlashDim](https://h5.2113.net/apps/flashdim.html)**: Use the camera flash at a lower level for nearby objects, or set a temporary flashing pattern.  
+  Android 13+ · supported camera flash for dimming · no known trackers found · Apache-2.0 · [source](https://github.com/cyb3rko/flashdim)
 - **[Flicky](https://h5.2113.net/apps/flicky.html)**: An app store for open-source apps that you can use with a TV remote. It browses F-Droid, IzzyOnDroid and other repositories, and installs and updates apps on Android TV and Google TV.  
   No root · Android 6.0+ · made for TV · no known trackers found · GPL-3.0-only · [source](https://github.com/mlm-games/flicky)
 - **[Florid](https://h5.2113.net/apps/florid.html)**: A redesigned client for browsing, installing and updating apps from F-Droid and other repositories you add. It sends a daily usage ping, which you can switch off.  
@@ -545,6 +549,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 6.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Etar-Group/Etar-Calendar)
 - **[FairEmail](https://h5.2113.net/apps/fairemail.html)**: A full email app for any IMAP or POP3 account, including Gmail and Outlook, that asks before loading images or opening links and supports PGP and S/MIME. This is the developer’s GitHub build.  
   Android 6.0+ · works without Google services · no known trackers found · GPL-3.0-or-later · [source](https://github.com/M66B/FairEmail)
+- **[FairScan](https://h5.2113.net/apps/fairscan.html)**: Capture a receipt or a multipage document, check the page order, and save or share a PDF from your phone.  
+  Android 8.0+ · ARM64 · camera for new scans · no known trackers found · GPL-3.0-only · [source](https://github.com/pynicolas/FairScan)
 - **[Fcitx5 for Android](https://h5.2113.net/apps/fcitx5.html)**: The Fcitx 5 input method framework from Linux desktops, as an Android keyboard: Chinese Pinyin, Shuangpin and Wubi built in, Japanese, Korean, Vietnamese, Rime and others as plugins.  
   No root · Android 6.0+ · 64-bit ARM · no known trackers found · LGPL-2.1-only · [source](https://github.com/fcitx5-android/fcitx5-android)
 - **[FlorisBoard](https://h5.2113.net/apps/florisboard.html)**: A customisable on-screen keyboard that never goes online: a theme editor, clipboard history, emoji and extensions for layouts and themes, in an open-source app.  
@@ -581,6 +587,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 9+ · no account · no known trackers found · GPL-3.0-only · [source](https://github.com/iSoron/uhabits)
 - **[Markor](https://h5.2113.net/apps/markor.html)**: Write notes, lists and documents as plain files in a folder of your own: Markdown with a live preview, todo.txt task lists, quick notes and formats from CSV to YAML, with no account.  
   No root · Android 5.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/gsantner/markor)
+- **[Material Notes](https://h5.2113.net/apps/material-notes.html)**: Keep a local notebook with tags, search and a recycle bin, and choose an export you can use on another device.  
+  Android 7.0+ · ARM64 · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/maelchiotti/LocalMaterialNotes)
 - **[Messages](https://h5.2113.net/apps/messages-anindra.html)**: Replace the system texting app with an offline SMS and MMS client that supports two SIMs, scheduled and delayed sending, voice messages, local encrypted backups and biometric message locks.  
   Android 10+ · SMS phone · default SMS role · no known trackers found · GPL-3.0-only · [source](https://github.com/an1ndra/Messages)
 - **[Molly](https://h5.2113.net/apps/molly.html)**: A hardened version of Signal that uses Signal’s servers, so you chat with your Signal contacts as usual, and adds a passphrase that encrypts the app’s data and a memory wipe when it locks.  
@@ -607,6 +615,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/hobby-projects-lab/simple-calculator)
 - **[Simple Keyboard](https://h5.2113.net/apps/simple-keyboard.html)**: Raimondas Rimkus’s deliberately small keyboard gives you keys, layouts and a few optional gestures—not prediction, emoji, GIFs or a network connection.  
   No root · Android 7.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/rkkr/simple-keyboard)
+- **[Simple Time Tracker](https://h5.2113.net/apps/simple-time-tracker.html)**: Set up an activity such as reading or client work, tap it when you begin, and get a record you can correct later.  
+  Android 7.0+ · optional notifications · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Razeeman/Android-SimpleTimeTracker)
 - **[SimpleX Chat](https://h5.2113.net/apps/simplex-chat.html)**: A messenger without accounts: you connect to people through one-time links or QR codes, messages are end-to-end encrypted and relayed through servers you can swap for your own.  
   No root · Android 8.0+ · 64-bit ARM phone · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/simplex-chat/simplex-chat)
 - **[Standard Notes](https://h5.2113.net/apps/standard-notes.html)**: Write notes offline, enable encryption with an account or passcode lock, and optionally synchronise across devices through Standard Notes or a compatible server you run yourself.  
@@ -791,6 +801,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · offline · no known trackers found · MIT · [source](https://github.com/choganhq/chogan)
 - **[Crossword](https://h5.2113.net/games/crossword.html)**: Find words from known letter positions, required letters and blanks, or rearrange a set of letters with the separate on-device anagram mode.  
   Android 5.0+ · internet for Wiktionary definitions · no known trackers found · GPL-3.0-or-later · [source](https://github.com/billthefarmer/crossword)
+- **[Flowit](https://h5.2113.net/games/flowit.html)**: Work out which cells should spread color first, then solve short boards with different kinds of directional blocks.  
+  Android 4.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Flowit-Game/Flowit)
 - **[Gauguin](https://h5.2113.net/games/gauguin.html)**: A Sudoku-like puzzle where every group of cells must reach its target by adding, subtracting, multiplying or dividing. Endless grids from 3×3 to 11×11, with no ads and no internet.  
   Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/meikpiep/gauguin)
 - **[Lexica](https://h5.2113.net/games/lexica.html)**: Trace words across a board of letters against a timer. Change board size, dictionary or scoring rules, or send a challenge through another app.  
@@ -813,6 +825,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/all3f0r1/oubliettes)
 - **[PySolFC](https://h5.2113.net/games/pysolfc.html)**: Choose from a very large offline collection of solitaire variants—not only Klondike and FreeCell, but Mahjongg, Shisen-Sho, memory and puzzle families—with hints and undo.  
   Android 5.0+ · ARM phone or tablet · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/shlomif/PySolFC)
+- **[Quiet Grid](https://h5.2113.net/games/quiet-grid.html)**: Pick a logic, word, memory or sliding-block puzzle from one offline Android collection.  
+  Android 8.0+ · optional daily reminders · no known trackers found · GPL-3.0-only · [source](https://github.com/lendl/quiet-grid)
 - **[Simon Tatham's Puzzles](https://h5.2113.net/games/simon-tatham-puzzles.html)**: Forty small logic puzzles, from Sudoku-style Solo to Loopy, Bridges and Mines, each generating a new grid whenever you want one. Free, offline and without ads.  
   Android 5.0+ · no known trackers found · MIT · [source](https://github.com/chrisboyle/sgtpuzzles)
 - **[Sopa de Letras](https://h5.2113.net/games/sopa-de-letras.html)**: Use a European Portuguese interface to find words from Portuguese or English dictionaries across a 300-level campaign, daily board, timed mode and mystery puzzles.  
