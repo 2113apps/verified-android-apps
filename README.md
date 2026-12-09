@@ -232,7 +232,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Tailscale](https://h5.2113.net/apps/tailscale.html)**: Connect your phone, computers and servers into one private network, a tailnet, built on WireGuard. Once you sign in, your devices can reach each other wherever they are.  
   No root · an account or Headscale · Android 8.0+ · no known trackers found · BSD-3-Clause · [source](https://github.com/tailscale/tailscale-android)
 - **[Tor Browser](https://h5.2113.net/apps/tor-browser.html)**: Browse privately through the Tor network: Tor Browser hides your location from the sites you visit, clears everything when you close it, and connects through bridges where Tor is blocked.  
-  No root · Android 5.0+ · 64-bit ARM phone · tracker code found: Mozilla Telemetry, Sentry · MPL-2.0 · [source](https://gitlab.torproject.org/tpo/applications/tor-browser.git)
+  No root · Android 5.0+ · 64-bit ARM phone · tracker code found: Mozilla Telemetry · MPL-2.0 · [source](https://gitlab.torproject.org/tpo/applications/tor-browser.git)
 - **[Ungoogled Chromium](https://h5.2113.net/apps/ungoogled-chromium.html)**: Google’s Chromium browser with the parts that talk to Google taken out: no Google sync, no Safe Browsing lookups, no usage statistics, while the browser stays as close to Chromium as possible.  
   No root · Android 10+ · 64-bit ARM phone · no known trackers found · GPL-3.0 · [source](https://github.com/ungoogled-software/ungoogled-chromium-android)
 - **[v2rayNG](https://h5.2113.net/apps/v2rayng.html)**: An open-source proxy client built on Xray-core. Add your own server or subscription and it routes the phone’s traffic, or chosen apps, through it as a VPN.  

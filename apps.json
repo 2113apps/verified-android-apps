@@ -78,11 +78,11 @@
       "package": "app.flicky",
       "page": "https://h5.2113.net/apps/flicky.html",
       "category": "System Tools",
-      "version": "4.6.1",
-      "versionCode": 1021,
-      "released": "2026-10-22",
-      "size": 4479817,
-      "sha256": "adb4c192814bdd26970ee542c00a74f90083b2147a5c8a60333b8945ae08c940",
+      "version": "4.6.6",
+      "versionCode": 1071,
+      "released": "2026-12-09",
+      "size": 4523359,
+      "sha256": "ae545ae96fce07a2656754243a848eb10276a21ed5ae0bca1e20c2568a522b98",
       "signers": [
         "4aed2f691df64a7b0fea25a6b8c80183c6dc520e049dac0178defa1d6472228f"
       ],
@@ -942,11 +942,11 @@
       "package": "com.akylas.documentscanner",
       "page": "https://h5.2113.net/apps/oss-document-scanner.html",
       "category": "Productivity",
-      "version": "2.00.2.168",
-      "versionCode": 168,
-      "released": "2026-12-05",
-      "size": 13308636,
-      "sha256": "ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
+      "version": "2.00.3.169",
+      "versionCode": 169,
+      "released": "2026-12-09",
+      "size": 13321270,
+      "sha256": "9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
       "signers": [
         "0d10aa10e03a7e769722be4388be63bd157a7b7bf196fb3cebab8737f96ca871"
       ],
@@ -1632,11 +1632,11 @@
       "package": "com.brave.browser",
       "page": "https://h5.2113.net/apps/brave.html",
       "category": "Network & Privacy",
-      "version": "1.100.62",
-      "versionCode": 430006204,
-      "released": "2026-12-02",
-      "size": 213183224,
-      "sha256": "d216f0cb7c61e74199a8d8934ff0f54ca1f6cff500d4b6a163ef59f99a914bf2",
+      "version": "1.101.63",
+      "versionCode": 430106304,
+      "released": "2026-12-08",
+      "size": 215094011,
+      "sha256": "6732b97211367987c5722584e45f6b96283754a4ce2055b0276abc914ccc333c",
       "signers": [
         "9c2db70513515fdbfbbc585b3edf3d7123d4dc67c94ffd306361c1d79bbf18ac"
       ],
@@ -1647,16 +1647,16 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/brave/brave-browser/releases/tag/v1.100.62",
+      "sourceRelease": "https://github.com/brave/brave-browser/releases/tag/v1.101.63",
       "sourceCode": "https://github.com/brave/brave-browser",
       "license": "MPL-2.0",
       "minSdk": 29,
       "minAndroid": "Android 10",
-      "targetSdk": 36,
+      "targetSdk": 37,
       "abis": [
         "arm64-v8a"
       ],
-      "permissions": 52,
+      "permissions": 53,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -2261,11 +2261,11 @@
       "package": "com.dessalines.thumbkey",
       "page": "https://h5.2113.net/apps/thumb-key.html",
       "category": "Productivity",
-      "version": "6.0.0",
-      "versionCode": 193,
-      "released": "2026-12-04",
-      "size": 9841800,
-      "sha256": "65a364b32b53fa9d7d0efc822714fe3d28af8f4ddf7c68f51268926972a184ca",
+      "version": "6.1.0",
+      "versionCode": 194,
+      "released": "2026-12-09",
+      "size": 9858686,
+      "sha256": "243804084433a9c9d3999e8c5a6c8a39e9cbeafa5c4f5fc19cad2f2a5f659ebc",
       "signers": [
         "ea7195cfce638ae6b1a8002ddc0d4863366095ea5b8d95c1cd5e25db0fe2e7c3"
       ],
@@ -10111,11 +10111,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.11-20261207.2233",
-      "versionCode": 2677205,
-      "released": "2026-12-07",
-      "size": 94787615,
-      "sha256": "d1725ff894c85284867e984cb1a905434c46297c7bc4fb429f78a613149e2208",
+      "version": "6.6.12-20261209.1911",
+      "versionCode": 2677366,
+      "released": "2026-12-09",
+      "size": 94790439,
+      "sha256": "75a6d3993e01a3364787719323c95a37a9dcdca00126c1d461c6b68f5f819a43",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -10126,7 +10126,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.11",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.12",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
@@ -12437,11 +12437,11 @@
       "package": "org.torproject.torbrowser",
       "page": "https://h5.2113.net/apps/tor-browser.html",
       "category": "Network & Privacy",
-      "version": "15.0.26 (140.17.0esr)",
-      "versionCode": 2016191530,
-      "released": "2026-10-22",
-      "size": 111118059,
-      "sha256": "76cab5bed1def6289eacc6a6acad62156d5aae74669e69af5eb63ae76692b306",
+      "version": "16.0.4 (153.9.0esr)",
+      "versionCode": 2016200690,
+      "released": "2026-12-09",
+      "size": 115526063,
+      "sha256": "3d451868886e53a6443605b2cee6f782c61c84343b023f9ef0eb9220a1adc00a",
       "signers": [
         "20061f045e737c67375c17794cfedb436a03cec6bacb7cb9f96642205ca2cec8"
       ],
@@ -12454,16 +12454,15 @@
       "source": "repo",
       "sourceCode": "https://gitlab.torproject.org/tpo/applications/tor-browser.git",
       "license": "MPL-2.0",
-      "minSdk": 21,
-      "minAndroid": "Android 5.0",
-      "targetSdk": 35,
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 36,
       "abis": [
         "arm64-v8a"
       ],
-      "permissions": 31,
+      "permissions": 32,
       "trackers": [
-        "Mozilla Telemetry",
-        "Sentry"
+        "Mozilla Telemetry"
       ],
       "antiFeatures": [
         "NonFreeComp"
@@ -12577,9 +12576,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-08",
-      "size": 30004211,
-      "sha256": "27d4e52b6baca362ff550306858a548fbd7d20eb59f0a78cda24173d1e48e514",
+      "released": "2026-12-09",
+      "size": 30006595,
+      "sha256": "93da584ca4314df30a3b7d8a40ade32fa5ab3d56f6d1693d62da3604209618c3",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
@@ -13136,11 +13135,11 @@
       "package": "tw.nekomimi.nekogram",
       "page": "https://h5.2113.net/apps/nekogram.html",
       "category": "Productivity",
-      "version": "13.4.4",
-      "versionCode": 74070,
-      "released": "2026-12-07",
-      "size": 100925330,
-      "sha256": "3bd2ce4c99836af9bbddf7d7e5ac006b4a4c11eb7fd8f653f9c4f8be68e43ed3",
+      "version": "13.4.6",
+      "versionCode": 74210,
+      "released": "2026-12-09",
+      "size": 102297567,
+      "sha256": "57c3fec689705e139a8633eed28178604e75cf616fc261e1262e586a77a9a3a1",
       "signers": [
         "5ce932b970199fbda2aae7bf21e1ad9e70b0809a7b1ac94c0699f5d5ada83313"
       ],
@@ -13150,7 +13149,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/Nekogram/Nekogram/releases/tag/v13.4.4",
+      "sourceRelease": "https://github.com/Nekogram/Nekogram/releases/tag/v13.4.6",
       "sourceCode": "https://github.com/Nekogram/Nekogram",
       "license": "GPL-2.0",
       "minSdk": 23,
