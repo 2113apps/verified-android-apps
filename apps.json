@@ -6505,11 +6505,11 @@
       "package": "de.mm20.launcher2.release",
       "page": "https://h5.2113.net/apps/kvaesitso.html",
       "category": "Customization",
-      "version": "1.42.0",
-      "versionCode": 2026120600,
-      "released": "2026-12-06",
-      "size": 14135283,
-      "sha256": "8f4503f066e287d19df57b5cf73bc5d92dedd0a4379ea6fe7b6c467beffcd957",
+      "version": "1.42.1",
+      "versionCode": 2026120900,
+      "released": "2026-12-11",
+      "size": 14143267,
+      "sha256": "87aef2ec553e4dd0bfe20965930139cf5a003ab21285039ef339239affa93087",
       "signers": [
         "bf65bbd617997397800d02e0ac2e45cee153151518545c23ef66b3cb2cfdf7bc"
       ],
@@ -9719,11 +9719,11 @@
       "package": "network.loki.messenger",
       "page": "https://h5.2113.net/apps/session.html",
       "category": "Productivity",
-      "version": "1.33.9",
-      "versionCode": 4575,
-      "released": "2026-11-18",
-      "size": 125020662,
-      "sha256": "f7a2f71aafb961d0ade53ebcc376f67384823e3b9e25ff36c460a7fbed1d9368",
+      "version": "1.33.10",
+      "versionCode": 4585,
+      "released": "2026-12-11",
+      "size": 126471106,
+      "sha256": "c467251d201587b038588a7268ea40d078338d2761d595cf6c93525825e1a946",
       "signers": [
         "f2a0ecf70686447d1d6c6cbbf58c42890500ccf41af372ae2099303980824edd"
       ],
@@ -9732,7 +9732,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/session-foundation/session-android/releases/tag/1.33.9",
+      "sourceRelease": "https://github.com/session-foundation/session-android/releases/tag/1.33.10",
       "sourceCode": "https://github.com/session-foundation/session-android",
       "license": "GPL-3.0",
       "minSdk": 26,
@@ -12576,9 +12576,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-10",
-      "size": 30005443,
-      "sha256": "4460fd0c8bb164dcdc5690c1928997dd8f964e5c47010f9ecc5198b6aa9a04b3",
+      "released": "2026-12-11",
+      "size": 29995499,
+      "sha256": "093966c102362e10bbe6c65f303e497ccf58cbe41f951934a36a78ca292d28db",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
