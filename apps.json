@@ -675,11 +675,11 @@
       "package": "chat.simplex.app",
       "page": "https://h5.2113.net/apps/simplex-chat.html",
       "category": "Productivity",
-      "version": "7.1.7",
-      "versionCode": 403,
-      "released": "2026-12-07",
-      "size": 93361833,
-      "sha256": "98630f27fd8736901b9c9a0c798e87ce6d27bdc00699c25f0f9731089fef761d",
+      "version": "7.1.8",
+      "versionCode": 405,
+      "released": "2026-12-12",
+      "size": 93357737,
+      "sha256": "5c14baf27bc66835e6d4fb54708adf9b33fdfce52af20fe48da1a5a4ae47c034",
       "signers": [
         "3c52c4fd3cad1c07c9b00a7080e358fab9fefcb8af5aec147765f16d0f21ad85"
       ],
@@ -3687,11 +3687,11 @@
       "package": "com.kunzisoft.keepass.libre",
       "page": "https://h5.2113.net/apps/keepassdx.html",
       "category": "Network & Privacy",
-      "version": "4.6.0",
-      "versionCode": 46001,
-      "released": "2026-12-07",
-      "size": 16919790,
-      "sha256": "6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef",
+      "version": "4.6.1",
+      "versionCode": 46100,
+      "released": "2026-12-12",
+      "size": 16359071,
+      "sha256": "13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
       "signers": [
         "7d55b8af210381aabf960f07e17cf7857b6d2a642ca2da6bf0bdf1b200362f04"
       ],
@@ -4131,11 +4131,11 @@
       "package": "com.maxrave.simpmusic",
       "page": "https://h5.2113.net/apps/simpmusic.html",
       "category": "Media",
-      "version": "2.7.0",
-      "versionCode": 64,
-      "released": "2026-11-27",
-      "size": 29122061,
-      "sha256": "93f03af0a75603d19029c0cbfadf194834024d55e29da5bc8bcc4bf7d76d4128",
+      "version": "2.8.0",
+      "versionCode": 65,
+      "released": "2026-12-12",
+      "size": 29707789,
+      "sha256": "ae97636794e27b44c222449be4a2849cf0f618bfd1e63c257d98aa8cc1b19374",
       "signers": [
         "76c53bd813ae8f1ce2778f7814b515785719bf9a82c6bee03b8b2dfd706055a1"
       ],
@@ -4339,11 +4339,11 @@
       "package": "com.movtery.zalithlauncher.v2",
       "page": "https://h5.2113.net/games/zalith-launcher-2.html",
       "category": "Minecraft Launchers",
-      "version": "2.9.2",
-      "versionCode": 200052,
-      "released": "2026-12-06",
-      "size": 367232483,
-      "sha256": "65a4453a3a75110e27476807f8cf3710ec304afaf49e94aff1d967020ff0a6a9",
+      "version": "2.9.3",
+      "versionCode": 200053,
+      "released": "2026-12-12",
+      "size": 367192487,
+      "sha256": "f11724c0d23c81c24c358e8802d178e321b8ee961335058583134296dc01268b",
       "signers": [
         "851381b5eb6f169a2da6e323ff674accc835c6fc47b15bbfd7920578e97b0689"
       ],
@@ -4352,7 +4352,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9.2",
+      "sourceRelease": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9.3",
       "sourceCode": "https://github.com/ZalithLauncher/ZalithLauncher2",
       "license": "GPL-3.0",
       "minSdk": 26,
@@ -6183,11 +6183,11 @@
       "package": "com.zaneschepke.wireguardautotunnel",
       "page": "https://h5.2113.net/apps/wg-tunnel.html",
       "category": "Network & Privacy",
-      "version": "5.12.0",
-      "versionCode": 51200,
-      "released": "2026-12-07",
-      "size": 19805686,
-      "sha256": "396fe30f25d17bb12e1de94bf1b7c372ded23731280d10ce067842500823c81f",
+      "version": "5.13.0",
+      "versionCode": 51300,
+      "released": "2026-12-12",
+      "size": 19702842,
+      "sha256": "64a02a89d199919fa1d2a07eccb8c16a931c48855080067407e94e349af7dd10",
       "signers": [
         "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80"
       ],
@@ -7367,11 +7367,11 @@
       "package": "eu.darken.sdmse",
       "page": "https://h5.2113.net/apps/sd-maid-se.html",
       "category": "System Tools",
-      "version": "2.2.3-rc0",
-      "versionCode": 20203000,
-      "released": "2026-11-19",
-      "size": 18190619,
-      "sha256": "29a98e6160cab1e0fe137e7b19210651122c6ea43791cddc66924ca12e103ac2",
+      "version": "2.3.0-rc0",
+      "versionCode": 20300000,
+      "released": "2026-12-12",
+      "size": 18359855,
+      "sha256": "547dc9a0d4c03c83a7d2e62eaa8e537338858c9e76cbf69715b3ad811ddaaf39",
       "signers": [
         "f490032be5383f55900495fa7fc207ece2e786a5c2c6cc52027b99548a9ce938"
       ],
@@ -7403,11 +7403,11 @@
       "package": "eu.faircode.email",
       "page": "https://h5.2113.net/apps/fairemail.html",
       "category": "Productivity",
-      "version": "1.2343",
-      "versionCode": 2343,
-      "released": "2026-12-01",
-      "size": 29513167,
-      "sha256": "438bdd8e0d653f485e440a298c4367779eca62be2de435ec71516e8f57161c4c",
+      "version": "1.2344",
+      "versionCode": 2344,
+      "released": "2026-12-12",
+      "size": 28425875,
+      "sha256": "eb7fea4f1476fc495255672e50f168a94290945d6d690ced5f025faf4f9d3984",
       "signers": [
         "e02067249f5a350e0ec703fe9df4dd682e0291a09f0c2e041050bbe7c064f5c9"
       ],
@@ -9207,11 +9207,11 @@
       "package": "me.weishu.kernelsu",
       "page": "https://h5.2113.net/apps/kernelsu.html",
       "category": "Root & Mods",
-      "version": "v3.3.1",
-      "versionCode": 32680,
-      "released": "2026-10-13",
-      "size": 13637206,
-      "sha256": "b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450",
+      "version": "v3.3.2",
+      "versionCode": 32767,
+      "released": "2026-12-12",
+      "size": 14877611,
+      "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790",
       "signers": [
         "c371061b19d8c7d7d6133c6a9bafe198fa944e50c1b31c9d8daa8d7f1fc2d2d6"
       ],
@@ -9230,23 +9230,23 @@
         "riscv64",
         "x86_64"
       ],
-      "permissions": 7,
+      "permissions": 6,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": [
+        {
+          "version": "v3.3.1",
+          "versionCode": 32680,
+          "released": "2026-10-13",
+          "size": 13637206,
+          "sha256": "b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450"
+        },
         {
           "version": "v3.3.0",
           "versionCode": 32601,
           "released": "2026-08-28",
           "size": 10777987,
           "sha256": "c197060ecb89702e7d54a4c95e29cf5e8d97369bbbb436979ab7fd6bcde7b077"
-        },
-        {
-          "version": "v3.2.5",
-          "versionCode": 32525,
-          "released": "2026-06-23",
-          "size": 9083665,
-          "sha256": "1417081413bf7ab1de8e440ecbcb62685037c8f28f048f0f8b79e305b31ab916"
         }
       ]
     },
@@ -10349,11 +10349,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.12-20261209.1911",
-      "versionCode": 2677366,
-      "released": "2026-12-09",
-      "size": 94790439,
-      "sha256": "75a6d3993e01a3364787719323c95a37a9dcdca00126c1d461c6b68f5f819a43",
+      "version": "6.6.13-20261212.1557",
+      "versionCode": 2677613,
+      "released": "2026-12-12",
+      "size": 94829850,
+      "sha256": "699d7243a021d6d87b6cd1d88c07156f4dcd859a833a59f1bb2281d4c1de1b86",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -10364,7 +10364,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.12",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.13",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
@@ -12815,8 +12815,8 @@
       "version": "0.2.1",
       "versionCode": 21,
       "released": "2026-12-12",
-      "size": 30033935,
-      "sha256": "c5c728ea9150324da2011b0d8388c65877d8f63527b127778fb24512fe971c4c",
+      "size": 30036675,
+      "sha256": "ddefe332df5512ba3a1037a589040e2211ef0ec1128bc7f30bd453e36f591195",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
