@@ -2,7 +2,7 @@
 
 Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https://h5.2113.net/). Every file is the release the developer published, or F-Droid’s build of it, unchanged. Before it goes up, its signing key is checked; wherever a hash is published, in the signed repository index, on the project’s GitHub release or on the developer’s website, the file must match it; and its code is scanned for trackers. Each entry links to the app’s page, which lists the file’s SHA-256, the signer’s fingerprint, the permissions and the CPU types. [How the checks work](https://h5.2113.net/how-we-check.html).
 
-381 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
+388 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
 
 ## Contents
 
@@ -12,18 +12,18 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Root & Mods](#root--mods) (13)
 - [Customization](#customization) (14)
 - [Network & Privacy](#network--privacy) (52)
-- [Media](#media) (56)
-- [System Tools](#system-tools) (71)
+- [Media](#media) (58)
+- [System Tools](#system-tools) (73)
 - [Cloud & Self-Hosted](#cloud--self-hosted) (7)
-- [Productivity](#productivity) (59)
+- [Productivity](#productivity) (60)
 - [Reading & Maps](#reading--maps) (16)
-- [Games: Strategy Games](#games-strategy-games) (15)
+- [Games: Strategy Games](#games-strategy-games) (16)
 - [Games: Sandbox Games](#games-sandbox-games) (3)
 - [Games: Adventure & RPG](#games-adventure--rpg) (14)
 - [Games: Simulation Games](#games-simulation-games) (4)
 - [Games: Racing Games](#games-racing-games) (2)
 - [Games: Educational Games](#games-educational-games) (1)
-- [Games: Puzzle & Arcade](#games-puzzle--arcade) (32)
+- [Games: Puzzle & Arcade](#games-puzzle--arcade) (33)
 - [Games: Game Tools](#games-game-tools) (1)
 - [Games: PC Emulators](#games-pc-emulators) (3)
 - [Games: Minecraft Launchers](#games-minecraft-launchers) (4)
@@ -298,6 +298,10 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · YouTube Music available where you are · no known trackers found · GPL-3.0-only · [source](https://github.com/MetrolistGroup/Metrolist)
 - **[Metronome](https://h5.2113.net/apps/metronome-kr0oked.html)**: Use tap tempo to find the speed of a piece, then set the beat and subdivision pattern for practice. The Android media controls give you a way to stop an active click.  
   Android 7.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kr0oked/Metronome)
+- **[Metronome by thetwom](https://h5.2113.net/apps/metronome-thetwom.html)**: Make a repeatable practice click with separate note lines, saved scenes and deliberate gaps in the beat.  
+  Android 7.0+ · audio output for an audible click · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/thetwom/metronome)
+- **[Microphone by bitplane](https://h5.2113.net/apps/microphone-bitplane.html)**: Hear a live microphone through an audio output selected on the same Android device.  
+  Android 6.0+ · microphone access · compatible audio route · no known trackers found · MIT · [source](https://github.com/bitplane/Microphone)
 - **[mpv-android](https://h5.2113.net/apps/mpv-android.html)**: The mpv media player on Android. It plays almost any video or audio format, draws styled subtitles with libass, and lets you tune playback in mpv’s own configuration files.  
   No root · Android 6.0+ · no known trackers found · MIT · [source](https://github.com/mpv-android/mpv-android)
 - **[mpvExtended](https://h5.2113.net/apps/mpvextended.html)**: A video player built on mpv, the powerful open-source media engine, with an easier interface than mpv-android, file browsing, network shares and picture-in-picture.  
@@ -435,6 +439,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Shizuku or root · tracker code found: Bugsnag · MIT · [source](https://github.com/zacharee/InstallWithOptions)
 - **[InstallerX Revived](https://h5.2113.net/apps/installerx-revived.html)**: A replacement for the system’s install screen that also opens split-APK bundles, installs silently when Shizuku, root or Dhizuku gives it the rights, and lets you set rules per source app.  
   No root needed · Shizuku or root for more · Android 8.0+ · no known trackers found · GPL-3.0 · [source](https://github.com/wxxsfxyzm/InstallerX-Revived)
+- **[Keep Screen On](https://h5.2113.net/apps/keep-screen-on.html)**: Keep an instruction page, score or recipe visible and restore the normal display timeout from Quick Settings.  
+  Android 7.0+ · permission to modify system settings · no known trackers found · GPL-3.0-only · [source](https://github.com/elastic-rock/KeepScreenOn)
 - **[Key Mapper](https://h5.2113.net/apps/key-mapper.html)**: Turn almost any button into a shortcut: volume and side keys, gamepads, keyboards and headset buttons can trigger more than 100 actions, even with the screen off in Expert Mode.  
   No root · accessibility service · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/keymapperorg/KeyMapper)
 - **[Klick’r](https://h5.2113.net/apps/klickr-auto-clicker.html)**: An open-source auto clicker that repeats taps and gestures, or reacts to the screen: when an image, a colour, a number or some text appears, it acts.  
@@ -479,6 +485,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 7.0+ · no other work profile · no known trackers found · GPL-3.0-only · [source](https://gitea.angry.im/PeterCxy/Shelter)
 - **[Shizuku](https://h5.2113.net/apps/shizuku.html)**: Lets other apps use Android’s system APIs with the same rights as ADB. You start it with wireless debugging on Android 11+, from a computer with ADB, or with root.  
   Android 7+ · wireless debugging, a PC with ADB, or root · no known trackers found · Apache-2.0 · [source](https://github.com/RikkaApps/Shizuku)
+- **[Simple File Manager](https://h5.2113.net/apps/simple-file-manager-jaival.html)**: A small browser for files in shared storage, with local sorting and an Android chooser for opening the selected file.  
+  Android 8.0+ · storage access · no known trackers found · GPL-3.0-or-later · [source](https://github.com/jaival-11/Simple-File-Manager)
 - **[Termux](https://h5.2113.net/apps/termux.html)**: A terminal emulator and Linux environment for Android. Install packages with pkg or apt, then run shells, scripting languages, SSH, Git and much more, without root.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/termux/termux-app)
 - **[Termux:API](https://h5.2113.net/apps/termux-api.html)**: The add-on that connects the Termux command line to Android itself. With it, your scripts can show notifications, read sensors and location, send SMS, take photos and much more.  
@@ -621,6 +629,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · 64-bit ARM phone · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/simplex-chat/simplex-chat)
 - **[Standard Notes](https://h5.2113.net/apps/standard-notes.html)**: Write notes offline, enable encryption with an account or passcode lock, and optionally synchronise across devices through Standard Notes or a compatible server you run yourself.  
   Android 9.0+ · account or self-hosted server for sync · no known trackers found · AGPL-3.0-only · [source](https://github.com/standardnotes/app)
+- **[Tally](https://h5.2113.net/apps/tally-expenses.html)**: A manual local ledger for spending, account balances and loans, with separate CSV exports and JSON backups.  
+  Android 7.0+ · Android System WebView 87+ · no known trackers found · MIT · [source](https://github.com/IamAndelib/Tally-android)
 - **[Tasks.org](https://h5.2113.net/apps/tasks-org.html)**: A to-do list app with nested subtasks, repeating tasks, start dates and reminders by time or place. It works offline, or syncs with your own CalDAV server and other services.  
   No root · Android 8.0+ · no account needed · tracker code found: OpenTelemetry (OpenCensus, OpenTracing) · GPL-3.0-only · [source](https://github.com/tasks/tasks)
 - **[Telegram](https://h5.2113.net/apps/telegram.html)**: The Telegram messenger as Telegram publishes it on its website: the same chats, channels, groups and calls as the Google Play app, installed as a separate app that checks for its own updates.  
@@ -695,6 +705,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Heroes II files or demo · Android 5.1+ · no known trackers found · GPL-2.0 · [source](https://github.com/ihhub/fheroes2)
 - **[Freebloks](https://h5.2113.net/games/freebloks.html)**: Fit your pieces onto the board so each one touches your others only at the corners, and squeeze your opponents out. Play the computer, people on the same phone, online or over Bluetooth.  
   Android 8.0+ · no account · no known trackers found · GPL-2.0-only · [source](https://github.com/shlusiak/Freebloks-Android)
+- **[Halma](https://h5.2113.net/games/halma.html)**: Race your pieces into a destination camp using neighbouring steps and chains of jumps.  
+  Android 4.4+ · OpenGL ES 2.0 · tracker code found: Sentry · Apache-2.0 · [source](https://github.com/Crazy-Marvin/Halma)
 - **[Lichess](https://h5.2113.net/games/lichess.html)**: The official app of Lichess, the free and open-source chess site: play people online, play the computer offline, solve puzzles and analyse your games.  
   Android 8.0+ · 64-bit ARM · account optional · no known trackers found · GPL-3.0-or-later · [source](https://github.com/lichess-org/mobile)
 - **[Ludo](https://h5.2113.net/games/ludo.html)**: Play Ludo entirely offline with two to four colors: pass one phone among up to four people, fill empty seats with bots, or mix both in the same match.  
@@ -805,6 +817,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 4.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Flowit-Game/Flowit)
 - **[Gauguin](https://h5.2113.net/games/gauguin.html)**: A Sudoku-like puzzle where every group of cells must reach its target by adding, subtracting, multiplying or dividing. Endless grids from 3×3 to 11×11, with no ads and no internet.  
   Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/meikpiep/gauguin)
+- **[Gurgle](https://h5.2113.net/games/gurgle.html)**: Guess words with colour clues and copy a sequence code if you want someone else to face the same puzzle list.  
+  Android 5.1+ · Internet for online dictionary lookups · no known trackers found · GPL-3.0-only · [source](https://github.com/billthefarmer/gurgle)
 - **[Lexica](https://h5.2113.net/games/lexica.html)**: Trace words across a board of letters against a timer. Change board size, dictionary or scoring rules, or send a challenge through another app.  
   Android 4.3+ · no known trackers found · GPL-3.0-only · [source](https://github.com/lexica/lexica)
 - **[LibreSudoku](https://h5.2113.net/games/libresudoku.html)**: Classic and Killer Sudoku in three sizes and four difficulties, generated on your phone, with notes, hints, statistics and your own puzzle collections. Free, ad-free and offline.  
