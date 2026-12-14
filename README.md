@@ -372,7 +372,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Activity Launcher](https://h5.2113.net/apps/activity-launcher.html)**: Open the screens apps don’t show you: hidden settings pages and other activities, launched directly or pinned to your home screen as shortcuts.  
   No root · Android 4.1+ · no known trackers found · ISC · [source](https://github.com/butzist/ActivityLauncher)
 - **[Activity Manager](https://h5.2113.net/apps/activity-manager.html)**: Inspect every activity an installed app declares, launch exported screens, build custom intents and use root or Shizuku when a non-exported screen really is required.  
-  Android 6.0+ · root or Shizuku 7.0+ for restricted screens · no known trackers found · Apache-2.0 · [source](https://github.com/sdex/ActivityManager)
+  Android 6.0+ · Shizuku needs Android 7.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/sdex/ActivityManager)
 - **[Alpha Remote](https://h5.2113.net/apps/alpha-remote.html)**: Turn an Android phone into a Bluetooth remote for compatible Sony Alpha cameras, with controls in the app and notification area plus interval, bulb and focus-bracketing sequences.  
   Android 12+ · Bluetooth · compatible Sony camera · no known trackers found · GPL-3.0-only · [source](https://github.com/Staacks/alpharemote)
 - **[Amaze File Manager](https://h5.2113.net/apps/amaze-file-manager.html)**: An open-source Material Design file manager with tabs, a root explorer, AES file encryption, an app manager that backs up APKs, network shares and a built-in FTP server.  
@@ -872,8 +872,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 
 ## Games: Game Tools
 
-- **[FPS Meter](https://h5.2113.net/games/fps-meter.html)**: Overlay frame pace, temperatures, memory and battery data on a game, and use Shizuku when you need SurfaceFlinger compositor timing instead of display-vsync pace.  
-  Android 8.0+ · overlay access · Shizuku for real game FPS · no known trackers found · MIT · [source](https://github.com/rdevz-ph/FPS-Meter-Android)
+- **[FPS Meter](https://h5.2113.net/games/fps-meter.html)**: Watch frame pace, temperatures, memory and battery data while playing. The overlay can also use Android’s compositor to estimate how often the game presents a frame.  
+  Android 8.0+ · overlay access · Shizuku or root for game FPS · no known trackers found · MIT · [source](https://github.com/rdevz-ph/FPS-Meter-Android)
 
 ## Games: PC Emulators
 
