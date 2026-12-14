@@ -38,7 +38,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Fossify Apps: Simple Mobile Tools Alternatives](https://h5.2113.net/topics/fossify-apps/): The Fossify apps that carry on Simple Mobile Tools, from gallery, dialer and SMS to keyboard and launcher. None requests internet access; all eleven share one key.
 - [Android Games With No Ads: 15 Open-Source Picks](https://h5.2113.net/topics/games-without-ads/): We checked 15 open-source Android games for known ad libraries, tracker SDKs and Google Play billing code. See which games connect to online services.
 - [LSPosed Modules List: 9 Open-Source Picks](https://h5.2113.net/topics/lsposed-modules/): Nine open-source LSPosed and Xposed modules, from old-app installs and hidden mock locations to icon packs and app freezing. Every APK checked.
-- [Minecraft Java Launchers for Android](https://h5.2113.net/topics/minecraft-java-launchers/): Four open-source launchers that run Minecraft Java Edition on Android, Amethyst, Zalith Launcher 2, FCL and MojoLauncher, compared on versions, mods and devices.
+- [Minecraft Java Launchers for Android](https://h5.2113.net/topics/minecraft-java-launchers/): Compare Amethyst, Zalith Launcher 2, Fold Craft Launcher and MojoLauncher by Android version, bundled Java, mod loaders and the files you still need.
 - [NewPipe Alternatives: Open-Source YouTube Apps](https://h5.2113.net/topics/newpipe-alternatives/): NewPipe, PipePipe, LibreTube, FreeTube Android, SkyTube, NouTube and Tubular compared on features, YouTube access, upkeep and devices. Every APK checked.
 - [Open-Source Roguelikes for Android](https://h5.2113.net/topics/open-source-roguelikes/): Shattered Pixel Dungeon, Dungeon Crawl Stone Soup and Brogue CE compared on controls, depth, online features and who makes each Android version. All free, no ads.
 - [Open-Source Strategy Games for Android](https://h5.2113.net/topics/open-source-strategy-games/): Mindustry, Unciv and The Battle for Wesnoth compared on pace, online play, data downloads, controllers and Android support. Every APK signature-checked.
@@ -60,7 +60,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Move Google Authenticator Codes to Aegis](https://h5.2113.net/guides/google-authenticator-to-aegis.html): Export your two-factor accounts from Google Authenticator as QR codes and scan them into Aegis: the steps, what can’t move, and how to back up Aegis afterwards.
 - [Move Google Password Manager Passwords to KeePassDX](https://h5.2113.net/guides/google-password-manager-to-keepassdx.html): Export Google Password Manager passwords, turn the CSV into an encrypted KeePass file with KeePassXC, and use it in KeePassDX on Android, plus why passkeys stay behind.
 - [How to Root Android: Unlock the Bootloader and Magisk](https://h5.2113.net/guides/how-to-root-android.html): Rooting Android step by step: what unlocking the bootloader wipes and breaks, fastboot and Samsung steps, patching boot or init\_boot with Magisk, and undoing it.
-- [How to Start Shizuku: Wireless Debugging, PC or Root](https://h5.2113.net/guides/how-to-start-shizuku.html): Three ways to start Shizuku (root, wireless debugging on Android 11+, or a computer), what to redo after a reboot, and fixes for when it won't start or keeps stopping.
+- [How to Start Shizuku: Wireless Debugging, PC or Root](https://h5.2113.net/guides/how-to-start-shizuku.html): Start Shizuku over Wi-Fi or USB, check whether it is running, and fix pairing, old start.sh commands and restarts after a reboot.
 - [How to Unlock the Bootloader on Android, by Brand](https://h5.2113.net/guides/how-to-unlock-bootloader.html): Unlocking an Android bootloader the official way, brand by brand: OEM unlocking, fastboot, Xiaomi’s HyperOS application, Motorola and Sony codes, and what you lose.
 - [How to Install APKs on Android TV and TV Boxes](https://h5.2113.net/guides/install-apk-android-tv.html): Allow unknown apps, get the file onto the TV by browser, USB or adb, and fix the two classic problems: 32-bit TV boxes and apps missing from the home screen.
 - [How to Install an APK on Android, Step by Step](https://h5.2113.net/guides/install-apk-android.html): Install an APK on Android: allow the app that opens it, tap Install, and fix the usual errors. Covers Play Protect, Samsung Auto Blocker, adb and older Android.
@@ -93,7 +93,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Root + LSPosed · no known trackers found · MIT · [source](https://github.com/auag0/HideMockLocation)
 - **[KernelSU](https://h5.2113.net/apps/kernelsu.html)**: The manager app for KernelSU, a root solution built into the Android kernel. It grants root per app and manages modules.  
   A KernelSU kernel · unlocked bootloader · no known trackers found · GPL-3.0-only · [source](https://github.com/tiann/KernelSU)
-- **[KernelSU Next](https://h5.2113.net/apps/kernelsu-next.html)**: The manager app for KernelSU Next, a kernel-based root solution forked from KernelSU. It patches your boot image, grants root per app and manages modules.  
+- **[KernelSU Next](https://h5.2113.net/apps/kernelsu-next.html)**: This APK installs the KernelSU Next manager. Root access depends on a compatible kernel and driver. Check the phone and the file separately before changing either.  
   Unlocked bootloader · supported kernel · Android 8+ · no known trackers found · GPL-3.0 · [source](https://github.com/KernelSU-Next/KernelSU-Next)
 - **[KnoxPatch](https://h5.2113.net/apps/knoxpatch.html)**: Gets Samsung apps and features working again on a rooted Galaxy phone by hooking the checks that fail after rooting.  
   Samsung Galaxy · root + LSPosed · no known trackers found · GPL-3.0-or-later · [source](https://github.com/salvogiangri/KnoxPatch)
@@ -120,7 +120,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Root + LSPosed · no known trackers found · GPL-3.0-only · [source](https://github.com/RichardLuo0/global-icon-pack-android)
 - **[Iconify](https://h5.2113.net/apps/iconify.html)**: Restyles Quick Settings, notifications, the volume panel and system icons on Pixel and AOSP ROMs, with previews.  
   Root · Pixel/AOSP ROM · Android 12+ · no known trackers found · GPL-3.0 · [source](https://github.com/Mahmud0808/Iconify)
-- **[KISS Launcher](https://h5.2113.net/apps/kiss-launcher.html)**: A home screen built around one search box: type the first letters of an app, a contact or a setting and tap the result. What you open most rises to the top.  
+- **[KISS Launcher](https://h5.2113.net/apps/kiss-launcher.html)**: Type part of an app name to launch it. To find an action inside the app, long-press its icon in KISS and pin the shortcut you want to search for.  
   No root · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Neamar/KISS)
 - **[Kvaesitso](https://h5.2113.net/apps/kvaesitso.html)**: A home screen app that puts search first: type instead of scrolling an app drawer, with a calculator, unit converter and quick actions built in, plus clock, calendar, weather and music widgets.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/MM2-0/Kvaesitso)
@@ -187,8 +187,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Desktop server on the PC · no root · no known trackers found · MIT · [source](https://github.com/darusc/Mousedroid)
 - **[Mullvad VPN: privacy is a universal right](https://h5.2113.net/apps/mullvad-vpn.html)**: The app for Mullvad’s paid VPN service: WireGuard connections, an account that is just a random number, and options against tracking and censorship. The app is open source; the service is €5 a month.  
   Android 9+ · Mullvad account (€5/month) · no known trackers found · GPL-3.0-or-later · [source](https://github.com/mullvad/mullvadvpn-app)
-- **[NekoBox](https://h5.2113.net/apps/nekobox.html)**: A proxy client built on sing-box, for Shadowsocks, VMess, VLESS, Trojan and other protocols.  
-  Your own proxy server · ARM64 · no known trackers found · GPL-3.0-only · [source](https://github.com/MatsuriDayo/NekoBoxForAndroid)
+- **[NekoBox](https://h5.2113.net/apps/nekobox.html)**: A sing-box client for Android. You supply the proxy profile. This download matches the ARM64 release from MatsuriDayo distributed through IzzyOnDroid.  
+  Android 5+ · ARM64 Android · a proxy profile · no known trackers found · GPL-3.0-only · [source](https://github.com/MatsuriDayo/NekoBoxForAndroid)
 - **[NetGuard](https://h5.2113.net/apps/netguard.html)**: Decide which apps may go online, separately for Wi-Fi and mobile data, without rooting your phone. Blocked traffic is dropped by a local VPN on the device.  
   No root · Android 6.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/M66B/NetGuard)
 - **[Open SSTP Client](https://h5.2113.net/apps/open-sstp-client.html)**: An open-source client for SSTP, the VPN protocol that travels over TLS on port 443. It was built for SoftEther VPN servers and the VPN Azure service.  
@@ -486,7 +486,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Shelter](https://h5.2113.net/apps/shelter.html)**: Creates a work profile on your phone and manages it: install apps inside to keep them apart from your main apps, freeze them when you’re not using them, or run two copies of one app.  
   No root · Android 7.0+ · no other work profile · no known trackers found · GPL-3.0-only · [source](https://gitea.angry.im/PeterCxy/Shelter)
 - **[Shizuku](https://h5.2113.net/apps/shizuku.html)**: Lets other apps use Android’s system APIs with the same rights as ADB. You start it with wireless debugging on Android 11+, from a computer with ADB, or with root.  
-  Android 7+ · wireless debugging, a PC with ADB, or root · no known trackers found · Apache-2.0 · [source](https://github.com/RikkaApps/Shizuku)
+  Android 7+ · PC with ADB, wireless on 11+, or root · no known trackers found · Apache-2.0 · [source](https://github.com/RikkaApps/Shizuku)
 - **[Simple File Manager](https://h5.2113.net/apps/simple-file-manager-jaival.html)**: A small browser for files in shared storage, with local sorting and an Android chooser for opening the selected file.  
   Android 8.0+ · storage access · no known trackers found · GPL-3.0-or-later · [source](https://github.com/jaival-11/Simple-File-Manager)
 - **[Termux](https://h5.2113.net/apps/termux.html)**: A terminal emulator and Linux environment for Android. Install packages with pkg or apt, then run shells, scripting languages, SSH, Git and much more, without root.  
@@ -890,9 +890,9 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 5+ · Microsoft account with Minecraft Java · no known trackers found · LGPL-3.0 · [source](https://github.com/AngelAuraMC/Amethyst-Android)
 - **[Fold Craft Launcher](https://h5.2113.net/games/fold-craft-launcher.html)**: A Minecraft Java Edition launcher for Android that combines HMCL’s version and mod management with the Amethyst engine.  
   Android 8.0+ · Minecraft: Java Edition, sold by Mojang · no known trackers found · GPL-3.0 · [source](https://github.com/FCL-Team/FoldCraftLauncher)
-- **[MojoLauncher](https://h5.2113.net/games/mojolauncher.html)**: A Minecraft Java Edition launcher from one of PojavLauncher’s developers: install vanilla or modded versions, pick a graphics renderer for your phone, and play with touch controls or a gamepad.  
+- **[MojoLauncher](https://h5.2113.net/games/mojolauncher.html)**: A PojavLauncher fork with touch controls and SDL3 gamepad support. The initial download includes Java 8. Newer games can trigger a second runtime download.  
   No root · Android 5.0+ · Minecraft: Java Edition · no known trackers found · LGPL-3.0 · [source](https://github.com/MojoLauncher/MojoLauncher)
-- **[Zalith Launcher 2](https://h5.2113.net/games/zalith-launcher-2.html)**: A newly designed Minecraft Java Edition launcher for Android. It uses the PojavLauncher engine under a modern Material Design 3 interface.  
+- **[Zalith Launcher 2](https://h5.2113.net/games/zalith-launcher-2.html)**: Zalith Launcher 2 keeps worlds separate by game version by default. Look in the version you played before assuming a save has disappeared.  
   Android 8+ · Minecraft: Java Edition · no known trackers found · GPL-3.0 · [source](https://github.com/ZalithLauncher/ZalithLauncher2)
 
 ## Games: Console Emulators
