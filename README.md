@@ -387,7 +387,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · Shizuku optional · no known trackers found · MIT · [source](https://github.com/aload0/AppLock)
 - **[App Manager](https://h5.2113.net/apps/app-manager.html)**: A power-user tool for everything about installed apps: scan them for trackers, install split APKs, back them up, revoke permissions, freeze apps or block their components.  
   No root for basics · root or ADB for more · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/MuntashirAkon/AppManager)
-- **[aShell](https://h5.2113.net/apps/ashell.html)**: The original local ADB shell for Shizuku: type the commands you’d run with adb shell straight on the phone, with examples, bookmarks and history to help.  
+- **[aShell](https://h5.2113.net/apps/ashell.html)**: A local shell for phones with Shizuku. Save frequently used commands as bookmarks, search their output and keep a copy of the results when needed.  
   Shizuku · Android 7.0+ · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/sunilpaulmathew/ashell)
 - **[aShell You](https://h5.2113.net/apps/ashell-you.html)**: A Material You ADB toolkit: run shell commands on the phone through Shizuku or root, or manage another Android device over USB OTG or wireless debugging.  
   Shizuku or root · Android 9+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/DP-Hridayan/aShellYou)
