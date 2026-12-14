@@ -359,11 +359,11 @@
       "package": "app.pwhs.universalinstaller",
       "page": "https://h5.2113.net/apps/universal-installer.html",
       "category": "System Tools",
-      "version": "2.2.2",
-      "versionCode": 54,
-      "released": "2026-12-13",
-      "size": 13991748,
-      "sha256": "effd9a89a7816134d2143a87ce53b394bbd1d9b2abdfb1c3024725adb17f6736",
+      "version": "2.2.4",
+      "versionCode": 56,
+      "released": "2026-12-14",
+      "size": 14242648,
+      "sha256": "610aefe56309c1c9387ad858d1c41672941f0734636bfffb860e6385b5446633",
       "signers": [
         "40e1d86c6228809e07857a62edcf72952fea664e715317920150b937ef75f5de"
       ],
@@ -1143,11 +1143,11 @@
       "package": "com.android.gpstest.osmdroid",
       "page": "https://h5.2113.net/apps/gpstest.html",
       "category": "Reading & Maps",
-      "version": "3.10.6",
-      "versionCode": 24100,
-      "released": "2026-08-31",
-      "size": 3457918,
-      "sha256": "897b91fe6a1ea0c3a7f6e2b041d5ace0d582941f67cf454fb7778f031d89ce41",
+      "version": "3.11.0",
+      "versionCode": 24101,
+      "released": "2026-12-14",
+      "size": 3646934,
+      "sha256": "d4f950b27db73839b72ca8d791bf872880d537459d009c09b15b0c7335ae32fb",
       "signers": [
         "67e04383a96a83476426adcbdd95c4c75d78028a5c4ada75c00334b1c7a5d706"
       ],
@@ -2354,7 +2354,9 @@
       ],
       "permissions": 15,
       "trackers": [],
-      "antiFeatures": [],
+      "antiFeatures": [
+        "NoSourceSince"
+      ],
       "olderVersions": []
     },
     {
@@ -7883,16 +7885,17 @@
       "package": "in.sunilpaulmathew.ashell",
       "page": "https://h5.2113.net/apps/ashell.html",
       "category": "System Tools",
-      "version": "v0.32",
-      "versionCode": 32,
-      "released": "2026-11-20",
-      "size": 2399334,
-      "sha256": "f3369f827792a6c065d1b64407fd2f7cfe8e0884f50b4597516710d6642b80e2",
+      "version": "v0.33",
+      "versionCode": 33,
+      "released": "2026-12-14",
+      "size": 2513984,
+      "sha256": "08639545c8c321daccacaff17106a76cfeb52dfadc39cb73f36e2b2160d2104a",
       "signers": [
         "b427a24788ce5c44243284a64ff629c5bb72ac309356a1f1ee7d2413339fe424"
       ],
       "signedBy": "developer",
       "signatureSchemes": [
+        "v1",
         "v2"
       ],
       "source": "izzy",

@@ -233,7 +233,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · an account or Headscale · Android 8.0+ · no known trackers found · BSD-3-Clause · [source](https://github.com/tailscale/tailscale-android)
 - **[Tor Browser](https://h5.2113.net/apps/tor-browser.html)**: Browse privately through the Tor network: Tor Browser hides your location from the sites you visit, clears everything when you close it, and connects through bridges where Tor is blocked.  
   No root · Android 8.0+ · 64-bit ARM phone · tracker code found: Mozilla Telemetry · MPL-2.0 · [source](https://gitlab.torproject.org/tpo/applications/tor-browser.git)
-- **[Ungoogled Chromium](https://h5.2113.net/apps/ungoogled-chromium.html)**: Google’s Chromium browser with the parts that talk to Google taken out: no Google sync, no Safe Browsing lookups, no usage statistics, while the browser stays as close to Chromium as possible.  
+- **[Ungoogled Chromium](https://h5.2113.net/apps/ungoogled-chromium.html)**: For 64-bit ARM phones running Android 10 or later. Check the signing key before updating, and bear in mind that the browser omits Google Safe Browsing checks.  
   No root · Android 10+ · 64-bit ARM phone · no known trackers found · GPL-3.0 · [source](https://github.com/ungoogled-software/ungoogled-chromium-android)
 - **[v2rayNG](https://h5.2113.net/apps/v2rayng.html)**: An open-source proxy client built on Xray-core. Add your own server or subscription and it routes the phone’s traffic, or chosen apps, through it as a VPN.  
   Android 7.0+ · 64-bit ARM · your own server · no known trackers found · GPL-3.0 · [source](https://github.com/2dust/v2rayNG)
@@ -248,10 +248,10 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 
 ## Media
 
-- **[AntennaPod](https://h5.2113.net/apps/antennapod.html)**: A podcast manager and player with no ads and no account: subscribe to any podcast by its feed, download or stream episodes, and control exactly when downloads happen.  
+- **[AntennaPod](https://h5.2113.net/apps/antennapod.html)**: A podcast player that works without an account. Add an RSS feed or import subscriptions, then choose which shows to download for offline listening.  
   No root · Android 6.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/AntennaPod/AntennaPod)
-- **[AppVolMgr](https://h5.2113.net/apps/volume-manager.html)**: Gives each app its own volume, from its own screen or a replacement volume popup.  
-  Shizuku · Android 13+ · no known trackers found · GPL-2.0-only · [source](https://github.com/yume-chan/VolumeManager)
+- **[AppVolMgr](https://h5.2113.net/apps/volume-manager.html)**: Volume Manager, listed as AppVolMgr in IzzyOnDroid, gives active apps separate sliders. Check that Shizuku is running before setting up the volume buttons.  
+  Android 13+ · Shizuku · no known trackers found · GPL-2.0-only · [source](https://github.com/yume-chan/VolumeManager)
 - **[ArchiveTune](https://h5.2113.net/apps/archivetune.html)**: A YouTube Music player built on Metrolist’s framework, with quick switching between accounts, local files alongside streaming, podcasts, and detailed audio and lyrics options.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0 · [source](https://github.com/rukamori/ArchiveTune)
 - **[Audio Recorder](https://h5.2113.net/apps/audio-recorder.html)**: Dmytro Ponomarenko’s open-source recorder: voice notes, lectures or meetings in M4A, WAV or 3GP with a live waveform, and on Android 10 and later what other apps are playing. Fully offline.  
@@ -272,7 +272,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Gallery)
 - **[Fossify Music Player](https://h5.2113.net/apps/fossify-music-player.html)**: A player for the music files on your phone that carries on from Simple Music Player: browse by album, artist, genre or folder, with playlists, an equalizer and a sleep timer.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Music-Player)
-- **[FreeTube Android](https://h5.2113.net/apps/freetube.html)**: The Android version of FreeTube: watch YouTube without an account, keep subscriptions, playlists and history on your phone, and organise channels into profiles.  
+- **[FreeTube Android](https://h5.2113.net/apps/freetube.html)**: FreeTube Android keeps subscriptions on your phone. Its default player still contacts YouTube directly, and the video proxy has a separate setting.  
   No root · Android 10+ · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/MarmadileManteater/FreeTubeAndroid)
 - **[Gramophone](https://h5.2113.net/apps/gramophone.html)**: A Material Design player for music stored on your phone: synced lyrics down to the word, ReplayGain, playlists kept as ordinary files, and no internet access at all.  
   No root · Android 5.0+ · music files on your phone · no known trackers found · GPL-3.0-only · [source](https://github.com/FoedusProgramme/Gramophone)
@@ -328,8 +328,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 5.0+ · network for stickers and UI font · no known trackers found · MIT · [source](https://github.com/burhanrashid52/PhotoEditor)
 - **[PhotonCamera](https://h5.2113.net/apps/photoncamera.html)**: An experimental camera that captures raw frames and stacks them for HDR, with manual controls.  
   ARM64 · beta · no known trackers found · GPL-3.0-or-later · [source](https://github.com/eszdman/PhotonCamera)
-- **[PipePipe](https://h5.2113.net/apps/pipepipe.html)**: A fork of NewPipe with more of everything: SponsorBlock and Return YouTube Dislike, filters that hide Shorts and paid videos, gestures, a sleep timer and BiliBili support.  
-  No root · 64-bit phone · tracker code found: ACRA · GPL-3.0-only · [source](https://github.com/InfinityLoop1308/PipePipe)
+- **[PipePipe](https://h5.2113.net/apps/pipepipe.html)**: A NewPipe fork with channel and keyword filters, playlist downloads and SponsorBlock. This file is the ARM64 variant from the developer’s release.  
+  Android 7.0+ · 64-bit ARM Android · tracker code found: ACRA · GPL-3.0-only · [source](https://github.com/InfinityLoop1308/PipePipe)
 - **[Retro Music](https://h5.2113.net/apps/retro-music.html)**: A player for the music files on your phone, with a choice of 17 now-playing screens, crossfade, a sleep timer, a tag editor and synced lyrics from your own files, all unlocked.  
   No root · Android 7.0+ · your own music files · no known trackers found · GPL-3.0-only · [source](https://github.com/RetroMusicPlayer/RetroMusicPlayer)
 - **[RootlessJamesDSP](https://h5.2113.net/apps/rootlessjamesdsp.html)**: A system-wide sound processor for phones without root: it captures what other apps play, runs it through the JamesDSP engine for EQ, bass, reverb or your own impulse responses, and plays it back.  
@@ -356,8 +356,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · microphone · no known trackers found · GPL-3.0-or-later · [source](https://codeberg.org/thetwom/Tuner)
 - **[Tux Paint](https://h5.2113.net/apps/tux-paint.html)**: The children’s drawing program used in schools around the world, with nearly a thousand stamps, colouring-book pages, sound effects and dozens of Magic tools. No ads, no purchases, no internet.  
   Android 5.0+ · 64-bit ARM · no known trackers found · GPL-2.0-or-later · [source](https://github.com/tux4kids/Tuxpaint-Android)
-- **[VIVI Music](https://h5.2113.net/apps/vivi.html)**: A YouTube Music client that puts its effort into looks: colors that follow the album art, animated backdrops, karaoke-style lyrics, plus downloads and Android Auto.  
-  No root · no known trackers found · GPL-3.0-only · [source](https://github.com/vivizzz007/vivi-music)
+- **[VIVI Music](https://h5.2113.net/apps/vivi.html)**: VIVI Music pairs album artwork and timed lyrics with background playback. An optional setting changes where the audio comes from while YouTube can still supply song details.  
+  Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/vivizzz007/vivi-music)
 - **[VLC](https://h5.2113.net/apps/vlc.html)**: The open-source player that plays almost anything: video and audio files in nearly every format, network streams, DVD images and the shared folders on your network.  
   No root · 64-bit phone · Android 4.2+ · no known trackers found · GPL-3.0-only · [source](https://code.videolan.org/videolan/vlc-android)
 - **[Voice Audiobook Player](https://h5.2113.net/apps/voice-audiobook-player.html)**: Play audiobook files already on your phone, resume each book where you stopped, and use bookmarks, speed controls and a sleep timer without creating an account.  
@@ -369,8 +369,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 
 - **[Accrescent](https://h5.2113.net/apps/accrescent.html)**: A small app store that checks every app it installs against a signing key recorded in advance, needs no account and updates its apps in the background. Still in alpha, with about forty apps.  
   No root · Android 10+ · no account · no known trackers found · Apache-2.0 · [source](https://github.com/accrescent/accrescent)
-- **[Activity Launcher](https://h5.2113.net/apps/activity-launcher.html)**: Open the screens apps don’t show you: hidden settings pages and other activities, launched directly or pinned to your home screen as shortcuts.  
-  No root · Android 4.1+ · no known trackers found · ISC · [source](https://github.com/butzist/ActivityLauncher)
+- **[Activity Launcher](https://h5.2113.net/apps/activity-launcher.html)**: Browse the activities an installed app declares, try a screen and pin a shortcut to it. Android still checks whether that app lets you open the screen.  
+  Android 4.1+ · no root for ordinary shortcuts · no known trackers found · ISC · [source](https://github.com/butzist/ActivityLauncher)
 - **[Activity Manager](https://h5.2113.net/apps/activity-manager.html)**: Inspect every activity an installed app declares, launch exported screens, build custom intents and use root or Shizuku when a non-exported screen really is required.  
   Android 6.0+ · Shizuku needs Android 7.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/sdex/ActivityManager)
 - **[Alpha Remote](https://h5.2113.net/apps/alpha-remote.html)**: Turn an Android phone into a Bluetooth remote for compatible Sony Alpha cameras, with controls in the app and notification area plus interval, bulb and focus-bracketing sequences.  
