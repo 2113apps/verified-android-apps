@@ -232,7 +232,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Tailscale](https://h5.2113.net/apps/tailscale.html)**: Connect your phone, computers and servers into one private network, a tailnet, built on WireGuard. Once you sign in, your devices can reach each other wherever they are.  
   No root · an account or Headscale · Android 8.0+ · no known trackers found · BSD-3-Clause · [source](https://github.com/tailscale/tailscale-android)
 - **[Tor Browser](https://h5.2113.net/apps/tor-browser.html)**: Browse privately through the Tor network: Tor Browser hides your location from the sites you visit, clears everything when you close it, and connects through bridges where Tor is blocked.  
-  No root · Android 5.0+ · 64-bit ARM phone · tracker code found: Mozilla Telemetry · MPL-2.0 · [source](https://gitlab.torproject.org/tpo/applications/tor-browser.git)
+  No root · Android 8.0+ · 64-bit ARM phone · tracker code found: Mozilla Telemetry · MPL-2.0 · [source](https://gitlab.torproject.org/tpo/applications/tor-browser.git)
 - **[Ungoogled Chromium](https://h5.2113.net/apps/ungoogled-chromium.html)**: Google’s Chromium browser with the parts that talk to Google taken out: no Google sync, no Safe Browsing lookups, no usage statistics, while the browser stays as close to Chromium as possible.  
   No root · Android 10+ · 64-bit ARM phone · no known trackers found · GPL-3.0 · [source](https://github.com/ungoogled-software/ungoogled-chromium-android)
 - **[v2rayNG](https://h5.2113.net/apps/v2rayng.html)**: An open-source proxy client built on Xray-core. Add your own server or subscription and it routes the phone’s traffic, or chosen apps, through it as a VPN.  
@@ -323,7 +323,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[OuterTune](https://h5.2113.net/apps/outertune.html)**: A Material 3 music player that combines YouTube Music with your own music files. The version here is the last one with YouTube Music, which its maintainers no longer develop.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/OuterTune/OuterTune)
 - **[PeerTube](https://h5.2113.net/apps/peertube.html)**: Browse and watch videos across the PeerTube federation, follow channels on your chosen instance, save videos offline and manage uploads from the official Framasoft app.  
-  Android 7.0+ · internet · account optional · tracker code found: Sentry · GPL-3.0-or-later · [source](https://framagit.org/framasoft/peertube/mobile-application)
+  Android 8.0+ · internet · account optional · tracker code found: Sentry · GPL-3.0-or-later · [source](https://framagit.org/framasoft/peertube/mobile-application)
 - **[Photo Editor](https://h5.2113.net/apps/photo-editor.html)**: Open or take a photo, draw over it, place text, emoji and stickers, apply color effects, undo changes and save the result in the sample app for the PhotoEditor library.  
   Android 5.0+ · network for stickers and UI font · no known trackers found · MIT · [source](https://github.com/burhanrashid52/PhotoEditor)
 - **[PhotonCamera](https://h5.2113.net/apps/photoncamera.html)**: An experimental camera that captures raw frames and stacks them for HDR, with manual controls.  
@@ -396,7 +396,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[AVNC](https://h5.2113.net/apps/avnc.html)**: Control a computer from your phone: AVNC connects to any VNC server, on your network or through an SSH tunnel, with touch gestures, a bar of extra keys and clipboard sync.  
   No root · Android 5.0+ · a VNC server · no known trackers found · GPL-3.0-or-later · [source](https://github.com/gujjwal00/avnc)
 - **[Barcode Scanner](https://h5.2113.net/apps/barcode-scanner.html)**: Scan QR and common one-dimensional barcodes with the camera or an image, create your own codes, and keep an on-device history without an account.  
-  Android 6.0+ · camera for live scanning · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/Atharok/BarcodeScanner)
+  Android 7.0+ · camera for live scanning · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/Atharok/BarcodeScanner)
 - **[Binary Eye](https://h5.2113.net/apps/binary-eye.html)**: A barcode scanner without ads: point the camera at a QR code, barcode or Data Matrix, see exactly what it contains, then open, copy or act on it, or create codes of your own.  
   No root · Android 5.0+ · a camera · no known trackers found · MIT · [source](https://github.com/markusfisch/BinaryEye)
 - **[Bluetooth Remote by Atharok](https://h5.2113.net/apps/bluetooth-remote-atharok.html)**: Pair your phone as a Bluetooth input device and choose a D-pad, pointer or keyboard for the screen in front of you.  
@@ -560,7 +560,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Element X](https://h5.2113.net/apps/element-x.html)**: The new app from Element for Matrix, the open network for encrypted chat. It replaces Element Classic, which Element is retiring at the end of 2026.  
   Android 7.0+ · 64-bit ARM · a Matrix account · tracker code found: Sentry · AGPL-3.0-or-later · [source](https://github.com/element-hq/element-x-android)
 - **[Etar](https://h5.2113.net/apps/etar.html)**: A calendar app that shows whatever calendars your phone already has, Google, CalDAV or offline ones kept only on the phone, in month, week, day and agenda views, without ever going online itself.  
-  No root · Android 6.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Etar-Group/Etar-Calendar)
+  No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Etar-Group/Etar-Calendar)
 - **[FairEmail](https://h5.2113.net/apps/fairemail.html)**: A full email app for any IMAP or POP3 account, including Gmail and Outlook, that asks before loading images or opening links and supports PGP and S/MIME. This is the developer’s GitHub build.  
   Android 6.0+ · works without Google services · no known trackers found · GPL-3.0-or-later · [source](https://github.com/M66B/FairEmail)
 - **[FairScan](https://h5.2113.net/apps/fairscan.html)**: Capture a receipt or a multipage document, check the page order, and save or share a PDF from your phone.  
@@ -594,7 +594,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Joplin](https://h5.2113.net/apps/joplin.html)**: Notes and to-do lists in notebooks, written in Markdown or a rich-text editor, synced between phone and computer through a service you choose, with end-to-end encryption if you turn it on.  
   No root · Android 7.0+ · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/laurent22/joplin)
 - **[K-9 Mail](https://h5.2113.net/apps/k-9-mail.html)**: Use several existing email accounts from one open-source client, with a unified inbox, background sync, search and optional OpenPGP encryption.  
-  Android 6.0+ · an existing email account · no known trackers found · Apache-2.0 · [source](https://github.com/thunderbird/thunderbird-android)
+  Android 7.0+ · an existing email account · no known trackers found · Apache-2.0 · [source](https://github.com/thunderbird/thunderbird-android)
 - **[LibreOffice](https://h5.2113.net/apps/libreoffice.html)**: The Document Foundation’s Android app for reading office documents: Word, Excel and PowerPoint files, OpenDocument and more, rendered by LibreOffice itself, with an optional experimental editing mode.  
   No root · Android 5.0+ · 64-bit ARM · no known trackers found · MPL-2.0 · [source](https://git.libreoffice.org/core)
 - **[Logseq](https://h5.2113.net/apps/logseq.html)**: An outliner that keeps every note as a plain Markdown file in a folder on your phone, with links between pages, tasks and flashcards. This is the file-based app, now called Logseq OG.  
@@ -836,7 +836,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[LibreSudoku](https://h5.2113.net/games/libresudoku.html)**: Classic and Killer Sudoku in three sizes and four difficulties, generated on your phone, with notes, hints, statistics and your own puzzle collections. Free, ad-free and offline.  
   Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/kaajjo/LibreSudoku)
 - **[Minesweeper](https://h5.2113.net/games/minesweeper.html)**: This is john-athan’s open-source Minesweeper project: classic mine clearing plus timed Medium and memory-heavy Hard modes, custom boards, flag controls and local records.  
-  Android 5.0+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/john-athan/minesweeper)
+  Android 16+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/john-athan/minesweeper)
 - **[Minesweeper](https://h5.2113.net/games/minesweeper-joel-dankert.html)**: Play classic or custom minefields with adjustable controls, saved games and score history, or ask the generator for a board its built-in solver can finish without guessing.  
   Android 6.0+ · offline · no known trackers found · Apache-2.0 · [source](https://github.com/JoelDankert/Minesweeper-for-Android)
 - **[Open Patience](https://h5.2113.net/games/open-patience.html)**: Klondike and FreeCell solitaire without ads or tracking: undo and redo, a one-tap finish once a game can be completed, and a list of your fastest wins, in an app that asks for no permissions.  
@@ -850,7 +850,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Oubliettes](https://h5.2113.net/games/oubliettes.html)**: Deduce a connected dungeon from its wall counts. Oubliettes combines fixed campaign puzzles, daily grids, on-demand puzzles and hints that explain a deduction.  
   Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/all3f0r1/oubliettes)
 - **[PySolFC](https://h5.2113.net/games/pysolfc.html)**: Choose from a very large offline collection of solitaire variants—not only Klondike and FreeCell, but Mahjongg, Shisen-Sho, memory and puzzle families—with hints and undo.  
-  Android 5.0+ · ARM phone or tablet · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/shlomif/PySolFC)
+  Android 7.0+ · 64-bit ARM phone or tablet · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/shlomif/PySolFC)
 - **[Quiet Grid](https://h5.2113.net/games/quiet-grid.html)**: Pick a logic, word, memory or sliding-block puzzle from one offline Android collection.  
   Android 8.0+ · optional daily reminders · no known trackers found · GPL-3.0-only · [source](https://github.com/lendl/quiet-grid)
 - **[Simon Tatham's Puzzles](https://h5.2113.net/games/simon-tatham-puzzles.html)**: Forty small logic puzzles, from Sudoku-style Solo to Loopy, Bridges and Mines, each generating a new grid whenever you want one. Free, offline and without ads.  
@@ -902,7 +902,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Flycast](https://h5.2113.net/games/flycast.html)**: Play Dreamcast discs and Naomi and Atomiswave arcade games you own on Android, with upscaling, controller support and the online modes of some Dreamcast games. A Dreamcast BIOS is optional.  
   Your own games · Android 5.0+ · OpenGL ES 2.0 · no known trackers found · GPL-2.0 · [source](https://github.com/flyinghead/flycast)
 - **[J2ME Loader](https://h5.2113.net/games/j2me-loader.html)**: Play the Java games of 2000s Nokia and Sony Ericsson phones on Android: J2ME Loader runs .jar games with a virtual keypad, per-game settings and scaling. You bring the games.  
-  Android 4.0+ · your own .jar or .jad files · tracker code found: ACRA · Apache-2.0 · [source](https://github.com/nikita36078/J2ME-Loader)
+  Android 5.0+ · your own .jar or .jad files · tracker code found: ACRA · Apache-2.0 · [source](https://github.com/nikita36078/J2ME-Loader)
 - **[Lemuroid](https://h5.2113.net/games/lemuroid.html)**: One app for many retro consoles, built on libretro: it finds the games on your phone, saves your progress automatically and works with touch controls or a gamepad. Games are not included.  
   Your own games · Android 6.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Swordfish90/Lemuroid)
 - **[MAME4droid](https://h5.2113.net/games/mame4droid.html)**: The MAME arcade emulator on Android, kept up to date with MAME itself: thousands of arcade boards and old computers, touch or Bluetooth controls, and online play with a friend. No games included.  

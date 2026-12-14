@@ -2810,11 +2810,11 @@
       "package": "com.fsck.k9",
       "page": "https://h5.2113.net/apps/k-9-mail.html",
       "category": "Productivity",
-      "version": "26.0",
-      "versionCode": 39048,
-      "released": "2026-12-01",
-      "size": 11179103,
-      "sha256": "218868c8a60f0fa6328689779deaad7ef520b3d762ffbbd2741053f7da638927",
+      "version": "26.1",
+      "versionCode": 39049,
+      "released": "2026-12-14",
+      "size": 11187465,
+      "sha256": "34560ccb60798c071df1624eafddd0432f4178e2651d73496530f5863a30943b",
       "signers": [
         "55c8a523b97335f5bf60dfe8a9f3e1dde744516d9357e80a925b7b22e4f55524"
       ],
@@ -2825,7 +2825,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/thunderbird/thunderbird-android/releases/tag/K9MAIL_26_0",
+      "sourceRelease": "https://github.com/thunderbird/thunderbird-android/releases/tag/K9MAIL_26_1",
       "sourceCode": "https://github.com/thunderbird/thunderbird-android",
       "license": "Apache-2.0",
       "minSdk": 24,
