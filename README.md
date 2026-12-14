@@ -2,7 +2,7 @@
 
 Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https://h5.2113.net/). Every file is the release the developer published, or F-Droid’s build of it, unchanged. Before it goes up, its signing key is checked; wherever a hash is published, in the signed repository index, on the project’s GitHub release or on the developer’s website, the file must match it; and its code is scanned for trackers. Each entry links to the app’s page, which lists the file’s SHA-256, the signer’s fingerprint, the permissions and the CPU types. [How the checks work](https://h5.2113.net/how-we-check.html).
 
-388 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
+395 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
 
 ## Contents
 
@@ -13,17 +13,17 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Customization](#customization) (14)
 - [Network & Privacy](#network--privacy) (52)
 - [Media](#media) (58)
-- [System Tools](#system-tools) (73)
+- [System Tools](#system-tools) (74)
 - [Cloud & Self-Hosted](#cloud--self-hosted) (7)
-- [Productivity](#productivity) (60)
-- [Reading & Maps](#reading--maps) (16)
+- [Productivity](#productivity) (63)
+- [Reading & Maps](#reading--maps) (17)
 - [Games: Strategy Games](#games-strategy-games) (16)
 - [Games: Sandbox Games](#games-sandbox-games) (3)
 - [Games: Adventure & RPG](#games-adventure--rpg) (14)
 - [Games: Simulation Games](#games-simulation-games) (4)
 - [Games: Racing Games](#games-racing-games) (2)
 - [Games: Educational Games](#games-educational-games) (1)
-- [Games: Puzzle & Arcade](#games-puzzle--arcade) (33)
+- [Games: Puzzle & Arcade](#games-puzzle--arcade) (35)
 - [Games: Game Tools](#games-game-tools) (1)
 - [Games: PC Emulators](#games-pc-emulators) (3)
 - [Games: Minecraft Launchers](#games-minecraft-launchers) (4)
@@ -399,6 +399,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · camera for live scanning · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/Atharok/BarcodeScanner)
 - **[Binary Eye](https://h5.2113.net/apps/binary-eye.html)**: A barcode scanner without ads: point the camera at a QR code, barcode or Data Matrix, see exactly what it contains, then open, copy or act on it, or create codes of your own.  
   No root · Android 5.0+ · a camera · no known trackers found · MIT · [source](https://github.com/markusfisch/BinaryEye)
+- **[Bluetooth Remote by Atharok](https://h5.2113.net/apps/bluetooth-remote-atharok.html)**: Pair your phone as a Bluetooth input device and choose a D-pad, pointer or keyboard for the screen in front of you.  
+  Android 9+ · Bluetooth HID device support · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/Atharok/BtRemote)
 - **[Canta](https://h5.2113.net/apps/canta.html)**: Remove the apps your phone maker pre-installed, without root. Canta works through Shizuku, marks which apps are risky to remove, and can put system apps back.  
   Shizuku · Android 9+ · no known trackers found · LGPL-3.0-or-later · [source](https://github.com/samolego/Canta)
 - **[ConnectBot](https://h5.2113.net/apps/connectbot.html)**: Log in to your servers from the phone: SSH with keys or passwords, Mosh for flaky connections, port forwarding and jump hosts. This is the open-source build, which needs no Google Play services.  
@@ -547,10 +549,14 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · notification, battery and full-screen access · no known trackers found · GPL-3.0-only · [source](https://github.com/BlackyHawky/Clock)
 - **[Conversations](https://h5.2113.net/apps/conversations.html)**: A messenger for the open XMPP network, also known as Jabber: pick any server, or run your own, then chat, call and share files with end-to-end encryption switched on by default.  
   No root · Android 6.0+ · an XMPP account · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/iNPUTmice/Conversations)
+- **[Currency Converter by yukh975](https://h5.2113.net/apps/currency-converter-yukh.html)**: Keep a home currency, switch the conversion pair as needed, and check the date behind each estimate.  
+  Android 7.0+ · Internet to refresh rates · no known trackers found · MIT · [source](https://github.com/yukh975/netadm-currency-app)
 - **[Delta Chat](https://h5.2113.net/apps/delta-chat.html)**: Message through interoperable chatmail relays without a phone number, scan an invite QR code to add contacts, and run small WebXDC apps inside chats.  
   Android 5.0+ · 64-bit ARM · chatmail or e-mail account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/deltachat/deltachat-android)
 - **[Easy Notes](https://h5.2113.net/apps/easy-notes.html)**: Keep Markdown notes, pictures and home-screen widgets on the phone, with search, themes, an app lock and a separate encrypted vault—without an account or built-in sync.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kin69/EasyNotes)
+- **[Editor by Bill Farmer](https://h5.2113.net/apps/text-editor-bill-farmer.html)**: Inspect a small text file from a file manager, make a targeted edit, and save it to a known path.  
+  Android 5.0+ · 512 KiB file size limit · no known trackers found · GPL-3.0-only · [source](https://github.com/billthefarmer/editor)
 - **[Element X](https://h5.2113.net/apps/element-x.html)**: The new app from Element for Matrix, the open network for encrypted chat. It replaces Element Classic, which Element is retiring at the end of 2026.  
   Android 7.0+ · 64-bit ARM · a Matrix account · tracker code found: Sentry · AGPL-3.0-or-later · [source](https://github.com/element-hq/element-x-android)
 - **[Etar](https://h5.2113.net/apps/etar.html)**: A calendar app that shows whatever calendars your phone already has, Google, CalDAV or offline ones kept only on the phone, in month, week, day and agenda views, without ever going online itself.  
@@ -579,6 +585,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Notes)
 - **[Fossify Phone](https://h5.2113.net/apps/fossify-phone.html)**: An open-source phone app that carries on from Simple Dialer: a call log, favourites and speed dial, blocking of numbers or unknown callers, and multi-SIM support.  
   Default phone app · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Phone)
+- **[Game Counter](https://h5.2113.net/apps/game-counter-multun.html)**: Replace a scoring sheet with a shared phone display for points, lives and other values that change during a tabletop round.  
+  Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/multun/gamecounter)
 - **[HeliBoard](https://h5.2113.net/apps/heliboard.html)**: An on-screen keyboard that works fully offline: word suggestions from dictionaries you add, typing in several languages at once, themes, clipboard history, and one-handed and split modes.  
   No root · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/HeliBorg/HeliBoard)
 - **[Jitsi Meet](https://h5.2113.net/apps/jitsi-meet.html)**: Open-source video meetings: join from a link or a room name, on the public meet.jit.si service or on any Jitsi server. This build leaves out Google’s libraries and the analytics.  
@@ -684,6 +692,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · 64-bit phone · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/osmandapp/Osmand)
 - **[Quran for Android](https://h5.2113.net/apps/quran-for-android.html)**: A Madani-page Quran reader with ayah-level audio, translations, tafsir, search and tagged bookmarks. Download what you need, then keep reading and listening offline.  
   Android 7.0+ · internet for content downloads · no known trackers found · GPL-3.0-only · [source](https://github.com/quran/quran_android)
+- **[Shelf](https://h5.2113.net/apps/shelf-book-catalog.html)**: Keep a reading list, open your ebooks and download the catalogue languages you want to search away from a connection.  
+  Android 8.0+ · Internet for catalogue setup · no known trackers found · MIT · [source](https://github.com/tn3w/Shelf)
 - **[Trail Sense](https://h5.2113.net/apps/trail-sense.html)**: Mark waypoints, follow a saved path and read the phone’s sensors on a hike. Trail Sense works offline and several tools depend on the hardware in your phone.  
   Android 7.0+ · location for navigation · no known trackers found · MIT · [source](https://github.com/kylecorry31/Trail-Sense)
 - **[Wikipedia](https://h5.2113.net/apps/wikipedia.html)**: The Wikimedia Foundation’s own Wikipedia app: search and read articles, save them for reading offline, and edit. This copy is F-Droid’s build, without Google’s services.  
@@ -813,6 +823,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · offline · no known trackers found · MIT · [source](https://github.com/choganhq/chogan)
 - **[Crossword](https://h5.2113.net/games/crossword.html)**: Find words from known letter positions, required letters and blanks, or rearrange a set of letters with the separate on-device anagram mode.  
   Android 5.0+ · internet for Wiktionary definitions · no known trackers found · GPL-3.0-or-later · [source](https://github.com/billthefarmer/crossword)
+- **[Dooz](https://h5.2113.net/games/dooz-tic-tac-toe.html)**: Start with three in a row or try a larger board where a winning line has to reach across the grid.  
+  Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/yamin8000/Dooz)
 - **[Flowit](https://h5.2113.net/games/flowit.html)**: Work out which cells should spread color first, then solve short boards with different kinds of directional blocks.  
   Android 4.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Flowit-Game/Flowit)
 - **[Gauguin](https://h5.2113.net/games/gauguin.html)**: A Sudoku-like puzzle where every group of cells must reach its target by adding, subtracting, multiplying or dividing. Endless grids from 3×3 to 11×11, with no ads and no internet.  
@@ -855,6 +867,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · no account or internet · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/infrared-developer/tile-match)
 - **[Vector Pinball](https://h5.2113.net/games/vector-pinball.html)**: Pinball drawn with lines and circles, where the physics matter more than the graphics: nine tables, multiball, local high scores, and not a single permission requested.  
   Android 4.4+ · no known trackers found · GPL-3.0-only · [source](https://github.com/dozingcat/Vector-Pinball)
+- **[Water Sort](https://h5.2113.net/games/water-sort-sidhant.html)**: Keep enough space for the next pour while you consolidate each colour into its own tube.  
+  Android 7.0+ · ARM64 · no known trackers found · GPL-3.0-only · [source](https://github.com/sidhant947/water-sort)
 
 ## Games: Game Tools
 
