@@ -2950,11 +2950,11 @@
       "package": "com.github.catfriend1.syncthingfork",
       "page": "https://h5.2113.net/apps/syncthing-fork.html",
       "category": "Cloud & Self-Hosted",
-      "version": "2.2.0.0",
-      "versionCode": 2020000,
-      "released": "2026-12-08",
-      "size": 63417054,
-      "sha256": "d61f768a3743f4be9e8cf3be034b130ba64ed211d52f4a9bc4a157dcd3c8a69b",
+      "version": "2.2.0.1",
+      "versionCode": 2020001,
+      "released": "2026-12-14",
+      "size": 63474398,
+      "sha256": "9a099c4d60b1f836c748d008339b9d3ea066002d69882b897faf4dab163ec841",
       "signers": [
         "d374b8de5057013143c7d1515a015598c2df403be8160cae01a58c227e6e86aa"
       ],
@@ -2965,7 +2965,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.0",
+      "sourceRelease": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.1",
       "sourceCode": "https://github.com/researchxxl/syncthing-android",
       "license": "MPL-2.0",
       "minSdk": 23,
