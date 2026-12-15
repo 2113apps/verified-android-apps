@@ -35,7 +35,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Obtainium Alternatives for Android](https://h5.2113.net/topics/app-updaters/): Five open-source alternatives to Obtainium for installing and updating Android apps outside Google Play. Sources, silent installs and tracking flags compared.
 - [Heroes 2 & 3, Caesar III, RCT2 and More on Android](https://h5.2113.net/topics/classic-pc-games-android/): fheroes2, VCMI, Julius, OpenRCT2 and OpenTTD rebuild five classic PC strategy and building games as open source for Android. What each needs, and how to set it up.
 - [Android Customization Apps: 7 Open-Source Picks](https://h5.2113.net/topics/customization/): Seven open-source Android customization apps, from search and pie-menu launchers to a desktop taskbar, system-wide icon packs and Quick Settings styling.
-- [Fossify Apps: Simple Mobile Tools Alternatives](https://h5.2113.net/topics/fossify-apps/): The Fossify apps that carry on Simple Mobile Tools, from gallery, dialer and SMS to keyboard and launcher. None requests internet access; all eleven share one key.
+- [Fossify Apps – 11 Simple Mobile Tools Alternatives](https://h5.2113.net/topics/fossify-apps/): Compare eleven Fossify APKs by permission count, file size and version code. Check what to transfer before changing galleries, SMS apps or music players.
 - [Android Games With No Ads: 15 Open-Source Picks](https://h5.2113.net/topics/games-without-ads/): We checked 15 open-source Android games for known ad libraries, tracker SDKs and Google Play billing code. See which games connect to online services.
 - [LSPosed Modules List: 9 Open-Source Picks](https://h5.2113.net/topics/lsposed-modules/): Nine open-source LSPosed and Xposed modules, from old-app installs and hidden mock locations to icon packs and app freezing. Every APK checked.
 - [Minecraft Java Launchers for Android](https://h5.2113.net/topics/minecraft-java-launchers/): Compare Amethyst, Zalith Launcher 2, Fold Craft Launcher and MojoLauncher by Android version, bundled Java, mod loaders and the files you still need.
@@ -260,7 +260,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 7.0+ · your own Audiobookshelf server · no known trackers found · GPL-3.0-only · [source](https://github.com/advplyr/audiobookshelf-app)
 - **[Auxio](https://h5.2113.net/apps/auxio.html)**: A music player for your own files that reads tags properly, plays albums without gaps and evens out the volume between them. It has no internet access at all.  
   Android 7.0+ · music files on your phone · no known trackers found · GPL-3.0-only · [source](https://github.com/OxygenCobalt/Auxio)
-- **[Aves Libre](https://h5.2113.net/apps/aves.html)**: A gallery for the photos and videos on your phone that also shows and edits their metadata, finds motion photos and panoramas, and maps where your pictures were taken.  
+- **[Aves Libre](https://h5.2113.net/apps/aves.html)**: Aves Libre can show where a photo was taken and what is embedded in the file. Check the map settings if you want to limit network lookups, and save vault items before moving apps.  
   No root · Android 7.0+ · 64-bit ARM · no known trackers found · BSD-3-Clause · [source](https://github.com/deckerst/aves)
 - **[Bloomee](https://h5.2113.net/apps/bloomee.html)**: A music player that plays your local files and online streams side by side. Its online sources come from a plugin system, and it adds synced lyrics, an equalizer and Last.fm scrobbling.  
   No root · 64-bit phone · no known trackers found · GPL-2.0-only · [source](https://github.com/HemantKArya/BloomeeTunes)
@@ -268,9 +268,9 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 11+ · microphone · no known trackers found · GPL-3.0-only · [source](https://github.com/mafik/echo)
 - **[Flow](https://h5.2113.net/apps/flow.html)**: Watch YouTube and play music from it without signing in, with recommendations worked out on your phone. An unofficial, open-source client; it isn't made by or connected with YouTube.  
   Android 8.0+ · 64-bit ARM · no known trackers found · GPL-3.0-only · [source](https://github.com/Flow-Tube/Flow)
-- **[Fossify Gallery](https://h5.2113.net/apps/fossify-gallery.html)**: A photo and video gallery that stays offline: browse, edit, hide and lock your pictures, restore deleted ones from a recycle bin, and strip location data before you share.  
+- **[Fossify Gallery](https://h5.2113.net/apps/fossify-gallery.html)**: Browse and edit local photos without giving the gallery internet access. For a missing picture, check folder visibility and the recycle bin before assuming the file is gone.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Gallery)
-- **[Fossify Music Player](https://h5.2113.net/apps/fossify-music-player.html)**: A player for the music files on your phone that carries on from Simple Music Player: browse by album, artist, genre or folder, with playlists, an equalizer and a sleep timer.  
+- **[Fossify Music Player](https://h5.2113.net/apps/fossify-music-player.html)**: Play local music and move an M3U playlist with its audio files. Preserve the full paths if possible. A changed storage location can leave songs out of the imported list.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Music-Player)
 - **[FreeTube Android](https://h5.2113.net/apps/freetube.html)**: FreeTube Android keeps subscriptions on your phone. Its default player still contacts YouTube directly, and the video proxy has a separate setting.  
   No root · Android 10+ · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/MarmadileManteater/FreeTubeAndroid)
@@ -429,7 +429,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 6.0+ · made for TV · no known trackers found · GPL-3.0-only · [source](https://github.com/mlm-games/flicky)
 - **[Florid](https://h5.2113.net/apps/florid.html)**: A redesigned client for browsing, installing and updating apps from F-Droid and other repositories you add. It sends a daily usage ping, which you can switch off.  
   No root · ARM64 · Android 7.0+ · no known trackers found · GPL-3.0 · [source](https://github.com/Nandanrmenon/florid)
-- **[Fossify File Manager](https://h5.2113.net/apps/fossify-file-manager.html)**: An open-source file manager that carries on from Simple File Manager: favourites, search, ZIP archives, a storage analyser, locks for hidden files, and root access if you have it.  
+- **[Fossify File Manager](https://h5.2113.net/apps/fossify-file-manager.html)**: Browse shared storage, extract ZIP files and check a download’s SHA-256. This successor to Simple File Manager requests broad file access even if you only want to check one file.  
   No root needed · all files access · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/File-Manager)
 - **[Geto](https://h5.2113.net/apps/geto.html)**: Set system settings for one app: Geto applies them when it launches that app and restores them from a notification afterwards. Its author built it to switch developer options off for a banking app.  
   Android 7.0+ · adb to grant one permission · no known trackers found · GPL-3.0-only · [source](https://github.com/JackEblan/Geto)
@@ -547,7 +547,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 5.0+ · no phone number · no known trackers found · GPL-3.0-or-later · [source](https://code.briarproject.org/briar/briar)
 - **[Clock](https://h5.2113.net/apps/clock.html)**: Set alarms for a date or time zone, dismiss them with buttons, motion or a math task, and keep timers, a stopwatch, world clocks and widgets in one offline app.  
   Android 6.0+ · notification, battery and full-screen access · no known trackers found · GPL-3.0-only · [source](https://github.com/BlackyHawky/Clock)
-- **[Conversations](https://h5.2113.net/apps/conversations.html)**: A messenger for the open XMPP network, also known as Jabber: pick any server, or run your own, then chat, call and share files with end-to-end encryption switched on by default.  
+- **[Conversations](https://h5.2113.net/apps/conversations.html)**: Use an existing XMPP account for chats and calls. This F-Droid edition keeps a connection to your server and lets you opt into Google push if that connection drops.  
   No root · Android 6.0+ · an XMPP account · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/iNPUTmice/Conversations)
 - **[Currency Converter by yukh975](https://h5.2113.net/apps/currency-converter-yukh.html)**: Keep a home currency, switch the conversion pair as needed, and check the date behind each estimate.  
   Android 7.0+ · Internet to refresh rates · no known trackers found · MIT · [source](https://github.com/yukh975/netadm-currency-app)
@@ -561,8 +561,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · 64-bit ARM · a Matrix account · tracker code found: Sentry · AGPL-3.0-or-later · [source](https://github.com/element-hq/element-x-android)
 - **[Etar](https://h5.2113.net/apps/etar.html)**: A calendar app that shows whatever calendars your phone already has, Google, CalDAV or offline ones kept only on the phone, in month, week, day and agenda views, without ever going online itself.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Etar-Group/Etar-Calendar)
-- **[FairEmail](https://h5.2113.net/apps/fairemail.html)**: A full email app for any IMAP or POP3 account, including Gmail and Outlook, that asks before loading images or opening links and supports PGP and S/MIME. This is the developer’s GitHub build.  
-  Android 6.0+ · works without Google services · no known trackers found · GPL-3.0-or-later · [source](https://github.com/M66B/FairEmail)
+- **[FairEmail](https://h5.2113.net/apps/fairemail.html)**: This is the standard GitHub APK. Check the signer before switching from F-Droid and check how your provider handles sign-in before moving a working mailbox.  
+  Android 6.0+ · an IMAP or POP3 account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/M66B/FairEmail)
 - **[FairScan](https://h5.2113.net/apps/fairscan.html)**: Capture a receipt or a multipage document, check the page order, and save or share a PDF from your phone.  
   Android 8.0+ · ARM64 · camera for new scans · no known trackers found · GPL-3.0-only · [source](https://github.com/pynicolas/FairScan)
 - **[Fcitx5 for Android](https://h5.2113.net/apps/fcitx5.html)**: The Fcitx 5 input method framework from Linux desktops, as an Android keyboard: Chinese Pinyin, Shuangpin and Wubi built in, Japanese, Korean, Vietnamese, Rime and others as plugins.  
@@ -579,7 +579,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Contacts)
 - **[Fossify Keyboard](https://h5.2113.net/apps/fossify-keyboard.html)**: The successor to Simple Mobile Tools’ Simple Keyboard has 44 layouts, from Portuguese to Colemak, an emoji picker and a clipboard manager, but no word suggestions.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Keyboard)
-- **[Fossify Messages](https://h5.2113.net/apps/fossify-messages.html)**: An SMS and MMS app that carries on from Simple SMS Messenger: group conversations, blocking by number or keyword, scheduled messages and JSON backups, without internet access.  
+- **[Fossify Messages](https://h5.2113.net/apps/fossify-messages.html)**: Fossify Messages handles SMS and MMS. For a move to another phone, choose the JSON backup if you need picture messages and check a restored attachment before retiring the old phone.  
   No root · Android 8.0+ · default SMS app · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Messages)
 - **[Fossify Notes](https://h5.2113.net/apps/fossify-notes.html)**: A plain notes app that carries on from Simple Notes Pro: text notes and checklists, home screen widgets, optional locks, and backups that stay on your phone.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Notes)
@@ -593,7 +593,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · 64-bit ARM · no known trackers found · Apache-2.0 · [source](https://github.com/jitsi/jitsi-meet)
 - **[Joplin](https://h5.2113.net/apps/joplin.html)**: Notes and to-do lists in notebooks, written in Markdown or a rich-text editor, synced between phone and computer through a service you choose, with end-to-end encryption if you turn it on.  
   No root · Android 7.0+ · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/laurent22/joplin)
-- **[K-9 Mail](https://h5.2113.net/apps/k-9-mail.html)**: Use several existing email accounts from one open-source client, with a unified inbox, background sync, search and optional OpenPGP encryption.  
+- **[K-9 Mail](https://h5.2113.net/apps/k-9-mail.html)**: Read several accounts in one inbox. If an older message seems to be missing, check how much mail has synced to the phone before changing your account settings.  
   Android 7.0+ · an existing email account · no known trackers found · Apache-2.0 · [source](https://github.com/thunderbird/thunderbird-android)
 - **[LibreOffice](https://h5.2113.net/apps/libreoffice.html)**: The Document Foundation’s Android app for reading office documents: Word, Excel and PowerPoint files, OpenDocument and more, rendered by LibreOffice itself, with an optional experimental editing mode.  
   No root · Android 5.0+ · 64-bit ARM · no known trackers found · MPL-2.0 · [source](https://git.libreoffice.org/core)
@@ -607,8 +607,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · ARM64 · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/maelchiotti/LocalMaterialNotes)
 - **[Messages](https://h5.2113.net/apps/messages-anindra.html)**: Replace the system texting app with an offline SMS and MMS client that supports two SIMs, scheduled and delayed sending, voice messages, local encrypted backups and biometric message locks.  
   Android 10+ · SMS phone · default SMS role · no known trackers found · GPL-3.0-only · [source](https://github.com/an1ndra/Messages)
-- **[Molly](https://h5.2113.net/apps/molly.html)**: A hardened version of Signal that uses Signal’s servers, so you chat with your Signal contacts as usual, and adds a passphrase that encrypts the app’s data and a memory wipe when it locks.  
-  No root · Android 8.1+ · a phone number · no known trackers found · AGPL-3.0 · [source](https://github.com/mollyim/mollyim-android)
+- **[Molly](https://h5.2113.net/apps/molly.html)**: Molly adds a database passphrase to Signal messaging. Link it to keep Signal active on your first phone. A fresh registration with the same number can disconnect that phone.  
+  Android 8.1+ · a number or an existing account to link · no known trackers found · AGPL-3.0 · [source](https://github.com/mollyim/mollyim-android)
 - **[Nekogram](https://h5.2113.net/apps/nekogram.html)**: Telegram with a few more switches: hide parts of the interface you don’t use, translate messages and whole chats with the engine you choose, and see details such as chat IDs. Uses your account.  
   No root · Android 6.0+ · a Telegram account · tracker code found: Google Firebase Analytics, Sentry · GPL-2.0 · [source](https://github.com/Nekogram/Nekogram)
 - **[NotePad](https://h5.2113.net/apps/notepad-trevin.html)**: A Palm-inspired Android notepad for local notes, categories and file backups. You can mark an individual note private and choose whether to protect private records with a password.  
@@ -619,14 +619,14 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · 64-bit ARM · internet once for language packs · no known trackers found · GPL-3.0-or-later · [source](https://github.com/DavidVentura/offline-translator)
 - **[OpenCalc](https://h5.2113.net/apps/opencalc.html)**: A calculator with a scientific keypad, degree and radian modes, a local calculation history and an Android Quick Settings entry.  
   Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/clementwzk/OpenCalc)
-- **[OSS Document Scanner](https://h5.2113.net/apps/oss-document-scanner.html)**: Turn photos into cropped, filtered documents, recognise text locally, and export searchable PDFs without sending every scan through a document-scanning service.  
+- **[OSS Document Scanner](https://h5.2113.net/apps/oss-document-scanner.html)**: Make a searchable PDF from a paper page or an existing image. Recognition runs on the phone once its language files are present. Test the exported document before filing the original.  
   Android 7.0+ · 64-bit ARM device · camera optional · no known trackers found · MIT · [source](https://github.com/ossappscollective/OSS-DocumentScanner)
 - **[QUIK](https://h5.2113.net/apps/quik-sms.html)**: The continuation of QKSMS, the popular open-source texting app that stopped in 2023: SMS and MMS with scheduled and delayed sending, blocking, voice messages and backups, and no internet access.  
   No root · Android 6.0+ · default SMS app · no known trackers found · GPL-3.0-only · [source](https://github.com/quik-sms/quik)
 - **[Session](https://h5.2113.net/apps/session.html)**: An end-to-end encrypted messenger without a phone number or email: you get an Account ID, and messages travel through a network of nodes that hides your IP address.  
   No root · Android 8.0+ · no phone number · no known trackers found · GPL-3.0 · [source](https://github.com/session-foundation/session-android)
-- **[Signal](https://h5.2113.net/apps/signal.html)**: The Signal messenger in the version Signal offers on its website for phones without Google Play: one file for every device, which checks Signal’s server for updates every six hours.  
-  No root · Android 6.0+ · a phone number · no known trackers found · AGPL-3.0-only · [source](https://github.com/signalapp/Signal-Android)
+- **[Signal](https://h5.2113.net/apps/signal.html)**: Signal’s website build checks for its own updates. The file hash identifies this download, while the certificate fingerprints help you check who signed it.  
+  Android 6.0+ · phone number for standard registration · no known trackers found · AGPL-3.0-only · [source](https://github.com/signalapp/Signal-Android)
 - **[Simple Calculator](https://h5.2113.net/apps/simple-calculator.html)**: Calculate with adjustable decimal precision, degree or radian trigonometry and an in-memory history, then convert physical and storage units without going online.  
   Android 7.0+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/hobby-projects-lab/simple-calculator)
 - **[Simple Keyboard](https://h5.2113.net/apps/simple-keyboard.html)**: Raimondas Rimkus’s deliberately small keyboard gives you keys, layouts and a few optional gestures—not prediction, emoji, GIFs or a network connection.  
@@ -655,7 +655,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 6.0+ · internet for translating · no known trackers found · GPL-3.0-only · [source](https://github.com/you-apps/TranslateYou)
 - **[Tusky](https://h5.2113.net/apps/tusky.html)**: A lightweight app for Mastodon and compatible fediverse servers: follow your timelines, post and save drafts, switch between accounts, and get notifications without Google’s push service.  
   No root · a Mastodon-compatible account · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/tusky/Tusky)
-- **[Tuta Mail](https://h5.2113.net/apps/tuta-mail.html)**: The Android app for Tuta, formerly Tutanota: encrypted email, contacts and calendar from a German provider, with notifications that work without Google Play services.  
+- **[Tuta Mail](https://h5.2113.net/apps/tuta-mail.html)**: Sign in with a Tuta or Tutanota account. If you want to keep another provider’s inbox, check its IMAP support before switching apps. Tuta uses its own mail service.  
   No root · Android 8.0+ · a Tuta account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/tutao/tutanota)
 - **[Unexpected Keyboard](https://h5.2113.net/apps/unexpected-keyboard.html)**: A small on-screen keyboard where you swipe a key toward one of its corners to type the symbol printed there, so more characters fit on one page. Designed for programmers using Termux.  
   No root · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Julow/Unexpected-Keyboard)

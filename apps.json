@@ -10136,11 +10136,11 @@
       "package": "network.loki.messenger",
       "page": "https://h5.2113.net/apps/session.html",
       "category": "Productivity",
-      "version": "1.33.10",
-      "versionCode": 4585,
-      "released": "2026-12-11",
-      "size": 126471106,
-      "sha256": "c467251d201587b038588a7268ea40d078338d2761d595cf6c93525825e1a946",
+      "version": "1.33.11",
+      "versionCode": 4595,
+      "released": "2026-12-14",
+      "size": 126422790,
+      "sha256": "f658b65b8461886ae166efae32a5af95bc28bd91a6bbf215cc39bfec21aec175",
       "signers": [
         "f2a0ecf70686447d1d6c6cbbf58c42890500ccf41af372ae2099303980824edd"
       ],
@@ -10149,7 +10149,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/session-foundation/session-android/releases/tag/1.33.10",
+      "sourceRelease": "https://github.com/session-foundation/session-android/releases/tag/1.33.11",
       "sourceCode": "https://github.com/session-foundation/session-android",
       "license": "GPL-3.0",
       "minSdk": 26,
@@ -13055,9 +13055,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-14",
-      "size": 30150515,
-      "sha256": "aeb5f44a70999ad52b352e328032d6cf9119ca3c54358fb2e9ebf5b865a3530e",
+      "released": "2026-12-15",
+      "size": 30162303,
+      "sha256": "dbea2854a982a65d02f85669721101ed8a18862716e611770958d5bdd4e81948",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
