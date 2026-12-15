@@ -2,7 +2,7 @@
 
 Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https://h5.2113.net/). Every file is the release the developer published, or F-Droid’s build of it, unchanged. Before it goes up, its signing key is checked; wherever a hash is published, in the signed repository index, on the project’s GitHub release or on the developer’s website, the file must match it; and its code is scanned for trackers. Each entry links to the app’s page, which lists the file’s SHA-256, the signer’s fingerprint, the permissions and the CPU types. [How the checks work](https://h5.2113.net/how-we-check.html).
 
-395 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
+402 apps. This list is generated from the site and updated when the site is. The version, SHA-256 and signer of every file are in [apps.json](apps.json) and [apps.csv](apps.csv) (fields: [SCHEMA.md](SCHEMA.md)), and [VERIFY.md](VERIFY.md) shows how to check an APK you downloaded.
 
 ## Contents
 
@@ -12,10 +12,10 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Root & Mods](#root--mods) (13)
 - [Customization](#customization) (14)
 - [Network & Privacy](#network--privacy) (52)
-- [Media](#media) (58)
-- [System Tools](#system-tools) (74)
-- [Cloud & Self-Hosted](#cloud--self-hosted) (7)
-- [Productivity](#productivity) (63)
+- [Media](#media) (59)
+- [System Tools](#system-tools) (76)
+- [Cloud & Self-Hosted](#cloud--self-hosted) (8)
+- [Productivity](#productivity) (64)
 - [Reading & Maps](#reading--maps) (17)
 - [Games: Strategy Games](#games-strategy-games) (16)
 - [Games: Sandbox Games](#games-sandbox-games) (3)
@@ -23,7 +23,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - [Games: Simulation Games](#games-simulation-games) (4)
 - [Games: Racing Games](#games-racing-games) (2)
 - [Games: Educational Games](#games-educational-games) (1)
-- [Games: Puzzle & Arcade](#games-puzzle--arcade) (35)
+- [Games: Puzzle & Arcade](#games-puzzle--arcade) (37)
 - [Games: Game Tools](#games-game-tools) (1)
 - [Games: PC Emulators](#games-pc-emulators) (3)
 - [Games: Minecraft Launchers](#games-minecraft-launchers) (4)
@@ -342,6 +342,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · 64-bit phone · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/maxrave-dev/SimpMusic)
 - **[SkyTube](https://h5.2113.net/apps/skytube.html)**: A YouTube client that lets you filter what you see: block channels, hide low-view videos, keep bookmarks and subscriptions on your phone, and download videos.  
   No root · no Google account · Android 4.4+ · no known trackers found · GPL-3.0-only · [source](https://github.com/SkyTubeTeam/SkyTube)
+- **[Sleep Timer](https://h5.2113.net/apps/sleep-timer-simon-marquis.html)**: Add a tile to stop a podcast or music after a countdown. You can change the remaining time from the notification without leaving the player.  
+  Android 8.0+ · Quick Settings and notifications · no known trackers found · Apache-2.0 · [source](https://github.com/SimonMarquis/SleepTimer)
 - **[SmartTube](https://h5.2113.net/apps/smarttube.html)**: A YouTube client made for the TV screen and remote, for Android TVs, TV boxes and sticks: browse and play videos, skip segments with SponsorBlock, change playback speed.  
   Android TV or TV box · not for phones · tracker code found: Google CrashLytics · MIT · [source](https://github.com/yuliskov/SmartTube)
 - **[SongSync](https://h5.2113.net/apps/songsync.html)**: Downloads lyrics for the songs in your local music library and can embed them in the files.  
@@ -397,7 +399,9 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 5.0+ · a VNC server · no known trackers found · GPL-3.0-or-later · [source](https://github.com/gujjwal00/avnc)
 - **[Barcode Scanner](https://h5.2113.net/apps/barcode-scanner.html)**: Scan QR and common one-dimensional barcodes with the camera or an image, create your own codes, and keep an on-device history without an account.  
   Android 7.0+ · camera for live scanning · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/Atharok/BarcodeScanner)
-- **[Binary Eye](https://h5.2113.net/apps/binary-eye.html)**: A barcode scanner without ads: point the camera at a QR code, barcode or Data Matrix, see exactly what it contains, then open, copy or act on it, or create codes of your own.  
+- **[Battery Monitor](https://h5.2113.net/apps/battery-monitor-swistak.html)**: Follow a charging session in two charts and compare readings over time. Battery Monitor can alert you at a chosen level and keep a local history for later analysis.  
+  Android 8.0+ · root or Shizuku optional · no known trackers found · GPL-3.0-or-later · [source](https://github.com/tswistak/Battery-Monitor)
+- **[Binary Eye](https://h5.2113.net/apps/binary-eye.html)**: Point the camera at a barcode or QR code and choose how the result is handled. Pick the Advanced profile if you want to read the contents before taking action.  
   No root · Android 5.0+ · a camera · no known trackers found · MIT · [source](https://github.com/markusfisch/BinaryEye)
 - **[Bluetooth Remote by Atharok](https://h5.2113.net/apps/bluetooth-remote-atharok.html)**: Pair your phone as a Bluetooth input device and choose a D-pad, pointer or keyboard for the screen in front of you.  
   Android 9+ · Bluetooth HID device support · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/Atharok/BtRemote)
@@ -443,7 +447,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root needed · Shizuku or root for more · Android 8.0+ · no known trackers found · GPL-3.0 · [source](https://github.com/wxxsfxyzm/InstallerX-Revived)
 - **[Keep Screen On](https://h5.2113.net/apps/keep-screen-on.html)**: Keep an instruction page, score or recipe visible and restore the normal display timeout from Quick Settings.  
   Android 7.0+ · permission to modify system settings · no known trackers found · GPL-3.0-only · [source](https://github.com/elastic-rock/KeepScreenOn)
-- **[Key Mapper](https://h5.2113.net/apps/key-mapper.html)**: Turn almost any button into a shortcut: volume and side keys, gamepads, keyboards and headset buttons can trigger more than 100 actions, even with the screen off in Expert Mode.  
+- **[Key Mapper](https://h5.2113.net/apps/key-mapper.html)**: Use a long press for a shortcut while keeping a single press available. Key Mapper lets you narrow a mapping to one app or to times when media is playing.  
   No root · accessibility service · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/keymapperorg/KeyMapper)
 - **[Klick’r](https://h5.2113.net/apps/klickr-auto-clicker.html)**: An open-source auto clicker that repeats taps and gestures, or reacts to the screen: when an image, a colour, a number or some text appears, it acts.  
   No root · Android 7.0+ · accessibility service · no known trackers found · GPL-3.0 · [source](https://github.com/Nain57/Smart-AutoClicker)
@@ -489,6 +493,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7+ · PC with ADB, wireless on 11+, or root · no known trackers found · Apache-2.0 · [source](https://github.com/RikkaApps/Shizuku)
 - **[Simple File Manager](https://h5.2113.net/apps/simple-file-manager-jaival.html)**: A small browser for files in shared storage, with local sorting and an Android chooser for opening the selected file.  
   Android 8.0+ · storage access · no known trackers found · GPL-3.0-or-later · [source](https://github.com/jaival-11/Simple-File-Manager)
+- **[SMS Import / Export](https://h5.2113.net/apps/sms-import-export.html)**: Exporting messages leaves your usual SMS app in charge. For imports, disconnect first. SMS Import / Export ignores incoming texts while it holds the default messaging role.  
+  Android 7.0+ · default SMS role for imports · no known trackers found · GPL-3.0-or-later · [source](https://github.com/tmo1/sms-ie)
 - **[Termux](https://h5.2113.net/apps/termux.html)**: A terminal emulator and Linux environment for Android. Install packages with pkg or apt, then run shells, scripting languages, SSH, Git and much more, without root.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/termux/termux-app)
 - **[Termux:API](https://h5.2113.net/apps/termux-api.html)**: The add-on that connects the Termux command line to Android itself. With it, your scripts can show notifications, read sensors and location, send SMS, take photos and much more.  
@@ -528,6 +534,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Your own Home Assistant server · Android 6.0+ · tracker code found: AltBeacon · Apache-2.0 · [source](https://github.com/home-assistant/android)
 - **[Immich](https://h5.2113.net/apps/immich.html)**: The mobile app for Immich, a self-hosted photo and video library: back up the camera roll to a server you run, then browse, search and share it from the phone.  
   Your own Immich server · Android 8.0+ · no known trackers found · AGPL-3.0-only · [source](https://github.com/immich-app/immich)
+- **[Mirror](https://h5.2113.net/apps/mirror-backup.html)**: Mirror copies a folder in one direction. Start with an empty destination and check the orphan setting before letting it run on a schedule.  
+  Android 8.0+ · access to both folders · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/He11PC/android-mirror)
 - **[Nextcloud](https://h5.2113.net/apps/nextcloud.html)**: The official Android app for Nextcloud Files: reach the files on your own Nextcloud server, or an account with a provider, upload photos automatically and keep chosen folders synced.  
   A Nextcloud server · Android 9+ · no known trackers found · GPL-2.0-only · [source](https://github.com/nextcloud/android)
 - **[Syncthing-Fork](https://h5.2113.net/apps/syncthing-fork.html)**: The community-maintained Android app for Syncthing: choose folders on your phone and keep them in sync with your computer or other phones, device to device, and decide when it’s allowed to run.  
@@ -637,6 +645,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · 64-bit ARM phone · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/simplex-chat/simplex-chat)
 - **[Standard Notes](https://h5.2113.net/apps/standard-notes.html)**: Write notes offline, enable encryption with an account or passcode lock, and optionally synchronise across devices through Standard Notes or a compatible server you run yourself.  
   Android 9.0+ · account or self-hosted server for sync · no known trackers found · AGPL-3.0-only · [source](https://github.com/standardnotes/app)
+- **[Stopwatch](https://h5.2113.net/apps/stopwatch-quick-tile.html)**: Add Stopwatch to Quick Settings for a quick count in minutes and seconds. Read the result before tapping again because stopping returns the tile to its idle label.  
+  Android 7.0+ · Quick Settings tile · no known trackers found · Apache-2.0 · [source](https://github.com/mueller-ma/Stopwatch)
 - **[Tally](https://h5.2113.net/apps/tally-expenses.html)**: A manual local ledger for spending, account balances and loans, with separate CSV exports and JSON backups.  
   Android 7.0+ · Android System WebView 87+ · no known trackers found · MIT · [source](https://github.com/IamAndelib/Tally-android)
 - **[Tasks.org](https://h5.2113.net/apps/tasks-org.html)**: A to-do list app with nested subtasks, repeating tasks, start dates and reminders by time or place. It works offline, or syncs with your own CalDAV server and other services.  
@@ -664,7 +674,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 
 ## Reading & Maps
 
-- **[Compass](https://h5.2113.net/apps/compass.html)**: A focused compass for phones with a magnetic sensor. Read exact bearings, switch between magnetic and true north, use sighting mode, and check whether nearby metal is disturbing the sensor.  
+- **[Compass](https://h5.2113.net/apps/compass.html)**: Read a bearing in degrees, hold the phone upright to sight a landmark or check whether a nearby magnet is disturbing the sensor.  
   Android 7.0+ · magnetic compass sensor · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kr0oked/Compass)
 - **[EinkBro](https://h5.2113.net/apps/einkbro.html)**: Browse and read on an E-Ink tablet with high-contrast controls, edge taps or volume-key page turns, reader mode, vertical text and ways to save pages as EPUB or PDF.  
   Android 7.0+ · WebView · internet access · no known trackers found · GPL-3.0-or-later · [source](https://github.com/plateaukao/einkbro)
@@ -723,7 +733,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · 64-bit ARM · one shared device · no known trackers found · GPL-3.0-only · [source](https://github.com/sidhant947/Ludo)
 - **[Mindustry](https://h5.2113.net/games/mindustry.html)**: Build drills, conveyor belts and factories that feed your turrets and units, and defend your core through campaigns on two planets. Free and open source; this is F-Droid’s build.  
   Android 5.0+ · no account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Anuken/Mindustry)
-- **[Mobile Maia](https://h5.2113.net/games/mobile-maia.html)**: Play chess against an engine that plays like a person at your level rather than like a perfect machine, then review the game with Stockfish, all offline. Mobile Maia brings Maia-3 to Android.  
+- **[Mobile Maia](https://h5.2113.net/games/mobile-maia.html)**: Choose a Maia playing level, review decisions with Stockfish or scan a chess diagram for analysis. The engines and board recognition run on the phone.  
   No root · Android 7.0+ · no account or internet · no known trackers found · AGPL-3.0-only · [source](https://github.com/Dash1971/maia-chess-android)
 - **[Square Chess](https://h5.2113.net/games/square-chess.html)**: Play or study chess offline on an ordinary phone, square-screen device or e-ink tablet, using touch or typed notation and a locally bundled engine and puzzle set.  
   Android 8.0+ · ARM device · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/chriotte/square-chess)
@@ -747,7 +757,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 
 - **[Andor’s Trail](https://h5.2113.net/games/andors-trail.html)**: Search for your missing brother across a large fantasy world: talk to villagers, take on quests, fight turn-based battles and improve your gear. Free and offline, with no ads or purchases.  
   Android 5.0+ · offline · no account · no known trackers found · [source](https://github.com/AndorsTrailRelease/andors-trail)
-- **[Brogue CE Android](https://h5.2113.net/games/brogue-ce.html)**: Fight your way down a randomly generated dungeon to retrieve the Amulet of Yendor from its 26th level. A personal, unofficial port of Brogue: Community Edition to Android.  
+- **[Brogue CE Android](https://h5.2113.net/games/brogue-ce.html)**: Explore a dungeon with touch controls in this independent Android port. Finish any run started in Brogue CE 1.15 before moving to the 1.16 series.  
   Android 7.0+ · no account · offline · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/tyrannotorus/c-brogue-ce-android)
 - **[Cataclysm: Bright Nights](https://h5.2113.net/games/cataclysm-bn.html)**: Survive a procedurally generated world after the Cataclysm: scavenge, build, drive and fight, in a fork of Cataclysm: Dark Days Ahead that went its own way in 2020, with Lua mods and a way to win.  
   No root · Android 10+ · Vulkan 1.1 · 64-bit · no known trackers found · CC-BY-SA-3.0 · [source](https://github.com/cataclysmbn/Cataclysm-BN)
@@ -831,6 +841,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/meikpiep/gauguin)
 - **[Gurgle](https://h5.2113.net/games/gurgle.html)**: Guess words with colour clues and copy a sequence code if you want someone else to face the same puzzle list.  
   Android 5.1+ · Internet for online dictionary lookups · no known trackers found · GPL-3.0-only · [source](https://github.com/billthefarmer/gurgle)
+- **[Kakuro](https://h5.2113.net/games/kakuro-sidhant.html)**: Place digits from 1 to 9 so each run adds up to its clue. Digits can appear elsewhere on the board, but each run must use distinct digits.  
+  Android 7.0+ · 64-bit ARM (arm64-v8a) · no known trackers found · GPL-3.0-only · [source](https://github.com/sidhant947/Kakuro)
 - **[Lexica](https://h5.2113.net/games/lexica.html)**: Trace words across a board of letters against a timer. Change board size, dictionary or scoring rules, or send a challenge through another app.  
   Android 4.3+ · no known trackers found · GPL-3.0-only · [source](https://github.com/lexica/lexica)
 - **[LibreSudoku](https://h5.2113.net/games/libresudoku.html)**: Classic and Killer Sudoku in three sizes and four difficulties, generated on your phone, with notes, hints, statistics and your own puzzle collections. Free, ad-free and offline.  
@@ -839,6 +851,8 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 16+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/john-athan/minesweeper)
 - **[Minesweeper](https://h5.2113.net/games/minesweeper-joel-dankert.html)**: Play classic or custom minefields with adjustable controls, saved games and score history, or ask the generator for a board its built-in solver can finish without guessing.  
   Android 6.0+ · offline · no known trackers found · Apache-2.0 · [source](https://github.com/JoelDankert/Minesweeper-for-Android)
+- **[Nonogram](https://h5.2113.net/games/nonogram-sidhant.html)**: Fill consecutive groups of squares using clues along the edges. The room code gives two players a way to try the same board on separate phones.  
+  Android 7.0+ · 64-bit ARM (arm64-v8a) · no known trackers found · GPL-3.0-only · [source](https://github.com/sidhant947/Nonogram)
 - **[Open Patience](https://h5.2113.net/games/open-patience.html)**: Klondike and FreeCell solitaire without ads or tracking: undo and redo, a one-tap finish once a game can be completed, and a list of your fastest wins, in an app that asks for no permissions.  
   No root · Android 7.0+ · 64-bit ARM · no known trackers found · AGPL-3.0-only · [source](https://github.com/d-rk/open-patience)
 - **[Open Sudoku](https://h5.2113.net/games/open-sudoku.html)**: Ninety built-in Sudoku puzzles in three difficulties, with pencil marks, undo, step-by-step hints and puzzle folders. It needs no internet permission.  
@@ -851,7 +865,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/all3f0r1/oubliettes)
 - **[PySolFC](https://h5.2113.net/games/pysolfc.html)**: Choose from a very large offline collection of solitaire variants—not only Klondike and FreeCell, but Mahjongg, Shisen-Sho, memory and puzzle families—with hints and undo.  
   Android 7.0+ · 64-bit ARM phone or tablet · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/shlomif/PySolFC)
-- **[Quiet Grid](https://h5.2113.net/games/quiet-grid.html)**: Pick a logic, word, memory or sliding-block puzzle from one offline Android collection.  
+- **[Quiet Grid](https://h5.2113.net/games/quiet-grid.html)**: Choose a short memory round, a bridge puzzle or a longer deduction grid. Quiet Grid includes daily selections and separate progress paths for different games.  
   Android 8.0+ · optional daily reminders · no known trackers found · GPL-3.0-only · [source](https://github.com/lendl/quiet-grid)
 - **[Simon Tatham's Puzzles](https://h5.2113.net/games/simon-tatham-puzzles.html)**: Forty small logic puzzles, from Sudoku-style Solo to Loopy, Bridges and Mines, each generating a new grid whenever you want one. Free, offline and without ads.  
   Android 5.0+ · no known trackers found · MIT · [source](https://github.com/chrisboyle/sgtpuzzles)

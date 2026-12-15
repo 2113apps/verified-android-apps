@@ -768,6 +768,40 @@
       "olderVersions": []
     },
     {
+      "name": "Battery Monitor",
+      "package": "codes.swistak.batterymonitor",
+      "page": "https://h5.2113.net/apps/battery-monitor-swistak.html",
+      "category": "System Tools",
+      "version": "2.1.2",
+      "versionCode": 2001002,
+      "released": "2026-12-10",
+      "size": 8234298,
+      "sha256": "6a5b1c4a2ad867579bc8dfe6f62702bae3270d8e0a1cd7dafaf857ce9ce84b3b",
+      "signers": [
+        "707234a8abdac251091ca3aa71dbb8621075de2e054b9f7b800469e59b7fdad2"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/tswistak/Battery-Monitor",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 10,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "LibChecker",
       "package": "com.absinthe.libchecker",
       "page": "https://h5.2113.net/apps/libchecker.html",
@@ -3120,6 +3154,37 @@
       "olderVersions": []
     },
     {
+      "name": "Stopwatch",
+      "package": "com.github.muellerma.stopwatch",
+      "page": "https://h5.2113.net/apps/stopwatch-quick-tile.html",
+      "category": "Productivity",
+      "version": "1.7",
+      "versionCode": 8,
+      "released": "2026-08-11",
+      "size": 775236,
+      "sha256": "f7a62d1a72457b647f4e260ea87670a64a92007e1462055826c5feb412b96b13",
+      "signers": [
+        "ac9e46e25daba888054903350a029d8d25853542bce90bf0a022b16ccc962c67"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/mueller-ma/Stopwatch",
+      "license": "Apache-2.0",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 33,
+      "abis": [],
+      "permissions": 5,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Shadowsocks",
       "package": "com.github.shadowsocks",
       "page": "https://h5.2113.net/apps/shadowsocks.html",
@@ -3221,6 +3286,45 @@
         "armeabi-v7a"
       ],
       "permissions": 0,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "SMS Import / Export",
+      "package": "com.github.tmo1.sms_ie",
+      "page": "https://h5.2113.net/apps/sms-import-export.html",
+      "category": "System Tools",
+      "version": "2.13.0-standard",
+      "versionCode": 10121,
+      "released": "2026-11-17",
+      "size": 5041816,
+      "sha256": "80cc5836d46877148880e23671c079ceefc53b6b4e4b43dcff225c6c1bced5ba",
+      "signers": [
+        "d695661b70fa90676a763bd1a89efe7e773c5022a1e25b3bc21a39dba395c557"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/tmo1/sms-ie",
+      "license": "GPL-3.0-or-later",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 37,
+      "abis": [
+        "arm64-v8a",
+        "armeabi",
+        "armeabi-v7a",
+        "mips",
+        "mips64",
+        "x86",
+        "x86_64"
+      ],
+      "permissions": 12,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -5229,6 +5333,39 @@
       "olderVersions": []
     },
     {
+      "name": "Kakuro",
+      "package": "com.sidhant.kakuro",
+      "page": "https://h5.2113.net/games/kakuro-sidhant.html",
+      "category": "Puzzle & Arcade",
+      "version": "1.0.0",
+      "versionCode": 12,
+      "released": "2026-09-27",
+      "size": 7658050,
+      "sha256": "9a7e54fc3fcb83d120b1edb374cfc019815a8f80f711c11299b8f7452962a365",
+      "signers": [
+        "053e81b061a264691d70b84e3a42ced7a99c9e8020e9eba97ec31be5fb84680e"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/sidhant947/Kakuro",
+      "license": "GPL-3.0-only",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "permissions": 1,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "Ludo",
       "package": "com.sidhant.ludo",
       "page": "https://h5.2113.net/games/ludo.html",
@@ -5249,6 +5386,39 @@
       ],
       "source": "fdroid",
       "sourceCode": "https://github.com/sidhant947/Ludo",
+      "license": "GPL-3.0-only",
+      "minSdk": 24,
+      "minAndroid": "Android 7.0",
+      "targetSdk": 36,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "permissions": 1,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Nonogram",
+      "package": "com.sidhant.nonogram",
+      "page": "https://h5.2113.net/games/nonogram-sidhant.html",
+      "category": "Puzzle & Arcade",
+      "version": "1.0.9",
+      "versionCode": 102,
+      "released": "2026-10-27",
+      "size": 8497954,
+      "sha256": "4f9041f8a48571668ea1283846da9e13bdc521ca18778c46c4ba85433623740a",
+      "signers": [
+        "107642f6129071039429afa179b80614d3c34819728574d1e2bc4aee033dedfd"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/sidhant947/Nonogram",
       "license": "GPL-3.0-only",
       "minSdk": 24,
       "minAndroid": "Android 7.0",
@@ -7641,6 +7811,36 @@
       "olderVersions": []
     },
     {
+      "name": "Mirror",
+      "package": "fr.hellpc.mirror",
+      "page": "https://h5.2113.net/apps/mirror-backup.html",
+      "category": "Cloud & Self-Hosted",
+      "version": "26.12.07",
+      "versionCode": 25,
+      "released": "2026-12-13",
+      "size": 4592803,
+      "sha256": "67e5c612ef3c2806db549509eb747bb9a5dcfa5b5629a8f7185d9972920452de",
+      "signers": [
+        "c546a65633f68f173b37b1889a5d2cd1230985228652cef824e4000c6d404f5c"
+      ],
+      "signedBy": "developer",
+      "signatureSchemes": [
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/He11PC/android-mirror",
+      "license": "AGPL-3.0-or-later",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 16,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
       "name": "KISS Launcher",
       "package": "fr.neamar.kiss",
       "page": "https://h5.2113.net/apps/kiss-launcher.html",
@@ -7667,6 +7867,37 @@
       "targetSdk": 36,
       "abis": [],
       "permissions": 9,
+      "trackers": [],
+      "antiFeatures": [],
+      "olderVersions": []
+    },
+    {
+      "name": "Sleep Timer",
+      "package": "fr.smarquis.sleeptimer",
+      "page": "https://h5.2113.net/apps/sleep-timer-simon-marquis.html",
+      "category": "Media",
+      "version": "1.6.3",
+      "versionCode": 16300,
+      "released": "2026-07-04",
+      "size": 21239,
+      "sha256": "7a0aac6054ec8a72fc4609936e23d53ac2bd5905b52a472f46f2c80135c9ac71",
+      "signers": [
+        "2c7aa1e91cd5297a86a82b11a6db7ac90440e01496f330c998944960e5cd9751"
+      ],
+      "signedBy": "fdroid",
+      "signatureSchemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "source": "fdroid",
+      "sourceCode": "https://github.com/SimonMarquis/SleepTimer",
+      "license": "Apache-2.0",
+      "minSdk": 26,
+      "minAndroid": "Android 8.0",
+      "targetSdk": 37,
+      "abis": [],
+      "permissions": 4,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
