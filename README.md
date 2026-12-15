@@ -213,7 +213,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Paid PIA subscription · Android 7.0+ · no known trackers found · MIT · [source](https://github.com/pia-foss/mobile-android)
 - **[Proton Authenticator](https://h5.2113.net/apps/proton-authenticator.html)**: Generate two-factor codes without an account, keep automatic backups in a local folder, and sign in to Proton only for encrypted sync. This is the separate F-Droid package.  
   Android 8.1+ · camera optional for QR codes · no known trackers found · GPL-3.0-or-later · [source](https://github.com/protonpass/android-authenticator)
-- **[Proton Pass](https://h5.2113.net/apps/proton-pass.html)**: Proton’s password manager, synced to your Proton account: logins, passkeys, notes and cards, autofill, and email aliases that hide your address. F-Droid builds it without the crash reporter.  
+- **[Proton Pass](https://h5.2113.net/apps/proton-pass.html)**: Keep logins, passkeys, notes and cards in a Proton account and use email aliases to hide your address. The F-Droid version can sit alongside Proton’s own app.  
   No root · Android 8.1+ · a Proton account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/protonpass/android-pass)
 - **[Proton VPN](https://h5.2113.net/apps/proton-vpn.html)**: The Proton VPN app with its free plan: one device, servers in ten countries and no data cap. This copy is F-Droid’s build, without Google’s code, and it needs a Proton account.  
   Android 8.0+ · Proton account (free) · tracker code found: Sentry · GPL-3.0-only · [source](https://github.com/ProtonVPN/android-app)
@@ -597,7 +597,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/multun/gamecounter)
 - **[HeliBoard](https://h5.2113.net/apps/heliboard.html)**: HeliBoard lets you choose a layout, add word lists and type in several languages offline. A working keyboard with no suggestions usually needs a closer look at the dictionary.  
   No root · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/HeliBorg/HeliBoard)
-- **[Jitsi Meet](https://h5.2113.net/apps/jitsi-meet.html)**: Open-source video meetings: join from a link or a room name, on the public meet.jit.si service or on any Jitsi server. This build leaves out Google’s libraries and the analytics.  
+- **[Jitsi Meet](https://h5.2113.net/apps/jitsi-meet.html)**: Join a video meeting from a link or room name on meet.jit.si or a private Jitsi server. The server can collect its own statistics even when the app disables analytics options.  
   Android 8.0+ · 64-bit ARM · no known trackers found · Apache-2.0 · [source](https://github.com/jitsi/jitsi-meet)
 - **[Joplin](https://h5.2113.net/apps/joplin.html)**: Notes and to-do lists in notebooks, written in Markdown or a rich-text editor, synced between phone and computer through a service you choose, with end-to-end encryption if you turn it on.  
   No root · Android 7.0+ · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/laurent22/joplin)
@@ -773,7 +773,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Game data (free download) · Android 4.1+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/flareteam/flare-engine)
 - **[HyperRogue](https://h5.2113.net/games/hyperrogue.html)**: A turn-based roguelike on a hyperbolic plane: hunt for treasure through dozens of lands in a world where you almost never pass the same place twice. This is the free GPL build, not HyperRogue Gold.  
   Android 5.0+ · works offline · no known trackers found · GPL-2.0-only · [source](https://github.com/zenorogue/hyperrogue)
-- **[Idle Fantasy](https://h5.2113.net/games/idle-fantasy.html)**: Choose a skill or dungeon, close the app and return for locally simulated XP and loot, without a stamina bar, account, ads or network connection.  
+- **[Idle Fantasy](https://h5.2113.net/games/idle-fantasy.html)**: Start a training session, close the game and return for XP and loot. Play locally or choose whether to sync save slots with a computer.  
   Android 8.0+ · works offline · notifications optional · no known trackers found · GPL-3.0-only · [source](https://github.com/tristinbaker/IdleFantasy)
 - **[Infra Arcana](https://h5.2113.net/games/infra-arcana.html)**: Enter the Church of Starry Wisdom in a turn-based horror roguelike where noise, shock, insanity and limited resources matter as much as fighting.  
   Android 7.0+ · landscape screen · no account · no known trackers found · AGPL-3.0-or-later · [source](https://github.com/tyrannotorus/cpp-infra-arcana-android)
@@ -829,7 +829,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · no account · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/agateau/burgerparty)
 - **[Chess Puzzles](https://h5.2113.net/games/chess-puzzles.html)**: Solve 9,000 selected Lichess tactics and study 20 openings with no account or network connection. Progress, hints and streaks stay on the phone.  
   Android 7.0+ · no account or internet · no known trackers found · Apache-2.0 · [source](https://github.com/cocodedk/chess-puzzles)
-- **[Chogan](https://h5.2113.net/games/chogan.html)**: Keep board, card, logic and arcade games in one offline WebView collection, with local multiplayer in 32 titles and progression shared across the catalogue.  
+- **[Chogan](https://h5.2113.net/games/chogan.html)**: Share a phone for a round of Ludo, play Reversi with a friend or pick a solo puzzle. Chogan keeps its WebView games in the download.  
   Android 7.0+ · offline · no known trackers found · MIT · [source](https://github.com/choganhq/chogan)
 - **[Crossword](https://h5.2113.net/games/crossword.html)**: Find words from known letter positions, required letters and blanks, or rearrange a set of letters with the separate on-device anagram mode.  
   Android 5.0+ · internet for Wiktionary definitions · no known trackers found · GPL-3.0-or-later · [source](https://github.com/billthefarmer/crossword)

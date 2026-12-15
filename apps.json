@@ -675,11 +675,11 @@
       "package": "chat.simplex.app",
       "page": "https://h5.2113.net/apps/simplex-chat.html",
       "category": "Productivity",
-      "version": "7.1.8",
-      "versionCode": 405,
-      "released": "2026-12-12",
+      "version": "7.1.9",
+      "versionCode": 407,
+      "released": "2026-12-15",
       "size": 93357737,
-      "sha256": "5c14baf27bc66835e6d4fb54708adf9b33fdfce52af20fe48da1a5a4ae47c034",
+      "sha256": "b377df90f5411ce0fcf0173f246e2a327cab5bc2bb7f66bc9f119b9e2a9fec08",
       "signers": [
         "3c52c4fd3cad1c07c9b00a7080e358fab9fefcb8af5aec147765f16d0f21ad85"
       ],
@@ -13287,8 +13287,8 @@
       "version": "0.2.1",
       "versionCode": 21,
       "released": "2026-12-15",
-      "size": 30173911,
-      "sha256": "3f9482525c1e715ffa52c5b5caa70198f48eacc0d6694b8788f1ce42b2eac166",
+      "size": 30175087,
+      "sha256": "d87c92aed2890484cacd2db3cf85c1d8e1f3e4bc56359e197c12e63415c28b43",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
