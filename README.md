@@ -326,7 +326,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · internet · account optional · tracker code found: Sentry · GPL-3.0-or-later · [source](https://framagit.org/framasoft/peertube/mobile-application)
 - **[Photo Editor](https://h5.2113.net/apps/photo-editor.html)**: Open or take a photo, draw over it, place text, emoji and stickers, apply color effects, undo changes and save the result in the sample app for the PhotoEditor library.  
   Android 5.0+ · network for stickers and UI font · no known trackers found · MIT · [source](https://github.com/burhanrashid52/PhotoEditor)
-- **[PhotonCamera](https://h5.2113.net/apps/photoncamera.html)**: An experimental camera that captures raw frames and stacks them for HDR, with manual controls.  
+- **[PhotonCamera (EOL)](https://h5.2113.net/apps/photoncamera.html)**: An experimental camera that captures raw frames and stacks them for HDR, with manual controls.  
   ARM64 · beta · no known trackers found · GPL-3.0-or-later · [source](https://github.com/eszdman/PhotonCamera)
 - **[PipePipe](https://h5.2113.net/apps/pipepipe.html)**: A NewPipe fork with channel and keyword filters, playlist downloads and SponsorBlock. This file is the ARM64 variant from the developer’s release.  
   Android 7.0+ · 64-bit ARM Android · tracker code found: ACRA · GPL-3.0-only · [source](https://github.com/InfinityLoop1308/PipePipe)

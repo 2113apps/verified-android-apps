@@ -2986,11 +2986,11 @@
       "package": "com.github.catfriend1.syncthingfork",
       "page": "https://h5.2113.net/apps/syncthing-fork.html",
       "category": "Cloud & Self-Hosted",
-      "version": "2.2.0.1",
-      "versionCode": 2020001,
-      "released": "2026-12-14",
-      "size": 63474398,
-      "sha256": "9a099c4d60b1f836c748d008339b9d3ea066002d69882b897faf4dab163ec841",
+      "version": "2.2.0.2",
+      "versionCode": 2020002,
+      "released": "2026-12-15",
+      "size": 63429342,
+      "sha256": "259881bc8fde7f378e97f5b5c37e3d89ad4b3cc2c0a0d06d79644c300b0898be",
       "signers": [
         "d374b8de5057013143c7d1515a015598c2df403be8160cae01a58c227e6e86aa"
       ],
@@ -3001,7 +3001,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.1",
+      "sourceRelease": "https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.2",
       "sourceCode": "https://github.com/researchxxl/syncthing-android",
       "license": "MPL-2.0",
       "minSdk": 23,
@@ -3334,11 +3334,11 @@
       "package": "com.gitlab.mudlej.MjPdfReader",
       "page": "https://h5.2113.net/apps/mj-pdf.html",
       "category": "Reading & Maps",
-      "version": "3.2.2",
-      "versionCode": 2061,
-      "released": "2026-12-07",
-      "size": 10105141,
-      "sha256": "9c23d3aa920c89a4c53ba375b32db893dc2fe704e71d06c06607f247924c1e5d",
+      "version": "3.2.3",
+      "versionCode": 2062,
+      "released": "2026-12-15",
+      "size": 10201020,
+      "sha256": "a263f3cef4a0c3d39ac5baa3e28ea2282c6b2b60a1d38ba6b3fa9c84c0854d21",
       "signers": [
         "af92a1a81b45b9d6a5d9f1637fd6be98fd889b48128c009da9afd7ba0fc2f089"
       ],
@@ -4686,7 +4686,7 @@
       "olderVersions": []
     },
     {
-      "name": "PhotonCamera",
+      "name": "PhotonCamera (EOL)",
       "package": "com.particlesdevs.photoncamera",
       "page": "https://h5.2113.net/apps/photoncamera.html",
       "category": "Media",
@@ -5039,11 +5039,11 @@
       "package": "com.richardluo.globalIconPack",
       "page": "https://h5.2113.net/apps/global-icon-pack.html",
       "category": "Customization",
-      "version": "0.6.2",
-      "versionCode": 602,
-      "released": "2026-10-28",
-      "size": 2178590,
-      "sha256": "9b34043b101c2622534a89c942f0c21eb6f00235ac82e2b552f65b63871ec07b",
+      "version": "0.6.3",
+      "versionCode": 603,
+      "released": "2026-12-15",
+      "size": 2211102,
+      "sha256": "78195494aa57612429c05a31db04ff8cf80643ddbf833d0efd002e912f1fff03",
       "signers": [
         "4b285259d29e7fe0e5ac7ca0e0987445992d8feaa48e3054e579d97005d616b3"
       ],
@@ -13287,8 +13287,8 @@
       "version": "0.2.1",
       "versionCode": 21,
       "released": "2026-12-15",
-      "size": 30175087,
-      "sha256": "d87c92aed2890484cacd2db3cf85c1d8e1f3e4bc56359e197c12e63415c28b43",
+      "size": 30170567,
+      "sha256": "2bb36f4907647f2054e13b68927965fd38838724357fc369a859a88108de9641",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
@@ -13809,11 +13809,11 @@
       "package": "sh.ppy.osulazer",
       "page": "https://h5.2113.net/games/osu.html",
       "category": "Puzzle & Arcade",
-      "version": "2026.1117.0-lazer",
-      "versionCode": 202611170,
-      "released": "2026-11-17",
+      "version": "2026.1215.0-lazer",
+      "versionCode": 202612150,
+      "released": "2026-12-15",
       "size": 174317185,
-      "sha256": "1639c23352721107785fee83da8321858894dd4794081dbf1ac87d5210b5a672",
+      "sha256": "68b5b550fae658404e19fa20eb1851458902f0a3297007439848fbbc3101c104",
       "signers": [
         "f11271ddf9d9a0f46652c4574a8ba783b732cd22ba2eb62a609e0180c39dba70"
       ],
@@ -13824,7 +13824,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/ppy/osu/releases/tag/2026.1117.0-lazer",
+      "sourceRelease": "https://github.com/ppy/osu/releases/tag/2026.1215.0-lazer",
       "sourceCode": "https://github.com/ppy/osu",
       "license": "MIT",
       "minSdk": 24,
