@@ -114,7 +114,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · a launcher that supports icon packs · no known trackers found · GPL-3.0-only · [source](https://github.com/Arcticons-Team/Arcticons)
 - **[ColorBlendr](https://h5.2113.net/apps/colorblendr.html)**: Choose the seed behind Android’s Material You colors through root, Shizuku or ADB. Root also unlocks palette tuning, token overrides and per-app themes.  
   Root, Shizuku or wireless ADB · Android 12+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Mahmud0808/ColorBlendr)
-- **[Fossify Launcher](https://h5.2113.net/apps/fossify-launcher.html)**: A plain home screen that carries on from Simple Launcher: icons, folders and widgets on a grid you size yourself, an app drawer with search, and no account or news feed.  
+- **[Fossify Launcher](https://h5.2113.net/apps/fossify-launcher.html)**: A home screen with a searchable app drawer, folders and widgets. A four-row calendar needs at least five rows in the launcher grid.  
   Default home app · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Launcher)
 - **[Global Icon Pack](https://h5.2113.net/apps/global-icon-pack.html)**: Applies your icon pack across all of Android, including Settings, Recents and other screens a launcher can’t reach.  
   Root + LSPosed · no known trackers found · GPL-3.0-only · [source](https://github.com/RichardLuo0/global-icon-pack-android)
@@ -258,7 +258,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · no account · no known trackers found · Apache-2.0 · [source](https://github.com/Dimowner/AudioRecorder)
 - **[Audiobookshelf](https://h5.2113.net/apps/audiobookshelf.html)**: Listen to the audiobooks and podcasts on your own Audiobookshelf server, download them for offline listening, read ebooks, and keep your place in sync between devices.  
   No root · Android 7.0+ · your own Audiobookshelf server · no known trackers found · GPL-3.0-only · [source](https://github.com/advplyr/audiobookshelf-app)
-- **[Auxio](https://h5.2113.net/apps/auxio.html)**: A music player for your own files that reads tags properly, plays albums without gaps and evens out the volume between them. It has no internet access at all.  
+- **[Auxio](https://h5.2113.net/apps/auxio.html)**: Auxio plays music stored on your phone or SD card. For a library move, keep the songs, cover files and playlists together so each list can still find its tracks.  
   Android 7.0+ · music files on your phone · no known trackers found · GPL-3.0-only · [source](https://github.com/OxygenCobalt/Auxio)
 - **[Aves Libre](https://h5.2113.net/apps/aves.html)**: Aves Libre can show where a photo was taken and what is embedded in the file. Check the map settings if you want to limit network lookups, and save vault items before moving apps.  
   No root · Android 7.0+ · 64-bit ARM · no known trackers found · BSD-3-Clause · [source](https://github.com/deckerst/aves)
@@ -286,7 +286,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Your own Jellyfin server · Android 5.0+ · no known trackers found · GPL-2.0-or-later · [source](https://github.com/jellyfin/jellyfin-android)
 - **[Jellyfin for Android TV](https://h5.2113.net/apps/jellyfin-android-tv.html)**: Browse and play films, series, music, live TV and recordings from a Jellyfin server on Android TV, Nvidia Shield or Fire TV. This is the official remote-friendly TV client.  
   Your own Jellyfin server · Android 6.0+ · TV interface · tracker code found: ACRA · GPL-2.0-or-later · [source](https://github.com/jellyfin/jellyfin-androidtv)
-- **[Just Player](https://h5.2113.net/apps/just-player.html)**: A plain video player with no library and no ads: open a file or a streaming link and it plays, with swipe gestures, picture-in-picture, subtitle choice and audio sync for Bluetooth earphones.  
+- **[Just Player](https://h5.2113.net/apps/just-player.html)**: Just Player opens a video straight from your file manager. If captions work for one film but disappear when you add more episodes, check the filenames first.  
   No root · 64-bit phone · Android 6.0+ · no known trackers found · Unlicense · [source](https://github.com/moneytoo/Player)
 - **[Kodi](https://h5.2113.net/apps/kodi.html)**: A media center designed for the TV screen and a remote control: organise and play your own videos, music and photos from local storage and network shares.  
   No root · 64-bit ARM · Android 5.0+ · no known trackers found · GPL-2.0-or-later · [source](https://github.com/xbmc/xbmc)
@@ -302,13 +302,13 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · audio output for an audible click · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/thetwom/metronome)
 - **[Microphone by bitplane](https://h5.2113.net/apps/microphone-bitplane.html)**: Hear a live microphone through an audio output selected on the same Android device.  
   Android 6.0+ · microphone access · compatible audio route · no known trackers found · MIT · [source](https://github.com/bitplane/Microphone)
-- **[mpv-android](https://h5.2113.net/apps/mpv-android.html)**: The mpv media player on Android. It plays almost any video or audio format, draws styled subtitles with libass, and lets you tune playback in mpv’s own configuration files.  
+- **[mpv-android](https://h5.2113.net/apps/mpv-android.html)**: Long-press the decoder button to try a different video path. Use the same few seconds of a local clip to tell a decoding problem from a slow stream.  
   No root · Android 6.0+ · no known trackers found · MIT · [source](https://github.com/mpv-android/mpv-android)
 - **[mpvExtended](https://h5.2113.net/apps/mpvextended.html)**: A video player built on mpv, the powerful open-source media engine, with an easier interface than mpv-android, file browsing, network shares and picture-in-picture.  
   No root · 64-bit phone · no known trackers found · Apache-2.0 · [source](https://github.com/marlboro-advance/mpvEx)
 - **[NewPipe](https://h5.2113.net/apps/newpipe.html)**: A lightweight player for YouTube, PeerTube, SoundCloud and Bandcamp that works without an account or Google services, with background play, a popup player and downloads.  
   No root · no Google account · tracker code found: ACRA · GPL-3.0-or-later · [source](https://github.com/TeamNewPipe/NewPipe)
-- **[Next Player](https://h5.2113.net/apps/next-player.html)**: A modern open-source video player: FFmpeg-based decoders for most formats, swipe gestures for volume, brightness and seeking, and playback straight from network shares.  
+- **[Next Player](https://h5.2113.net/apps/next-player.html)**: Next Player combines a video library with network playback. You can drag ordinary text subtitles up the picture, while styled tracks keep their intended placement.  
   No root · 64-bit phone · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/anilbeesetti/nextplayer)
 - **[NouTube](https://h5.2113.net/apps/noutube.html)**: Browse the real mobile YouTube pages inside a customizable WebView while keeping optional subscriptions, bookmarks and watch history in the app.  
   Android 7.0+ · internet · 64-bit ARM device · no known trackers found · AGPL-3.0-only · [source](https://github.com/nonbili/NouTube)
@@ -457,7 +457,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · 64-bit phone · Android 7.0+ · tracker code found: ACRA · GPL-3.0-or-later · [source](https://gitlab.com/proninyaroslav/libretorrent)
 - **[LocalSend](https://h5.2113.net/apps/localsend.html)**: An open-source AirDrop alternative that works across Android, Windows, macOS, Linux and iOS: pick a nearby device on the same network and send files or text directly.  
   No root · same local network · Android 7.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/localsend/localsend)
-- **[Material Files](https://h5.2113.net/apps/material-files.html)**: A clean, open-source file manager in Material Design: open and create archives, browse network shares, and reach files ordinary apps can’t, with root or, since version 1.7.5, Shizuku.  
+- **[Material Files](https://h5.2113.net/apps/material-files.html)**: To copy a file from a NAS, add the share in Material Files. Its separate FTP server lets another device reach files on your phone and deserves a settings check first.  
   No root needed · Android 6.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/zhanghai/MaterialFiles)
 - **[microG Services](https://h5.2113.net/apps/microg.html)**: An open-source stand-in for Google Play services, for custom ROMs without Google’s apps. It handles push notifications, location and Google sign-in for the apps that need them.  
   A custom ROM that supports microG · Android 4.4+ · tracker code found: Google Analytics, Google Firebase Analytics, Google AdMob · Apache-2.0 · [source](https://github.com/microg/GmsCore)
@@ -589,13 +589,13 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Keyboard)
 - **[Fossify Messages](https://h5.2113.net/apps/fossify-messages.html)**: Fossify Messages handles SMS and MMS. For a move to another phone, choose the JSON backup if you need picture messages and check a restored attachment before retiring the old phone.  
   No root · Android 8.0+ · default SMS app · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Messages)
-- **[Fossify Notes](https://h5.2113.net/apps/fossify-notes.html)**: A plain notes app that carries on from Simple Notes Pro: text notes and checklists, home screen widgets, optional locks, and backups that stay on your phone.  
+- **[Fossify Notes](https://h5.2113.net/apps/fossify-notes.html)**: Moving a checklist, copying one note and keeping a text file editable are three different jobs in Fossify Notes. Choose the right export before wiping the old phone.  
   No root · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Notes)
 - **[Fossify Phone](https://h5.2113.net/apps/fossify-phone.html)**: An open-source phone app that carries on from Simple Dialer: a call log, favourites and speed dial, blocking of numbers or unknown callers, and multi-SIM support.  
   Default phone app · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Phone)
 - **[Game Counter](https://h5.2113.net/apps/game-counter-multun.html)**: Replace a scoring sheet with a shared phone display for points, lives and other values that change during a tabletop round.  
   Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/multun/gamecounter)
-- **[HeliBoard](https://h5.2113.net/apps/heliboard.html)**: An on-screen keyboard that works fully offline: word suggestions from dictionaries you add, typing in several languages at once, themes, clipboard history, and one-handed and split modes.  
+- **[HeliBoard](https://h5.2113.net/apps/heliboard.html)**: HeliBoard lets you choose a layout, add word lists and type in several languages offline. A working keyboard with no suggestions usually needs a closer look at the dictionary.  
   No root · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/HeliBorg/HeliBoard)
 - **[Jitsi Meet](https://h5.2113.net/apps/jitsi-meet.html)**: Open-source video meetings: join from a link or a room name, on the public meet.jit.si service or on any Jitsi server. This build leaves out Google’s libraries and the analytics.  
   Android 8.0+ · 64-bit ARM · no known trackers found · Apache-2.0 · [source](https://github.com/jitsi/jitsi-meet)
@@ -667,7 +667,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · a Mastodon-compatible account · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://codeberg.org/tusky/Tusky)
 - **[Tuta Mail](https://h5.2113.net/apps/tuta-mail.html)**: Sign in with a Tuta or Tutanota account. If you want to keep another provider’s inbox, check its IMAP support before switching apps. Tuta uses its own mail service.  
   No root · Android 8.0+ · a Tuta account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/tutao/tutanota)
-- **[Unexpected Keyboard](https://h5.2113.net/apps/unexpected-keyboard.html)**: A small on-screen keyboard where you swipe a key toward one of its corners to type the symbol printed there, so more characters fit on one page. Designed for programmers using Termux.  
+- **[Unexpected Keyboard](https://h5.2113.net/apps/unexpected-keyboard.html)**: Flick one key to type a second character. On the US layout, the O key alone can enter a letter, a digit and both parentheses without changing screens.  
   No root · Android 5.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Julow/Unexpected-Keyboard)
 - **[Whisper](https://h5.2113.net/apps/whisper-ime.html)**: Download three Whisper model files once, then dictate into apps or transcribe and translate recordings locally without sending the audio to a speech service.  
   Android 9.0+ · microphone · 435 MiB model download · no known trackers found · MIT · [source](https://github.com/woheller69/whisperIME)
@@ -682,7 +682,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 10+ · feed addresses · internet to refresh · no known trackers found · GPL-3.0-only · [source](https://github.com/spacecowboy/Feeder)
 - **[GPSTest](https://h5.2113.net/apps/gpstest.html)**: See which GPS, Galileo, GLONASS, BeiDou, QZSS, NavIC and SBAS signals your phone receives, how strong they are and whether Android uses them for a fix.  
   Android 7.0+ · location permission · GNSS hardware · no known trackers found · Apache-2.0 · [source](https://github.com/barbeau/gpstest)
-- **[Kiwix](https://h5.2113.net/apps/kiwix.html)**: Reads Wikipedia and other websites offline from downloaded ZIM archives. This is the full version, which can open ZIM files from any folder, unlike the Google Play version.  
+- **[Kiwix](https://h5.2113.net/apps/kiwix.html)**: The standalone Kiwix reader can open a ZIM you copied from a computer. This download is for 64-bit ARM Android devices. Pick your offline library separately.  
   No root · 64-bit phone · Android 7.1+ · no known trackers found · GPL-3.0 · [source](https://github.com/kiwix/kiwix-android)
 - **[KOReader](https://h5.2113.net/apps/koreader.html)**: A document reader built first for e-ink readers such as Kindle and Kobo, and available on Android: EPUB, PDF, DjVu, comics and more, with dictionaries and Calibre built in.  
   No root · 64-bit phone · Android 4.3+ · no known trackers found · AGPL-3.0-only · [source](https://github.com/koreader/koreader)

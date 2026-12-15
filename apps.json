@@ -1968,11 +1968,11 @@
       "package": "com.cataclysmbnteam.cataclysmbn",
       "page": "https://h5.2113.net/games/cataclysm-bn.html",
       "category": "Adventure & RPG",
-      "version": "v0.13.0",
+      "version": "v0.14.0",
       "versionCode": 1,
-      "released": "2026-09-25",
-      "size": 282787220,
-      "sha256": "1609732f4fe51a36baa7ebdeea0acbe71e728eaa55ded8ad3f560be7d8cf8490",
+      "released": "2026-12-15",
+      "size": 322409971,
+      "sha256": "e1d7cf454f14c3a7e39329b3ef0bbbe156dbbaa72a26ba7ff40960c8e27d01fa",
       "signers": [
         "b0d7645332eb0a2b940bf3a2c1386d04ddf9bb2f5c7f64a2a8fe11c46e47799c"
       ],
@@ -1981,7 +1981,7 @@
         "v2"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/cataclysmbn/Cataclysm-BN/releases/tag/v0.13.0",
+      "sourceRelease": "https://github.com/cataclysmbn/Cataclysm-BN/releases/tag/v0.14.0",
       "sourceCode": "https://github.com/cataclysmbn/Cataclysm-BN",
       "license": "CC-BY-SA-3.0",
       "minSdk": 29,
@@ -13287,8 +13287,8 @@
       "version": "0.2.1",
       "versionCode": 21,
       "released": "2026-12-15",
-      "size": 30162303,
-      "sha256": "dbea2854a982a65d02f85669721101ed8a18862716e611770958d5bdd4e81948",
+      "size": 30173911,
+      "sha256": "3f9482525c1e715ffa52c5b5caa70198f48eacc0d6694b8788f1ce42b2eac166",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
