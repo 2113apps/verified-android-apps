@@ -23,7 +23,7 @@
       "source": "github",
       "sourceRelease": "https://github.com/accrescent/accrescent/releases/tag/0.30.0",
       "sourceCode": "https://github.com/accrescent/accrescent",
-      "license": "Apache-2.0",
+      "license": null,
       "minSdk": 29,
       "minAndroid": "Android 10",
       "targetSdk": 37,
@@ -10783,11 +10783,11 @@
       "package": "org.connectbot",
       "page": "https://h5.2113.net/apps/connectbot.html",
       "category": "System Tools",
-      "version": "v1.12.0",
-      "versionCode": 11200000,
-      "released": "2026-12-12",
-      "size": 16301001,
-      "sha256": "2122dc8205de2242dd300108cf4245a1002f6e302563fb64e2fda6f2c526acb6",
+      "version": "v1.12.1",
+      "versionCode": 11201000,
+      "released": "2026-12-16",
+      "size": 16315953,
+      "sha256": "5280d6192a21277ecd6b4a5ce310d0a1a4936b6d8c3cc8888a7d95e1ced1fdaa",
       "signers": [
         "d24913b692db31a929cd30ae8618df97718882b6eaa1ed6e124bc43d028e7fbe",
         "aa43746a46127842169f8176412a1f4b1b1e2f8ad9e15aba217c3822dbeb2d5f"
@@ -10799,7 +10799,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/connectbot/connectbot/releases/tag/v1.12.0",
+      "sourceRelease": "https://github.com/connectbot/connectbot/releases/tag/v1.12.1",
       "sourceCode": "https://github.com/connectbot/connectbot",
       "license": "Apache-2.0",
       "minSdk": 24,
@@ -13286,9 +13286,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-15",
-      "size": 30170567,
-      "sha256": "2bb36f4907647f2054e13b68927965fd38838724357fc369a859a88108de9641",
+      "released": "2026-12-16",
+      "size": 30179827,
+      "sha256": "35c338ebcfee9419522b3fac4a5314c65e4b2681a5e92f153b9a6b63c62e15eb",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],

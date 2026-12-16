@@ -117,7 +117,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Fossify Launcher](https://h5.2113.net/apps/fossify-launcher.html)**: A home screen with a searchable app drawer, folders and widgets. A four-row calendar needs at least five rows in the launcher grid.  
   Default home app · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/FossifyOrg/Launcher)
 - **[Global Icon Pack](https://h5.2113.net/apps/global-icon-pack.html)**: Applies your icon pack across all of Android, including Settings, Recents and other screens a launcher can’t reach.  
-  Root + LSPosed · no known trackers found · GPL-3.0-only · [source](https://github.com/RichardLuo0/global-icon-pack-android)
+  Android 8.1+ · Root + LSPosed · no known trackers found · GPL-3.0-only · [source](https://github.com/RichardLuo0/global-icon-pack-android)
 - **[Iconify](https://h5.2113.net/apps/iconify.html)**: Restyles Quick Settings, notifications, the volume panel and system icons on Pixel and AOSP ROMs, with previews.  
   Root · Pixel/AOSP ROM · Android 12+ · no known trackers found · GPL-3.0 · [source](https://github.com/Mahmud0808/Iconify)
 - **[KISS Launcher](https://h5.2113.net/apps/kiss-launcher.html)**: Type part of an app name to launch it. To find an action inside the app, long-press its icon in KISS and pin the shortcut you want to search for.  
@@ -323,7 +323,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[OuterTune](https://h5.2113.net/apps/outertune.html)**: A Material 3 music player that combines YouTube Music with your own music files. The version here is the last one with YouTube Music, which its maintainers no longer develop.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/OuterTune/OuterTune)
 - **[PeerTube](https://h5.2113.net/apps/peertube.html)**: Browse and watch videos across the PeerTube federation, follow channels on your chosen instance, save videos offline and manage uploads from the official Framasoft app.  
-  Android 8.0+ · internet · account optional · tracker code found: Sentry · GPL-3.0-or-later · [source](https://framagit.org/framasoft/peertube/mobile-application)
+  Android 8.0+ · 64-bit ARM · account optional · tracker code found: Sentry · GPL-3.0-or-later · [source](https://framagit.org/framasoft/peertube/mobile-application)
 - **[Photo Editor](https://h5.2113.net/apps/photo-editor.html)**: Open or take a photo, draw over it, place text, emoji and stickers, apply color effects, undo changes and save the result in the sample app for the PhotoEditor library.  
   Android 5.0+ · network for stickers and UI font · no known trackers found · MIT · [source](https://github.com/burhanrashid52/PhotoEditor)
 - **[PhotonCamera (EOL)](https://h5.2113.net/apps/photoncamera.html)**: An experimental camera that captures raw frames and stacks them for HDR, with manual controls.  
@@ -370,7 +370,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 ## System Tools
 
 - **[Accrescent](https://h5.2113.net/apps/accrescent.html)**: A small app store that checks every app it installs against a signing key recorded in advance, needs no account and updates its apps in the background. Still in alpha, with about forty apps.  
-  No root · Android 10+ · no account · no known trackers found · Apache-2.0 · [source](https://github.com/accrescent/accrescent)
+  No root · Android 10+ · no account · no known trackers found · [source](https://github.com/accrescent/accrescent)
 - **[Activity Launcher](https://h5.2113.net/apps/activity-launcher.html)**: Browse the activities an installed app declares, try a screen and pin a shortcut to it. Android still checks whether that app lets you open the screen.  
   Android 4.1+ · no root for ordinary shortcuts · no known trackers found · ISC · [source](https://github.com/butzist/ActivityLauncher)
 - **[Activity Manager](https://h5.2113.net/apps/activity-manager.html)**: Inspect every activity an installed app declares, launch exported screens, build custom intents and use root or Shizuku when a non-exported screen really is required.  
@@ -565,7 +565,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kin69/EasyNotes)
 - **[Editor by Bill Farmer](https://h5.2113.net/apps/text-editor-bill-farmer.html)**: Inspect a small text file from a file manager, make a targeted edit, and save it to a known path.  
   Android 5.0+ · 512 KiB file size limit · no known trackers found · GPL-3.0-only · [source](https://github.com/billthefarmer/editor)
-- **[Element X](https://h5.2113.net/apps/element-x.html)**: The new app from Element for Matrix, the open network for encrypted chat. It replaces Element Classic, which Element is retiring at the end of 2026.  
+- **[Element X](https://h5.2113.net/apps/element-x.html)**: Moving from Element Classic? Install Element X alongside it and check that you can read an older encrypted message before removing your old session.  
   Android 7.0+ · 64-bit ARM · a Matrix account · tracker code found: Sentry · AGPL-3.0-or-later · [source](https://github.com/element-hq/element-x-android)
 - **[Etar](https://h5.2113.net/apps/etar.html)**: A calendar app that shows whatever calendars your phone already has, Google, CalDAV or offline ones kept only on the phone, in month, week, day and agenda views, without ever going online itself.  
   No root · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Etar-Group/Etar-Calendar)
@@ -631,7 +631,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · 64-bit ARM device · camera optional · no known trackers found · MIT · [source](https://github.com/ossappscollective/OSS-DocumentScanner)
 - **[QUIK](https://h5.2113.net/apps/quik-sms.html)**: The continuation of QKSMS, the popular open-source texting app that stopped in 2023: SMS and MMS with scheduled and delayed sending, blocking, voice messages and backups, and no internet access.  
   No root · Android 6.0+ · default SMS app · no known trackers found · GPL-3.0-only · [source](https://github.com/quik-sms/quik)
-- **[Session](https://h5.2113.net/apps/session.html)**: An end-to-end encrypted messenger without a phone number or email: you get an Account ID, and messages travel through a network of nodes that hides your IP address.  
+- **[Session](https://h5.2113.net/apps/session.html)**: Start a conversation with a Session Account ID instead of registering a phone number or email. Choose how to receive notifications and keep a recovery password for the account.  
   No root · Android 8.0+ · no phone number · no known trackers found · GPL-3.0 · [source](https://github.com/session-foundation/session-android)
 - **[Signal](https://h5.2113.net/apps/signal.html)**: Signal’s website build checks for its own updates. The file hash identifies this download, while the certificate fingerprints help you check who signed it.  
   Android 6.0+ · phone number for standard registration · no known trackers found · AGPL-3.0-only · [source](https://github.com/signalapp/Signal-Android)
@@ -860,7 +860,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Open Surge: retro game engine](https://h5.2113.net/games/open-surge.html)**: A fast 16-bit-style platformer starring Surge the Rabbit, and the open-source engine it runs on: play the demo levels, change them on your phone, or load games other people made.  
   No root · ARM phone or TV · Android 5.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/alemart/opensurge)
 - **[osu!](https://h5.2113.net/games/osu.html)**: Tap circles, follow sliders and spin to the music in the free rhythm game, now on Android: the same osu!(lazer) as on computers, with all four game modes, online rankings and multiplayer.  
-  No root · Android 7.0+ · free osu! account for online play · tracker code found: Sentry · MIT · [source](https://github.com/ppy/osu)
+  Android 7.0+ · 64-bit ARM · account for online play · tracker code found: Sentry · MIT · [source](https://github.com/ppy/osu)
 - **[Oubliettes](https://h5.2113.net/games/oubliettes.html)**: Deduce a connected dungeon from its wall counts. Oubliettes combines fixed campaign puzzles, daily grids, on-demand puzzles and hints that explain a deduction.  
   Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/all3f0r1/oubliettes)
 - **[PySolFC](https://h5.2113.net/games/pysolfc.html)**: Choose from a very large offline collection of solitaire variants—not only Klondike and FreeCell, but Mahjongg, Shisen-Sho, memory and puzzle families—with hints and undo.  
