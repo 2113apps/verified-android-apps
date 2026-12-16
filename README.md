@@ -263,7 +263,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Aves Libre](https://h5.2113.net/apps/aves.html)**: Aves Libre can show where a photo was taken and what is embedded in the file. Check the map settings if you want to limit network lookups, and save vault items before moving apps.  
   No root · Android 7.0+ · 64-bit ARM · no known trackers found · BSD-3-Clause · [source](https://github.com/deckerst/aves)
 - **[Bloomee](https://h5.2113.net/apps/bloomee.html)**: A music player that plays your local files and online streams side by side. Its online sources come from a plugin system, and it adds synced lyrics, an equalizer and Last.fm scrobbling.  
-  No root · 64-bit phone · no known trackers found · GPL-2.0-only · [source](https://github.com/HemantKArya/BloomeeTunes)
+  Android 7.0+ · 64-bit ARM · no known trackers found · GPL-2.0-only · [source](https://github.com/HemantKArya/BloomeeTunes)
 - **[Echo](https://h5.2113.net/apps/echo-mafik.html)**: Start listening before an event, then save the recent audio that you need. Echo holds the buffer in memory and can save an Opus or WAV file.  
   Android 11+ · microphone · no known trackers found · GPL-3.0-only · [source](https://github.com/mafik/echo)
 - **[Flow](https://h5.2113.net/apps/flow.html)**: Watch YouTube and play music from it without signing in, with recommendations worked out on your phone. An unofficial, open-source client; it isn't made by or connected with YouTube.  
@@ -295,7 +295,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[LibreTube](https://h5.2113.net/apps/libretube.html)**: A YouTube client with subscriptions, playlists and downloads and no Google account. Version 32.1 fetches everything straight from YouTube by default; Piped is now optional.  
   No root · no Google account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/libre-tube/LibreTube)
 - **[Metrolist](https://h5.2113.net/apps/metrolist.html)**: An open-source YouTube Music client: stream and download from YouTube Music, sync your library if you sign in, and get synced lyrics, an equalizer and listen-together sessions.  
-  No root · YouTube Music available where you are · no known trackers found · GPL-3.0-only · [source](https://github.com/MetrolistGroup/Metrolist)
+  Android 7.0+ · YouTube Music in your region · no known trackers found · GPL-3.0-only · [source](https://github.com/MetrolistGroup/Metrolist)
 - **[Metronome](https://h5.2113.net/apps/metronome-kr0oked.html)**: Use tap tempo to find the speed of a piece, then set the beat and subdivision pattern for practice. The Android media controls give you a way to stop an active click.  
   Android 7.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Kr0oked/Metronome)
 - **[Metronome by thetwom](https://h5.2113.net/apps/metronome-thetwom.html)**: Make a repeatable practice click with separate note lines, saved scenes and deliberate gaps in the beat.  
@@ -339,7 +339,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Seeker](https://h5.2113.net/apps/seeker.html)**: Search and download through the Soulseek network from Android, with wishlists, user browsing, messages and optional uploads. Seeker is unofficial and includes no media catalogue of its own.  
   Soulseek username and password · Android 6.0+ · 64-bit ARM · no known trackers found · GPL-3.0-only · [source](https://github.com/jackBonadies/SeekerAndroid)
 - **[SimpMusic](https://h5.2113.net/apps/simpmusic.html)**: An open-source YouTube Music player for Android and desktop, with synced lyrics from several sources, a ten-band equalizer, Android Auto and offline downloads. No account needed.  
-  No root · 64-bit phone · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/maxrave-dev/SimpMusic)
+  Android 8.0+ · 64-bit ARM · no known trackers found · GPL-3.0-only · [source](https://github.com/maxrave-dev/SimpMusic)
 - **[SkyTube](https://h5.2113.net/apps/skytube.html)**: A YouTube client that lets you filter what you see: block channels, hide low-view videos, keep bookmarks and subscriptions on your phone, and download videos.  
   No root · no Google account · Android 4.4+ · no known trackers found · GPL-3.0-only · [source](https://github.com/SkyTubeTeam/SkyTube)
 - **[Sleep Timer](https://h5.2113.net/apps/sleep-timer-simon-marquis.html)**: Add a tile to stop a podcast or music after a countdown. You can change the remaining time from the notification without leaving the player.  
@@ -524,7 +524,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 
 ## Cloud & Self-Hosted
 
-- **[Cryptomator](https://h5.2113.net/apps/cryptomator.html)**: Encrypts files on your phone before they are uploaded, so the cloud only ever stores scrambled data. Opens vaults made with the desktop app. Without a paid license key, access is read-only.  
+- **[Cryptomator](https://h5.2113.net/apps/cryptomator.html)**: Open a vault created on your computer or encrypt files before uploading them from Android. This edition can read an existing vault without a purchase.  
   License key to edit vaults · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/cryptomator/android)
 - **[Cryptomator Lite](https://h5.2113.net/apps/cryptomator-lite.html)**: Open client-side encrypted vaults on local storage, WebDAV or S3, with system file-picker access and a licence boundary on operations that change their contents.  
   Android 8.0+ · vault credentials · local, S3 or WebDAV · no known trackers found · GPL-3.0-only · [source](https://github.com/cryptomator/android)
@@ -637,7 +637,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · phone number for standard registration · no known trackers found · AGPL-3.0-only · [source](https://github.com/signalapp/Signal-Android)
 - **[Simple Calculator](https://h5.2113.net/apps/simple-calculator.html)**: Calculate with adjustable decimal precision, degree or radian trigonometry and an in-memory history, then convert physical and storage units without going online.  
   Android 7.0+ · works offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/hobby-projects-lab/simple-calculator)
-- **[Simple Keyboard](https://h5.2113.net/apps/simple-keyboard.html)**: Raimondas Rimkus’s deliberately small keyboard gives you keys, layouts and a few optional gestures—not prediction, emoji, GIFs or a network connection.  
+- **[Simple Keyboard](https://h5.2113.net/apps/simple-keyboard.html)**: An offline Android keyboard with an optional number row, adjustable height and cursor gestures. The only permission this APK requests is vibration.  
   No root · Android 7.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/rkkr/simple-keyboard)
 - **[Simple Time Tracker](https://h5.2113.net/apps/simple-time-tracker.html)**: Set up an activity such as reading or client work, tap it when you begin, and get a record you can correct later.  
   Android 7.0+ · optional notifications · no known trackers found · GPL-3.0-or-later · [source](https://github.com/Razeeman/Android-SimpleTimeTracker)
@@ -706,7 +706,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.0+ · Internet for catalogue setup · no known trackers found · MIT · [source](https://github.com/tn3w/Shelf)
 - **[Trail Sense](https://h5.2113.net/apps/trail-sense.html)**: Mark waypoints, follow a saved path and read the phone’s sensors on a hike. Trail Sense works offline and several tools depend on the hardware in your phone.  
   Android 7.0+ · location for navigation · no known trackers found · MIT · [source](https://github.com/kylecorry31/Trail-Sense)
-- **[Wikipedia](https://h5.2113.net/apps/wikipedia.html)**: The Wikimedia Foundation’s own Wikipedia app: search and read articles, save them for reading offline, and edit. This copy is F-Droid’s build, without Google’s services.  
+- **[Wikipedia](https://h5.2113.net/apps/wikipedia.html)**: Read and edit Wikipedia, save articles to collections and choose which copies to keep offline. This is F-Droid’s build of the Wikimedia Foundation’s Android app.  
   Android 7.0+ · account optional · no known trackers found · Apache-2.0 · [source](https://github.com/wikimedia/apps-android-wikipedia)
 
 ## Games: Strategy Games
@@ -714,7 +714,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Anuto TD](https://h5.2113.net/games/anuto-td.html)**: A classic endless tower defense with hand-drawn graphics: build and upgrade towers along a path, survive as many waves as you can, and chase the high score. No ads, no purchases, no permissions.  
   Android 6.0+ · portrait · no known trackers found · GPL-2.0-only · [source](https://github.com/mjaun/android-anuto)
 - **[Chess for Android](https://h5.2113.net/games/chess-for-android.html)**: One chessboard for an offline engine, saved-game study, puzzles, Lichess and the old FICS server. Version 10.6.0 also adds a low-refresh e-ink theme and tap-to-move preset.  
-  Android 7.0+ · internet only for Lichess or FICS · no known trackers found · MIT · [source](https://github.com/jcarolus/android-chess)
+  Android 7.0+ · offline engine · internet for online play · no known trackers found · MIT · [source](https://github.com/jcarolus/android-chess)
 - **[Chip Defense](https://h5.2113.net/games/chip-defense.html)**: Defend a CPU on a circuit board. Tower placement and upgrade choices change which arithmetic or bitwise operations are applied to approaching attackers.  
   Android 6.0+ · no known trackers found · MIT · [source](https://github.com/ochadenas/cpudefense)
 - **[DroidFish](https://h5.2113.net/games/droidfish.html)**: Analyse chess positions with Stockfish 16.1, play against it or a friend on the same phone, and keep your games in PGN files. No longer on Google Play; this is F-Droid’s build.  
@@ -863,7 +863,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 7.0+ · 64-bit ARM · account for online play · tracker code found: Sentry · MIT · [source](https://github.com/ppy/osu)
 - **[Oubliettes](https://h5.2113.net/games/oubliettes.html)**: Deduce a connected dungeon from its wall counts. Oubliettes combines fixed campaign puzzles, daily grids, on-demand puzzles and hints that explain a deduction.  
   Android 8.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/all3f0r1/oubliettes)
-- **[PySolFC](https://h5.2113.net/games/pysolfc.html)**: Choose from a very large offline collection of solitaire variants—not only Klondike and FreeCell, but Mahjongg, Shisen-Sho, memory and puzzle families—with hints and undo.  
+- **[PySolFC](https://h5.2113.net/games/pysolfc.html)**: Play solitaire offline on a 64-bit ARM phone or tablet. PySolFC includes classic patience games, Mahjongg and a choice of card sets.  
   Android 7.0+ · 64-bit ARM phone or tablet · offline · no known trackers found · GPL-3.0-or-later · [source](https://github.com/shlomif/PySolFC)
 - **[Quiet Grid](https://h5.2113.net/games/quiet-grid.html)**: Choose a short memory round, a bridge puzzle or a longer deduction grid. Quiet Grid includes daily selections and separate progress paths for different games.  
   Android 8.0+ · optional daily reminders · no known trackers found · GPL-3.0-only · [source](https://github.com/lendl/quiet-grid)

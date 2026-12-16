@@ -10821,11 +10821,11 @@
       "package": "org.courville.nova",
       "page": "https://h5.2113.net/apps/nova-video-player.html",
       "category": "Media",
-      "version": "6.6.14-20261213.1934",
-      "versionCode": 2677713,
-      "released": "2026-12-13",
-      "size": 94834209,
-      "sha256": "dc86e518e67861320ce31c1ea2451d0585a918a907328509172b7a48279e90e2",
+      "version": "6.6.15-20261216.1554",
+      "versionCode": 2677959,
+      "released": "2026-12-16",
+      "size": 94835397,
+      "sha256": "205dc30289d5cc467117765ba3c590ebf6467df0110d1b98eec9204c2eefe69f",
       "signers": [
         "05af6804bcad9e7e6d22d2ffc39fca1857a4aeb4385097cad91b11e5bac1f615"
       ],
@@ -10836,7 +10836,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.14",
+      "sourceRelease": "https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.15",
       "sourceCode": "https://github.com/nova-video-player/aos-AVP",
       "license": "Apache-2.0",
       "minSdk": 23,
@@ -13287,8 +13287,8 @@
       "version": "0.2.1",
       "versionCode": 21,
       "released": "2026-12-16",
-      "size": 30179263,
-      "sha256": "cc717fc5f74b5e633f453ef99e655e4d76958c68a5515313ab569af9f240dea1",
+      "size": 30190631,
+      "sha256": "0df658492eccbf45068b0d4fd3c99f0c631a62723b4b0217c123d01d95ac32d7",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
