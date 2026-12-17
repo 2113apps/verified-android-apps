@@ -1767,11 +1767,11 @@
       "package": "com.brave.browser",
       "page": "https://h5.2113.net/apps/brave.html",
       "category": "Network & Privacy",
-      "version": "1.101.63",
-      "versionCode": 430106304,
-      "released": "2026-12-08",
-      "size": 215094011,
-      "sha256": "6732b97211367987c5722584e45f6b96283754a4ce2055b0276abc914ccc333c",
+      "version": "1.101.66",
+      "versionCode": 430106604,
+      "released": "2026-12-16",
+      "size": 215175931,
+      "sha256": "9a07414d7294a966b5db498c755e9e7380436dfa0cd07d8e8f32fa4f11c78505",
       "signers": [
         "9c2db70513515fdbfbbc585b3edf3d7123d4dc67c94ffd306361c1d79bbf18ac"
       ],
@@ -1782,7 +1782,7 @@
         "v3"
       ],
       "source": "github",
-      "sourceRelease": "https://github.com/brave/brave-browser/releases/tag/v1.101.63",
+      "sourceRelease": "https://github.com/brave/brave-browser/releases/tag/v1.101.66",
       "sourceCode": "https://github.com/brave/brave-browser",
       "license": "MPL-2.0",
       "minSdk": 29,

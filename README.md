@@ -199,7 +199,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · an OpenVPN profile · Android 6.0+ · no known trackers found · GPL-2.0-only · [source](https://github.com/schwabe/ics-openvpn)
 - **[Orbot](https://h5.2113.net/apps/orbot.html)**: Route the apps on your phone through Tor, all of them or only the ones you pick, with bridges for places where Tor is blocked. Orbot can also host onion services and help others reach Tor.  
   No root · Android 7.0+ · 64-bit ARM phone · no known trackers found · BSD-3-Clause · [source](https://github.com/guardianproject/orbot-android)
-- **[Outline](https://h5.2113.net/apps/outline.html)**: Connect Android through an Outline server or a supported AEAD Shadowsocks key. This is the official sideloaded client, not a VPN service or a server subscription.  
+- **[Outline](https://h5.2113.net/apps/outline.html)**: Use an Outline access key to connect your Android device to a server. Check which app you need, how the direct download updates and where Sentry appears in this build.  
   Android 10+ · Outline or Shadowsocks access key · tracker code found: Sentry · Apache-2.0 · [source](https://github.com/OutlineFoundation/outline-apps)
 - **[PCAPdroid](https://h5.2113.net/apps/pcapdroid.html)**: Inspect connections by app and export captures from a local VPN. A separate add-on can inspect HTTPS traffic for apps that trust its certificate.  
   No root · Android 6.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/emanuele-f/PCAPdroid)
@@ -231,7 +231,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 6.0+ · an IKEv2/IPsec VPN profile · no known trackers found · GPL-2.0-or-later · [source](https://github.com/strongswan/strongswan)
 - **[Tailscale](https://h5.2113.net/apps/tailscale.html)**: Connect your phone, computers and servers into one private network, a tailnet, built on WireGuard. Once you sign in, your devices can reach each other wherever they are.  
   No root · an account or Headscale · Android 8.0+ · no known trackers found · BSD-3-Clause · [source](https://github.com/tailscale/tailscale-android)
-- **[Tor Browser](https://h5.2113.net/apps/tor-browser.html)**: Browse privately through the Tor network: Tor Browser hides your location from the sites you visit, clears everything when you close it, and connects through bridges where Tor is blocked.  
+- **[Tor Browser](https://h5.2113.net/apps/tor-browser.html)**: Tor Browser routes its own browsing through Tor. Check the Android build, understand the Mozilla Telemetry scan result and choose how to update the app.  
   No root · Android 8.0+ · 64-bit ARM phone · tracker code found: Mozilla Telemetry · MPL-2.0 · [source](https://gitlab.torproject.org/tpo/applications/tor-browser.git)
 - **[Ungoogled Chromium](https://h5.2113.net/apps/ungoogled-chromium.html)**: For 64-bit ARM phones running Android 10 or later. Check the signing key before updating, and bear in mind that the browser omits Google Safe Browsing checks.  
   No root · Android 10+ · 64-bit ARM phone · no known trackers found · GPL-3.0 · [source](https://github.com/ungoogled-software/ungoogled-chromium-android)
