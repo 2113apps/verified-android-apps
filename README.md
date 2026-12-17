@@ -92,7 +92,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[HideMockLocation](https://h5.2113.net/apps/hidemocklocation.html)**: Hides an active mock location from the apps you choose, so they stop refusing to work.  
   Root + LSPosed · no known trackers found · MIT · [source](https://github.com/auag0/HideMockLocation)
 - **[KernelSU](https://h5.2113.net/apps/kernelsu.html)**: The manager app for KernelSU, a root solution built into the Android kernel. It grants root per app and manages modules.  
-  A KernelSU kernel · unlocked bootloader · no known trackers found · GPL-3.0-only · [source](https://github.com/tiann/KernelSU)
+  Android 12+ · compatible kernel · unlocked bootloader · no known trackers found · GPL-3.0-only · [source](https://github.com/tiann/KernelSU)
 - **[KernelSU Next](https://h5.2113.net/apps/kernelsu-next.html)**: This APK installs the KernelSU Next manager. Root access depends on a compatible kernel and driver. Check the phone and the file separately before changing either.  
   Unlocked bootloader · supported kernel · Android 8+ · no known trackers found · GPL-3.0 · [source](https://github.com/KernelSU-Next/KernelSU-Next)
 - **[KnoxPatch](https://h5.2113.net/apps/knoxpatch.html)**: Gets Samsung apps and features working again on a rooted Galaxy phone by hooking the checks that fail after rooting.  
@@ -182,7 +182,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Kizzy](https://h5.2113.net/apps/kizzy.html)**: Shows Discord Rich Presence from your Android phone, with presets and custom statuses.  
   A Discord account · no known trackers found · GPL-3.0-only · [source](https://github.com/dead8309/Kizzy)
 - **[Meshtastic](https://h5.2113.net/apps/meshtastic.html)**: The official app for Meshtastic, the open-source off-grid radio project: pair your phone with a small LoRa radio and message others on the mesh, with no mobile network or internet.  
-  A Meshtastic radio · 64-bit phone · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/meshtastic/Meshtastic-Android)
+  A Meshtastic radio · 64-bit ARM · Android 8.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/meshtastic/Meshtastic-Android)
 - **[Mousedroid](https://h5.2113.net/apps/mousedroid.html)**: Turns your phone into a touchpad, keyboard and numpad for a Windows or Linux PC, over USB or Wi-Fi.  
   Desktop server on the PC · no root · no known trackers found · MIT · [source](https://github.com/darusc/Mousedroid)
 - **[Mullvad VPN: privacy is a universal right](https://h5.2113.net/apps/mullvad-vpn.html)**: The app for Mullvad’s paid VPN service: WireGuard connections, an account that is just a random number, and options against tracking and censorship. The app is open source; the service is €5 a month.  
@@ -201,7 +201,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 7.0+ · 64-bit ARM phone · no known trackers found · BSD-3-Clause · [source](https://github.com/guardianproject/orbot-android)
 - **[Outline](https://h5.2113.net/apps/outline.html)**: Connect Android through an Outline server or a supported AEAD Shadowsocks key. This is the official sideloaded client, not a VPN service or a server subscription.  
   Android 10+ · Outline or Shadowsocks access key · tracker code found: Sentry · Apache-2.0 · [source](https://github.com/OutlineFoundation/outline-apps)
-- **[PCAPdroid](https://h5.2113.net/apps/pcapdroid.html)**: See every connection your apps make, without root. PCAPdroid captures traffic through a local VPN on the phone, lets you inspect and export it, and can decrypt HTTPS.  
+- **[PCAPdroid](https://h5.2113.net/apps/pcapdroid.html)**: Inspect connections by app and export captures from a local VPN. A separate add-on can inspect HTTPS traffic for apps that trust its certificate.  
   No root · Android 6.0+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/emanuele-f/PCAPdroid)
 - **[PCAPdroid mitm](https://h5.2113.net/apps/pcapdroid-mitm.html)**: An add-on that lets PCAPdroid decrypt HTTPS traffic on the phone, using mitmproxy.  
   The PCAPdroid app · ARM64 · no known trackers found · GPL-3.0-only · [source](https://github.com/emanuele-f/PCAPdroid-mitm)
@@ -215,7 +215,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   Android 8.1+ · camera optional for QR codes · no known trackers found · GPL-3.0-or-later · [source](https://github.com/protonpass/android-authenticator)
 - **[Proton Pass](https://h5.2113.net/apps/proton-pass.html)**: Keep logins, passkeys, notes and cards in a Proton account and use email aliases to hide your address. The F-Droid version can sit alongside Proton’s own app.  
   No root · Android 8.1+ · a Proton account · no known trackers found · GPL-3.0-or-later · [source](https://github.com/protonpass/android-pass)
-- **[Proton VPN](https://h5.2113.net/apps/proton-vpn.html)**: The Proton VPN app with its free plan: one device, servers in ten countries and no data cap. This copy is F-Droid’s build, without Google’s code, and it needs a Proton account.  
+- **[Proton VPN](https://h5.2113.net/apps/proton-vpn.html)**: Use Proton VPN’s free plan without a data cap. This F-Droid build uses a Proton account. Check the signing key before switching from another edition.  
   Android 8.0+ · Proton account (free) · tracker code found: Sentry · GPL-3.0-only · [source](https://github.com/ProtonVPN/android-app)
 - **[RedReader](https://h5.2113.net/apps/redreader.html)**: Browse Reddit with a compact, customisable client that can cache posts and comments, manage several accounts and prefetch selected media for later reading.  
   Android 5.0+ · Reddit available · no known trackers found · GPL-3.0-or-later · [source](https://github.com/QuantumBadger/RedReader)
@@ -240,7 +240,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[VPN Hotspot](https://h5.2113.net/apps/vpn-hotspot.html)**: Normally, devices on your phone’s hotspot don’t go through its VPN. VPN Hotspot routes them through it, and lets you see and block connected devices. Root required.  
   Root · Android 10+ · 64-bit ARM · tracker code found: Google CrashLytics, Google Firebase Analytics · Apache-2.0 · [source](https://github.com/Mygod/VPNHotspot)
 - **[WG Tunnel](https://h5.2113.net/apps/wg-tunnel.html)**: A WireGuard and AmneziaWG client that turns tunnels on and off by itself depending on the network you’re on, with a kill switch, split tunneling and encrypted DNS.  
-  No root · a WireGuard config · no known trackers found · MIT · [source](https://github.com/wgtunnel/android)
+  Android 8.0+ · 64-bit ARM · WireGuard configuration · no known trackers found · MIT · [source](https://github.com/wgtunnel/android)
 - **[Windscribe](https://h5.2113.net/apps/windscribe.html)**: The Windscribe VPN app: pick a server location, connect with WireGuard, IKEv2 or OpenVPN, and get a monthly free allowance with an account. This is F-Droid’s build, without Google services.  
   Windscribe account · Android 7.0+ · no known trackers found · GPL-3.0-only · [source](https://github.com/Windscribe/Android-App)
 - **[WireGuard](https://h5.2113.net/apps/wireguard.html)**: The official app for WireGuard, the fast, modern VPN protocol: add your tunnel from a QR code, a file or by hand, and turn it on from the app or a Quick Settings tile. The direct-download version.  
@@ -373,7 +373,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
   No root · Android 10+ · no account · no known trackers found · [source](https://github.com/accrescent/accrescent)
 - **[Activity Launcher](https://h5.2113.net/apps/activity-launcher.html)**: Browse the activities an installed app declares, try a screen and pin a shortcut to it. Android still checks whether that app lets you open the screen.  
   Android 4.1+ · no root for ordinary shortcuts · no known trackers found · ISC · [source](https://github.com/butzist/ActivityLauncher)
-- **[Activity Manager](https://h5.2113.net/apps/activity-manager.html)**: Inspect every activity an installed app declares, launch exported screens, build custom intents and use root or Shizuku when a non-exported screen really is required.  
+- **[Activity Manager](https://h5.2113.net/apps/activity-manager.html)**: Look up an Android activity, check whether it is enabled and exported, and create a shortcut to a screen you can already open.  
   Android 6.0+ · Shizuku needs Android 7.0+ · no known trackers found · Apache-2.0 · [source](https://github.com/sdex/ActivityManager)
 - **[Alpha Remote](https://h5.2113.net/apps/alpha-remote.html)**: Turn an Android phone into a Bluetooth remote for compatible Sony Alpha cameras, with controls in the app and notification area plus interval, bulb and focus-bracketing sequences.  
   Android 12+ · Bluetooth · compatible Sony camera · no known trackers found · GPL-3.0-only · [source](https://github.com/Staacks/alpharemote)
@@ -392,7 +392,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[aShell](https://h5.2113.net/apps/ashell.html)**: A local shell for phones with Shizuku. Save frequently used commands as bookmarks, search their output and keep a copy of the results when needed.  
   Shizuku · Android 7.0+ · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/sunilpaulmathew/ashell)
 - **[aShell You](https://h5.2113.net/apps/ashell-you.html)**: A Material You ADB toolkit: run shell commands on the phone through Shizuku or root, or manage another Android device over USB OTG or wireless debugging.  
-  Shizuku or root · Android 9+ · no known trackers found · GPL-3.0-or-later · [source](https://github.com/DP-Hridayan/aShellYou)
+  Android 9+ · connection method depends on the target device · no known trackers found · GPL-3.0-or-later · [source](https://github.com/DP-Hridayan/aShellYou)
 - **[Aurora Store](https://h5.2113.net/apps/aurora-store.html)**: An open-source client for Google Play: search, download and update free apps from Play without the Play Store app, signed in anonymously or with your own account.  
   No root · no Google services needed · no known trackers found · GPL-3.0-or-later · [source](https://gitlab.com/AuroraOSS/AuroraStore)
 - **[AVNC](https://h5.2113.net/apps/avnc.html)**: Control a computer from your phone: AVNC connects to any VNC server, on your network or through an SSH tunnel, with touch gestures, a bar of extra keys and clipboard sync.  
@@ -480,7 +480,7 @@ Open-source Android apps whose APKs are hosted and checked by [2113 Apps](https:
 - **[Prism File Explorer](https://h5.2113.net/apps/prism-file-explorer.html)**: A Material 3 file manager with tabs, ZIP archives and built-in viewers for images, video, audio, PDF and code.  
   No root · no known trackers found · GPL-3.0-only · [source](https://github.com/Raival-e/Prism-File-Explorer)
 - **[RustDesk](https://h5.2113.net/apps/rustdesk.html)**: Control a computer or another phone remotely, or let someone help you with yours. RustDesk is open source and can run entirely on a server you host yourself.  
-  No root · Android 5.1+ · 6.0+ to share the screen · no known trackers found · GPL-3.0-only · [source](https://github.com/rustdesk/rustdesk)
+  64-bit ARM · Android 5.1+ · 6.0+ for screen sharing · no known trackers found · GPL-3.0-only · [source](https://github.com/rustdesk/rustdesk)
 - **[SAI (Split APKs Installer)](https://h5.2113.net/apps/sai.html)**: An installer for apps that come as several APK files, such as .apks, .xapk and .apkm downloads, with optional root or Shizuku installs and APK backups of installed apps.  
   No root · Android 5.0+ · root or Shizuku optional · no known trackers found · GPL-3.0-only · [source](https://github.com/Aefyr/SAI)
 - **[Screen Lock](https://h5.2113.net/apps/screen-lock.html)**: A launcher icon that acts like one press of the power button. It uses Shizuku instead of Accessibility or device-admin access, and can be assigned to a launcher’s double-tap gesture.  

@@ -839,11 +839,11 @@
       "package": "com.activitymanager",
       "page": "https://h5.2113.net/apps/activity-manager.html",
       "category": "System Tools",
-      "version": "5.5.5",
-      "versionCode": 569,
-      "released": "2026-12-07",
-      "size": 5333031,
-      "sha256": "04570f48d5704ae20149f1edfc814335da94155e36225a444026fda6e95e33fc",
+      "version": "5.6.0",
+      "versionCode": 570,
+      "released": "2026-12-16",
+      "size": 5587462,
+      "sha256": "2c31987030513262d933fd786a7048ac8d2db2ce413b3091056b285649491d3e",
       "signers": [
         "2ca62fd35eb47e4a59c62c5f7d705f967057d55190088aa51d46b5983df8200e"
       ],
@@ -2635,11 +2635,11 @@
       "package": "com.duckduckgo.mobile.android",
       "page": "https://h5.2113.net/apps/duckduckgo.html",
       "category": "Network & Privacy",
-      "version": "5.305.0",
-      "versionCode": 53050000,
-      "released": "2026-12-10",
-      "size": 104186316,
-      "sha256": "d14224192d102c1cf99a5d53be4b9200ed4575537393e52353e3193b2a1f1532",
+      "version": "5.306.0",
+      "versionCode": 53060000,
+      "released": "2026-12-16",
+      "size": 114513511,
+      "sha256": "f9c55dc13203bdc4c1db970d3722fef513a7c8d6ac85b7f386edac0fa6b54be1",
       "signers": [
         "f0707d021c0bf3e6f8dcc11ba3f5700425d597dca301a31e210556934ebb1b0a"
       ],
@@ -3122,11 +3122,11 @@
       "package": "com.github.metacubex.clash.meta",
       "page": "https://h5.2113.net/apps/clash-meta-for-android.html",
       "category": "Network & Privacy",
-      "version": "2.11.36.Meta",
-      "versionCode": 211036,
-      "released": "2026-11-17",
-      "size": 111775677,
-      "sha256": "344ae4411e22475a0921416820a66822b6df60a15f0b7fd4ead266936da60661",
+      "version": "2.11.37.Meta",
+      "versionCode": 211037,
+      "released": "2026-12-16",
+      "size": 112021437,
+      "sha256": "5aabf97f958269a6055976df31ddf2095fed6c0690afa63f22325c76067fe1e2",
       "signers": [
         "b3910843cf3c4514715d8e86737c3bb64bedd132e0d4d05118623e7bdc541a51"
       ],
@@ -5575,11 +5575,11 @@
       "package": "com.tailscale.ipn",
       "page": "https://h5.2113.net/apps/tailscale.html",
       "category": "Network & Privacy",
-      "version": "1.106.4-t88274021a-g4c5748e93",
-      "versionCode": 299393140,
-      "released": "2026-12-10",
-      "size": 107924382,
-      "sha256": "8c277fd66594d9eb567ddce3f5b1695b074165cb936d52f62ba6dc961102666e",
+      "version": "1.106.5-t051131ddb-ga2299de8f",
+      "versionCode": 299504230,
+      "released": "2026-12-16",
+      "size": 107953054,
+      "sha256": "bd65f842a4349163f47373a8b79063ed964f67d01202f3c0eb74d2db4b567ed4",
       "signers": [
         "3705f184cb67d683e76ecc203cc9cc357e6448c50e59002419085b4c286df0e8"
       ],
@@ -6422,11 +6422,11 @@
       "package": "com.zaneschepke.wireguardautotunnel",
       "page": "https://h5.2113.net/apps/wg-tunnel.html",
       "category": "Network & Privacy",
-      "version": "5.13.0",
-      "versionCode": 51300,
-      "released": "2026-12-12",
-      "size": 19702842,
-      "sha256": "64a02a89d199919fa1d2a07eccb8c16a931c48855080067407e94e349af7dd10",
+      "version": "5.14.0",
+      "versionCode": 51400,
+      "released": "2026-12-16",
+      "size": 19855474,
+      "sha256": "2744eff06dba002ef1a61eac436c0fdc5ec59e967aa0014b027c40a21cc122ea",
       "signers": [
         "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80"
       ],
@@ -6443,7 +6443,7 @@
       "abis": [
         "arm64-v8a"
       ],
-      "permissions": 19,
+      "permissions": 21,
       "trackers": [],
       "antiFeatures": [],
       "olderVersions": []
@@ -8959,11 +8959,11 @@
       "package": "io.nekohasekai.sfa",
       "page": "https://h5.2113.net/apps/sing-box.html",
       "category": "Network & Privacy",
-      "version": "1.14.8",
-      "versionCode": 754,
-      "released": "2026-12-10",
-      "size": 128812980,
-      "sha256": "53648bbd5d0cadf5218adf8f8283f3763290c939c539272b25fae33e7399fe26",
+      "version": "1.14.9",
+      "versionCode": 756,
+      "released": "2026-12-16",
+      "size": 128839384,
+      "sha256": "0fe559b9603bc8d486c402c8bc60ace2f4f10418d6c9928af6762b91e65f654c",
       "signers": [
         "32250a4b5f3a6733df57a3b9ec16c38d2c7fc5f2f693a9636f8f7b3be3549641"
       ],
