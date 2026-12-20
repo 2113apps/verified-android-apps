@@ -13286,9 +13286,9 @@
       "category": "Console Emulators",
       "version": "0.2.1",
       "versionCode": 21,
-      "released": "2026-12-19",
-      "size": 30310251,
-      "sha256": "9cb9576f8f28f0036ab302a200d4df3aa4acf214e387a42c79c7c41d954a59e1",
+      "released": "2026-12-20",
+      "size": 30336223,
+      "sha256": "d4c16b1b8bc06b7a1d086b91115f09ab4e35a905025e0b82985143fccaaa3090",
       "signers": [
         "eadeff93b5fb0317051111f77d56abbaa0e6716cc847969926aa36dac4beb202"
       ],
